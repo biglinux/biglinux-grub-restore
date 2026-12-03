@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 05:51-0300\n"
+"POT-Creation-Date: 2026-12-03 13:32-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: ja\n"
 "Language: ja\n"
@@ -28,7 +28,9 @@ msgstr "ルート権限が必要です。"
 msgid ""
 "This application must be run as root to function correctly. Please run it "
 "with sudo or pkexec."
-msgstr "このアプリケーションは、正しく機能するためにrootとして実行する必要があります。sudoまたはpkexecを使用して実行してください。"
+msgstr ""
+"このアプリケーションは、正しく機能するためにrootとして実行する必要がありま"
+"す。sudoまたはpkexecを使用して実行してください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/main.py, line:
 # 125
@@ -70,13 +72,13 @@ msgid "Could not unmount the temporary EFI inspection point."
 msgstr "EFI検査用の一時マウントポイントをアンマウントできませんでした。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 614
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:441
-#: usr/share/biglinux/grub-restore/gui/window.py:690
+#: usr/share/biglinux/grub-restore/gui/window.py:703
 msgid "Unknown disk"
 msgstr "不明なディスク"
 
@@ -95,7 +97,8 @@ msgstr "暗号化パーティション%sにUUIDがありません。"
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:543
 #, python-format
 msgid "The encrypted partition %(device)s could not be unlocked: %(reason)s"
-msgstr "暗号化パーティション%(device)sのロックを解除できませんでした: %(reason)s"
+msgstr ""
+"暗号化パーティション%(device)sのロックを解除できませんでした: %(reason)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 497
@@ -140,24 +143,26 @@ msgid "No system was selected."
 msgstr "システムが選択されていません。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1110
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:678
-#: usr/share/biglinux/grub-restore/gui/window.py:1234
+#: usr/share/biglinux/grub-restore/gui/window.py:1274
 msgid "The selected root does not contain a recognizable Linux installation."
-msgstr "選択したルートファイルシステムに、認識できるLinuxのインストールが見つかりません。"
+msgstr ""
+"選択したルートファイルシステムに、認識できるLinuxのインストールが見つかりませ"
+"ん。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1113
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:684
-#: usr/share/biglinux/grub-restore/gui/window.py:1237
+#: usr/share/biglinux/grub-restore/gui/window.py:1277
 msgid "The selected root filesystem has no UUID."
 msgstr "選択したルートファイルシステムにUUIDがありません。"
 
@@ -171,14 +176,17 @@ msgstr "/etc/fstabにルートファイルシステムのエントリーが見�
 # restore/backend/system_interface.py, line: 627
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:700
 msgid "The root entry in /etc/fstab points to a different or missing device."
-msgstr "/etc/fstabのルートエントリーが、別のデバイスまたは存在しないデバイスを指しています。"
+msgstr ""
+"/etc/fstabのルートエントリーが、別のデバイスまたは存在しないデバイスを指して"
+"います。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 635
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:708
 msgid ""
 "The root filesystem type in /etc/fstab does not match the detected system."
-msgstr "/etc/fstabのルートファイルシステムの種類が、検出したシステムと一致しません。"
+msgstr ""
+"/etc/fstabのルートファイルシステムの種類が、検出したシステムと一致しません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 647
@@ -196,30 +204,34 @@ msgstr "/bootに起動可能なカーネルイメージが見つかりません�
 # restore/backend/system_interface.py, line: 677
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:750
 msgid "No initramfs image was found; the repair must regenerate it."
-msgstr "initramfsイメージが見つかりませんでした。修復時に再生成する必要があります。"
+msgstr ""
+"initramfsイメージが見つかりませんでした。修復時に再生成する必要があります。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1119
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:762
-#: usr/share/biglinux/grub-restore/gui/window.py:1243
+#: usr/share/biglinux/grub-restore/gui/window.py:1283
 msgid "No supported initramfs generator was found in the installed system."
-msgstr "インストール済みのシステムに、対応しているinitramfs生成ツールが見つかりませんでした。"
+msgstr ""
+"インストール済みのシステムに、対応しているinitramfs生成ツールが見つかりません"
+"でした。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1122
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:777
-#: usr/share/biglinux/grub-restore/gui/window.py:1246
-msgid ""
-"No mkinitcpio preset was found; no initramfs can be regenerated safely."
-msgstr "mkinitcpioのプリセットが見つかりませんでした。initramfsを安全に再生成できません。"
+#: usr/share/biglinux/grub-restore/gui/window.py:1286
+msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
+msgstr ""
+"mkinitcpioのプリセットが見つかりませんでした。initramfsを安全に再生成できませ"
+"ん。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 710
@@ -233,7 +245,9 @@ msgstr "/etc/mkinitcpio.confのHOOKS配列を読み取れませんでした。"
 msgid ""
 "The initramfs configuration is missing hooks required to find and mount the "
 "root filesystem."
-msgstr "initramfsの設定に、ルートファイルシステムの検出とマウントに必要なフックがありません。"
+msgstr ""
+"initramfsの設定に、ルートファイルシステムの検出とマウントに必要なフックがあり"
+"ません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 747
@@ -251,23 +265,27 @@ msgstr "現在のGRUB設定は別のBtrfsサブボリュームを参照してい
 # restore/backend/system_interface.py, line: 759
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:832
 msgid "No GRUB configuration file was found; the repair must create it."
-msgstr "GRUB設定ファイルが見つかりませんでした。修復時に作成する必要があります。"
+msgstr ""
+"GRUB設定ファイルが見つかりませんでした。修復時に作成する必要があります。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 773
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:846
 msgid "Btrfs reports device errors. Back up important data before writing."
-msgstr "Btrfsがデバイスエラーを報告しています。書き込む前に重要なデータをバックアップしてください。"
+msgstr ""
+"Btrfsがデバイスエラーを報告しています。書き込む前に重要なデータをバックアップ"
+"してください。"
 
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:864
 #, python-format
 msgid ""
 "GRUB is also installed on %s. The computer starts from only one disk: if it "
-"still stops at \"grub rescue\" after this repair, repeat the repair choosing"
-" that disk."
+"still stops at \"grub rescue\" after this repair, repeat the repair choosing "
+"that disk."
 msgstr ""
-"GRUBは%sにもインストールされています。コンピュータは1台のディスクからしか起動しません。この修復後も\"grub "
-"rescue\"で止まる場合は、そのディスクを選択して修復をやり直してください。"
+"GRUBは%sにもインストールされています。コンピュータは1台のディスクからしか起動"
+"しません。この修復後も\"grub rescue\"で止まる場合は、そのディスクを選択して修"
+"復をやり直してください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 813
@@ -287,7 +305,8 @@ msgstr "選択したブロックデバイスはもう存在しません: %s"
 # restore/backend/system_interface.py, line: 861
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:955
 msgid "The selected partition is not a validated EFI System Partition."
-msgstr "選択したパーティションは検証済みのEFIシステムパーティションではありません。"
+msgstr ""
+"選択したパーティションは検証済みのEFIシステムパーティションではありません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 868
@@ -296,13 +315,13 @@ msgid "The selected GPT disk has no BIOS boot partition."
 msgstr "選択したGPTディスクにBIOSブートパーティションがありません。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1183
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:968
-#: usr/share/biglinux/grub-restore/gui/window.py:1310
+#: usr/share/biglinux/grub-restore/gui/window.py:1350
 msgid "Invalid restore mode."
 msgstr "無効な復元モードです。"
 
@@ -318,7 +337,9 @@ msgstr "このGRUB復元バックエンドは現在x86-64のみに対応して�
 msgid ""
 "Package repair is supported only for BigLinux, Arch Linux, and Manjaro "
 "systems."
-msgstr "パッケージ修復はBigLinux、Arch Linux、Manjaroのシステムでのみサポートされています。"
+msgstr ""
+"パッケージ修復はBigLinux、Arch Linux、Manjaroのシステムでのみサポートされてい"
+"ます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 138
@@ -328,7 +349,7 @@ msgid "Failed to execute restore: %s"
 msgstr "復元の実行に失敗しました: %s"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/application.py, line: 59
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
@@ -373,15 +394,19 @@ msgstr "ライブモード"
 msgid ""
 "Use this tool from a live system to restore the bootloader of an installed "
 "Linux system."
-msgstr "インストール済みのLinuxシステムのブートローダーを復元するには、ライブシステムからこのツールを使用してください。"
+msgstr ""
+"インストール済みのLinuxシステムのブートローダーを復元するには、ライブシステム"
+"からこのツールを使用してください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 145
 #: usr/share/biglinux/grub-restore/gui/window.py:145
 msgid ""
-"If the installed system starts correctly, do not continue: no boot repair is"
-" necessary."
-msgstr "インストール済みのシステムが正常に起動する場合は、続行しないでください。ブートの修復は不要です。"
+"If the installed system starts correctly, do not continue: no boot repair is "
+"necessary."
+msgstr ""
+"インストール済みのシステムが正常に起動する場合は、続行しないでください。ブー"
+"トの修復は不要です。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 155
@@ -400,14 +425,14 @@ msgstr "検出開始"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
 #: usr/share/biglinux/grub-restore/gui/window.py:176
-#: usr/share/biglinux/grub-restore/gui/window.py:521
+#: usr/share/biglinux/grub-restore/gui/window.py:534
 msgid "Detecting Systems"
 msgstr "システムの検出"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
 #: usr/share/biglinux/grub-restore/gui/window.py:177
-#: usr/share/biglinux/grub-restore/gui/window.py:522
+#: usr/share/biglinux/grub-restore/gui/window.py:535
 msgid "Scanning your drives for Linux installations..."
 msgstr "ドライブをスキャンしてLinuxインストールを探しています..."
 
@@ -432,7 +457,7 @@ msgstr "2. ターゲットディスクを選択してください (MBR)"
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
 #: usr/share/biglinux/grub-restore/gui/window.py:212
-#: usr/share/biglinux/grub-restore/gui/window.py:1047
+#: usr/share/biglinux/grub-restore/gui/window.py:1087
 msgid "Continue"
 msgstr "続行"
 
@@ -441,21 +466,19 @@ msgstr "続行"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 537
 #: usr/share/biglinux/grub-restore/gui/window.py:229
-#: usr/share/biglinux/grub-restore/gui/window.py:425
-#: usr/share/biglinux/grub-restore/gui/window.py:1461
+#: usr/share/biglinux/grub-restore/gui/window.py:434
+#: usr/share/biglinux/grub-restore/gui/window.py:1501
 msgid "Go Back"
 msgstr "戻る"
 
-# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
-# line: 270
 #: usr/share/biglinux/grub-restore/gui/window.py:271
 msgid ""
-"Start with 'Diagnose and Repair Boot'. Package repair is needed only when "
-"GRUB itself is damaged or missing."
-msgstr "まず「ブートの診断と修復」を実行してください。パッケージ修復が必要なのは、GRUB自体が破損しているか見つからない場合だけです。"
+"After an update that left the system without starting, use 'Recover After an "
+"Update'. Otherwise start with 'Diagnose and Repair Boot'."
+msgstr ""
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 415
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
@@ -482,27 +505,40 @@ msgstr "設定の概要"
 msgid "Change Selection"
 msgstr "選択を変更"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:301
+msgid "Recover After an Update"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:303
+#: usr/share/biglinux/grub-restore/gui/window.py:955
+msgid ""
+"Requires internet. Updates the system, moves the login screen to Plasma "
+"Login, picks a video driver that works, and restores GRUB."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 300
-#: usr/share/biglinux/grub-restore/gui/window.py:301
+#: usr/share/biglinux/grub-restore/gui/window.py:310
 msgid "Diagnose and Repair Boot"
 msgstr "ブートの診断と修復"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 302
-#: usr/share/biglinux/grub-restore/gui/window.py:303
+#: usr/share/biglinux/grub-restore/gui/window.py:312
 msgid ""
 "Checks the root filesystem, rebuilds initramfs, reinstalls GRUB, and "
 "validates the result."
-msgstr "ルートファイルシステムを確認し、initramfsを再構築し、GRUBを再インストールして、結果を検証します。"
+msgstr ""
+"ルートファイルシステムを確認し、initramfsを再構築し、GRUBを再インストールし"
+"て、結果を検証します。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 433
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 132
-#: usr/share/biglinux/grub-restore/gui/window.py:310
+#: usr/share/biglinux/grub-restore/gui/window.py:319
 msgid "Intermediate Restore"
 msgstr "中間復元"
 
@@ -510,19 +546,20 @@ msgstr "中間復元"
 # line: 310
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
-#: usr/share/biglinux/grub-restore/gui/window.py:311
-#: usr/share/biglinux/grub-restore/gui/window.py:933
-msgid ""
-"Requires internet. Reinstalls the GRUB package and regenerates configs."
-msgstr "インターネット接続が必要です。GRUBパッケージを再インストールし、設定を再生成します。"
+#: usr/share/biglinux/grub-restore/gui/window.py:320
+#: usr/share/biglinux/grub-restore/gui/window.py:946
+msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
+msgstr ""
+"インターネット接続が必要です。GRUBパッケージを再インストールし、設定を再生成"
+"します。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 448
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 151
-#: usr/share/biglinux/grub-restore/gui/window.py:317
+#: usr/share/biglinux/grub-restore/gui/window.py:326
 msgid "Complete Restore"
 msgstr "完全復元"
 
@@ -530,71 +567,73 @@ msgstr "完全復元"
 # line: 318
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
-#: usr/share/biglinux/grub-restore/gui/window.py:319
-#: usr/share/biglinux/grub-restore/gui/window.py:937
+#: usr/share/biglinux/grub-restore/gui/window.py:328
+#: usr/share/biglinux/grub-restore/gui/window.py:950
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
-msgstr "インターネット接続が必要です。インストール済みのカーネルを置き換えずにシステムを更新し、GRUBを復元します。"
+msgstr ""
+"インターネット接続が必要です。インストール済みのカーネルを置き換えずにシステ"
+"ムを更新し、GRUBを復元します。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 469
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 173
-#: usr/share/biglinux/grub-restore/gui/window.py:326
+#: usr/share/biglinux/grub-restore/gui/window.py:335
 msgid "Interactive Terminal"
 msgstr "インタラクティブターミナル"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 470
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 174
-#: usr/share/biglinux/grub-restore/gui/window.py:327
+#: usr/share/biglinux/grub-restore/gui/window.py:336
 msgid "Opens a terminal inside the selected system."
 msgstr "選択したシステム内でターミナルを開きます。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 483
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 187
-#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:342
 msgid "Control Center"
 msgstr "コントロールセンター"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 484
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 188
-#: usr/share/biglinux/grub-restore/gui/window.py:334
+#: usr/share/biglinux/grub-restore/gui/window.py:343
 msgid "Opens the control center inside the selected system."
 msgstr "選択したシステム内のコントロールセンターを開きます。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 497
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 201
-#: usr/share/biglinux/grub-restore/gui/window.py:340
+#: usr/share/biglinux/grub-restore/gui/window.py:349
 msgid "Package Manager"
 msgstr "パッケージマネージャー"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 185
-#: usr/share/biglinux/grub-restore/gui/window.py:341
+#: usr/share/biglinux/grub-restore/gui/window.py:350
 msgid "Opens the package manager inside the selected system."
 msgstr "選択したシステム内でパッケージマネージャーを開きます。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 424
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
@@ -609,24 +648,24 @@ msgstr "選択したシステム内でパッケージマネージャーを開き
 # restore/gui/widgets/restore_options.py, line: 159
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 353
-#: usr/share/biglinux/grub-restore/gui/window.py:353
+#: usr/share/biglinux/grub-restore/gui/window.py:362
 msgid "Execute"
 msgstr "実行"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 223
-#: usr/share/biglinux/grub-restore/gui/window.py:395
+#: usr/share/biglinux/grub-restore/gui/window.py:404
 msgid "VTE terminal widget not available."
 msgstr "VTEターミナルウィジェットが利用できません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:406
+#: usr/share/biglinux/grub-restore/gui/window.py:415
 msgid "Close Terminal"
 msgstr "ターミナルを閉じる"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 664
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
@@ -635,19 +674,19 @@ msgstr "ターミナルを閉じる"
 # restore/gui/widgets/restore_options.py, line: 462
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 474
-#: usr/share/biglinux/grub-restore/gui/window.py:427
+#: usr/share/biglinux/grub-restore/gui/window.py:436
 msgid "Close"
 msgstr "閉じる"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 440
-#: usr/share/biglinux/grub-restore/gui/window.py:441
+#: usr/share/biglinux/grub-restore/gui/window.py:450
 msgid "Copy Log"
 msgstr "ログをコピー"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 442
-#: usr/share/biglinux/grub-restore/gui/window.py:443
+#: usr/share/biglinux/grub-restore/gui/window.py:452
 msgid "Save Log"
 msgstr "ログを保存"
 
@@ -657,305 +696,326 @@ msgstr "ログを保存"
 # line: 926
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
-#: usr/share/biglinux/grub-restore/gui/window.py:446
-#: usr/share/biglinux/grub-restore/gui/window.py:1017
-#: usr/share/biglinux/grub-restore/gui/window.py:1046
+#: usr/share/biglinux/grub-restore/gui/window.py:455
+#: usr/share/biglinux/grub-restore/gui/window.py:1038
+#: usr/share/biglinux/grub-restore/gui/window.py:1086
 msgid "Cancel"
 msgstr "キャンセル"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:458
+#: usr/share/biglinux/grub-restore/gui/window.py:467
 msgid "Operation Failed!"
 msgstr "操作に失敗しました！"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:460
+#: usr/share/biglinux/grub-restore/gui/window.py:469
 msgid "Boot Repair Completed"
 msgstr "ブートの修復が完了しました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:461
+#: usr/share/biglinux/grub-restore/gui/window.py:470
 msgid "Intermediate Restore Completed"
 msgstr "中間復元が完了しました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:462
+#: usr/share/biglinux/grub-restore/gui/window.py:471
 msgid "Complete Restore Completed"
 msgstr "完全復元が完了しました"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:472
+msgid "System Recovered"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:466
+#: usr/share/biglinux/grub-restore/gui/window.py:476
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
-msgstr "ルート設定、initramfs、GRUBのブートファイルを検証しました。コンピュータを再起動できます。"
+msgstr ""
+"ルート設定、initramfs、GRUBのブートファイルを検証しました。コンピュータを再起"
+"動できます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:468
+#: usr/share/biglinux/grub-restore/gui/window.py:478
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr "GRUBパッケージが再インストールされ、設定が再生成されました。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:469
+#: usr/share/biglinux/grub-restore/gui/window.py:479
 msgid "The system was updated and GRUB was restored."
 msgstr "システムを更新し、GRUBを復元しました。"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:481
+msgid ""
+"The system was updated, its login screen and video driver were checked, and "
+"GRUB was restored. You can now restart your computer."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:472
+#: usr/share/biglinux/grub-restore/gui/window.py:485
 msgid "Operation Completed Successfully!"
 msgstr "操作が正常に完了しました！"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:474
+#: usr/share/biglinux/grub-restore/gui/window.py:487
 msgid "You can now close this tool and restart your computer."
 msgstr "このツールを閉じて、コンピュータを再起動できます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:482
+#: usr/share/biglinux/grub-restore/gui/window.py:495
 msgid "Copy"
 msgstr "コピー"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:483
+#: usr/share/biglinux/grub-restore/gui/window.py:496
 msgid "Paste"
 msgstr "貼り付け"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:531
+#: usr/share/biglinux/grub-restore/gui/window.py:544
 msgid "Detection Failed"
 msgstr "検出に失敗しました"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:546
+#: usr/share/biglinux/grub-restore/gui/window.py:559
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
 "installed on it can be found and repaired."
 msgstr ""
-"%(device)s (%(size)s)は暗号化されています。インストールされているシステムを検出して修復できるよう、パスフレーズを入力してください。"
+"%(device)s (%(size)s)は暗号化されています。インストールされているシステムを検"
+"出して修復できるよう、パスフレーズを入力してください。"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:554
+#: usr/share/biglinux/grub-restore/gui/window.py:567
 msgid "Unlock the Encrypted Partition"
 msgstr "暗号化パーティションのロック解除"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:555
+#: usr/share/biglinux/grub-restore/gui/window.py:568
 msgid "Passphrase"
 msgstr "パスフレーズ"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:561
+#: usr/share/biglinux/grub-restore/gui/window.py:574
 msgid "Skip"
 msgstr "スキップ"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:562
+#: usr/share/biglinux/grub-restore/gui/window.py:575
 msgid "Unlock"
 msgstr "ロック解除"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:583
+#: usr/share/biglinux/grub-restore/gui/window.py:596
 msgid "Unlocking the Encrypted Partition"
 msgstr "暗号化パーティションのロックを解除しています"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:593
+#: usr/share/biglinux/grub-restore/gui/window.py:606
 msgid "Unlock Failed"
 msgstr "ロック解除に失敗しました"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:599
+#: usr/share/biglinux/grub-restore/gui/window.py:612
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
-msgstr "パスフレーズが受け付けられませんでした。キーボードレイアウトを確認して、もう一度お試しください。"
+msgstr ""
+"パスフレーズが受け付けられませんでした。キーボードレイアウトを確認して、もう"
+"一度お試しください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:625
+#: usr/share/biglinux/grub-restore/gui/window.py:638
 msgid "No Systems Found"
 msgstr "システムが見つかりません"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:625
+#: usr/share/biglinux/grub-restore/gui/window.py:638
 msgid "No Linux installations could be detected on your drives."
 msgstr "ドライブ上にLinuxインストールが検出されませんでした。"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:647
 msgid "Partition:"
 msgstr "パーティション:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:647
 msgid "FS:"
 msgstr "ファイルシステム:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:634
-#: usr/share/biglinux/grub-restore/gui/window.py:691
+#: usr/share/biglinux/grub-restore/gui/window.py:647
+#: usr/share/biglinux/grub-restore/gui/window.py:704
 msgid "N/A"
 msgstr "なし"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:647
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:673
+#: usr/share/biglinux/grub-restore/gui/window.py:686
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
-msgstr "検証済みのEFIシステムパーティションのみ表示されます。信頼度が高い場合は、最適な候補が自動的に選択されます。"
+msgstr ""
+"検証済みのEFIシステムパーティションのみ表示されます。信頼度が高い場合は、最適"
+"な候補が自動的に選択されます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:684
+#: usr/share/biglinux/grub-restore/gui/window.py:697
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
 "table."
 msgstr ""
-"検証済みのEFIシステムパーティションが見つかりませんでした。インストール済みのシステムと同じファームウェアモードでライブシステムを再起動するか、ディスクのパーティションテーブルを確認してください。"
+"検証済みのEFIシステムパーティションが見つかりませんでした。インストール済みの"
+"システムと同じファームウェアモードでライブシステムを再起動するか、ディスクの"
+"パーティションテーブルを確認してください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:688
+#: usr/share/biglinux/grub-restore/gui/window.py:701
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • ディスク %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:696
-#: usr/share/biglinux/grub-restore/gui/window.py:739
+#: usr/share/biglinux/grub-restore/gui/window.py:709
+#: usr/share/biglinux/grub-restore/gui/window.py:752
 msgid "Recommended"
 msgstr "推奨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:719
+#: usr/share/biglinux/grub-restore/gui/window.py:732
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
-msgstr "レガシーモードではGRUBをディスク全体に書き込みます。続行する前にモデルとサイズを確認してください。"
+msgstr ""
+"レガシーモードではGRUBをディスク全体に書き込みます。続行する前にモデルとサイ"
+"ズを確認してください。"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:741
 msgid "Model:"
 msgstr "モデル:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:741
 msgid "Partition Table:"
 msgstr "パーティションテーブル:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:734
+#: usr/share/biglinux/grub-restore/gui/window.py:747
 msgid "Has GRUB"
 msgstr "GRUBあり"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:735
+#: usr/share/biglinux/grub-restore/gui/window.py:748
 msgid "GRUB is already installed on this disk."
 msgstr "このディスクにはすでにGRUBがインストールされています。"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:741
+#: usr/share/biglinux/grub-restore/gui/window.py:754
 msgid "This disk holds the system's /boot."
 msgstr "このディスクにはシステムの/bootがあります。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:803
+#: usr/share/biglinux/grub-restore/gui/window.py:816
 msgid "Verifying Selection"
 msgstr "選択内容を確認しています"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:805
+#: usr/share/biglinux/grub-restore/gui/window.py:818
 msgid "Mounting the selected system safely for verification..."
 msgstr "確認のため、選択したシステムを安全にマウントしています..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:818
+#: usr/share/biglinux/grub-restore/gui/window.py:831
 msgid "Failed to mount the selected system for verification:"
 msgstr "選択したシステムを確認用にマウントできませんでした:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:863
+#: usr/share/biglinux/grub-restore/gui/window.py:876
 msgid "Mount Failed"
 msgstr "マウントに失敗しました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:883
+#: usr/share/biglinux/grub-restore/gui/window.py:896
 msgid "Live Boot Mode"
 msgstr "ライブシステムの起動モード"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:897
 msgid "Secure Boot"
 msgstr "セキュアブート"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:897
 msgid "Enabled"
 msgstr "有効"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:897
 msgid "Disabled"
 msgstr "無効"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:885
+#: usr/share/biglinux/grub-restore/gui/window.py:898
 msgid "Selected System"
 msgstr "選択したシステム"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:887
+#: usr/share/biglinux/grub-restore/gui/window.py:900
 msgid "Selected Partition"
 msgstr "選択したパーティション"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:890
+#: usr/share/biglinux/grub-restore/gui/window.py:903
 msgid "Partition UUID"
 msgstr "パーティションUUID"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:895
+#: usr/share/biglinux/grub-restore/gui/window.py:908
 msgid "Ready for repair"
 msgstr "修復の準備ができました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:896
+#: usr/share/biglinux/grub-restore/gui/window.py:909
 msgid "Boot issues detected; repair is recommended"
 msgstr "ブートの問題が検出されました。修復をお勧めします"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:897
+#: usr/share/biglinux/grub-restore/gui/window.py:910
 msgid "Root configuration repair requires confirmation"
 msgstr "ルート設定の修復には確認が必要です"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:898
+#: usr/share/biglinux/grub-restore/gui/window.py:911
 msgid "Repair blocked; review the detected errors"
 msgstr "修復がブロックされました。検出されたエラーを確認してください"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:899
+#: usr/share/biglinux/grub-restore/gui/window.py:912
 msgid "Unknown status"
 msgstr "不明な状態"
 
@@ -963,112 +1023,116 @@ msgstr "不明な状態"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:900
-#: usr/share/biglinux/grub-restore/gui/window.py:971
+#: usr/share/biglinux/grub-restore/gui/window.py:913
+#: usr/share/biglinux/grub-restore/gui/window.py:992
 msgid "Boot Check"
 msgstr "ブートチェック"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:902
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Detected Root Subvolume"
 msgstr "検出されたルートサブボリューム"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:904
+#: usr/share/biglinux/grub-restore/gui/window.py:917
 msgid "Configured Root"
 msgstr "設定されたルート"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:907
+#: usr/share/biglinux/grub-restore/gui/window.py:920
 msgid "Target (EFI Restore)"
 msgstr "ターゲット (EFI復元)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:923
 msgid "Target (Legacy Restore)"
 msgstr "ターゲット (レガシー復元)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:913
+#: usr/share/biglinux/grub-restore/gui/window.py:926
 msgid "Disk Details"
 msgstr "ディスクの詳細"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:946
-msgid ""
-"Package repair is available only for BigLinux, Arch Linux, and Manjaro."
+#: usr/share/biglinux/grub-restore/gui/window.py:964
+msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr "パッケージ修復はBigLinux、Arch Linux、Manjaroでのみ利用できます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:949
+#: usr/share/biglinux/grub-restore/gui/window.py:967
+#: usr/share/biglinux/grub-restore/gui/window.py:970
 msgid "Complete system update is unavailable for this distribution."
 msgstr "このディストリビューションでは完全なシステム更新を利用できません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:954
+#: usr/share/biglinux/grub-restore/gui/window.py:975
 msgid "Secure Boot Is Enabled"
 msgstr "セキュアブートが有効です"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:956
+#: usr/share/biglinux/grub-restore/gui/window.py:977
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
 msgstr ""
-"GRUBファイルは復元できますが、ファームウェアが署名のないブートローダーを拒否する可能性があります。再起動する前に、ディストリビューションのセキュアブート対応を確認してください。"
+"GRUBファイルは復元できますが、ファームウェアが署名のないブートローダーを拒否"
+"する可能性があります。再起動する前に、ディストリビューションのセキュアブート"
+"対応を確認してください。"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:959
-#: usr/share/biglinux/grub-restore/gui/window.py:974
-#: usr/share/biglinux/grub-restore/gui/window.py:990
+#: usr/share/biglinux/grub-restore/gui/window.py:980
+#: usr/share/biglinux/grub-restore/gui/window.py:995
+#: usr/share/biglinux/grub-restore/gui/window.py:1011
 msgid "OK"
 msgstr "OK"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:964
+#: usr/share/biglinux/grub-restore/gui/window.py:985
 msgid "Boot Repair Is Blocked"
 msgstr "ブートの修復がブロックされています"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:965
+#: usr/share/biglinux/grub-restore/gui/window.py:986
 msgid "Root Configuration Problem Detected"
 msgstr "ルート設定の問題が検出されました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:966
+#: usr/share/biglinux/grub-restore/gui/window.py:987
 msgid "Boot Problems Detected"
 msgstr "ブートの問題が検出されました"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:1006
 msgid "No Internet Connection Detected"
 msgstr "インターネット接続が検出されませんでした"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:987
+#: usr/share/biglinux/grub-restore/gui/window.py:1008
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
 msgstr ""
-"中間復元と完全復元には、パッケージをダウンロードするためのインターネット接続が必要です。コンピュータがオフラインの場合、これらのオプションは失敗する可能性があります。"
+"中間復元と完全復元には、パッケージをダウンロードするためのインターネット接続"
+"が必要です。コンピュータがオフラインの場合、これらのオプションは失敗する可能"
+"性があります。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
+#: usr/share/biglinux/grub-restore/gui/window.py:1029
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1076,57 +1140,83 @@ msgstr "ルートまたはinitramfsの設定を修正する前にバックアッ
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1014
+#: usr/share/biglinux/grub-restore/gui/window.py:1035
 msgid "Confirm Boot Configuration Repair"
 msgstr "ブート設定の修復の確認"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1018
+#: usr/share/biglinux/grub-restore/gui/window.py:1039
 msgid "Repair and Continue"
 msgstr "修復して続行"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
+# line: 952
+#: usr/share/biglinux/grub-restore/gui/window.py:1061
+msgid ""
+"This operation changes packages in the installed system. Keep the computer "
+"connected to power and do not close the application."
+msgstr ""
+"この操作はインストール済みのシステムのパッケージを変更します。コンピュータを"
+"電源に接続したままにし、アプリケーションを閉じないでください。"
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1065
+msgid "This will:"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1067
+msgid "update every package of the installed system;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1070
+msgid ""
+"replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
+"screen;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1074
+msgid ""
+"install the video driver this hardware can use, such as nouveau for NVIDIA "
+"cards too old for the current driver;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1077
+msgid "reinstall GRUB in the boot partition and in the system."
+msgstr ""
+
+# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1041
+#: usr/share/biglinux/grub-restore/gui/window.py:1083
 msgid "Confirm Package Repair"
 msgstr "パッケージ修復の確認"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
-# line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1043
-msgid ""
-"This operation changes packages in the installed system. Keep the computer "
-"connected to power and do not close the application."
-msgstr "この操作はインストール済みのシステムのパッケージを変更します。コンピュータを電源に接続したままにし、アプリケーションを閉じないでください。"
-
+# line: 475
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 475
-# 
-# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
-# line: 475
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1084
+#: usr/share/biglinux/grub-restore/gui/window.py:1124
 msgid "Restore in Progress..."
 msgstr "復元中..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1092
+#: usr/share/biglinux/grub-restore/gui/window.py:1132
 msgid "Preparing Interactive Session..."
 msgstr "インタラクティブセッションを準備中..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1105
+#: usr/share/biglinux/grub-restore/gui/window.py:1145
 msgid "Cancelling and cleaning up..."
 msgstr "キャンセルしてクリーンアップしています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1116
+#: usr/share/biglinux/grub-restore/gui/window.py:1156
 msgid "Save Restore Log"
 msgstr "復元ログの保存"
 
@@ -1134,163 +1224,167 @@ msgstr "復元ログの保存"
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1139
-#: usr/share/biglinux/grub-restore/gui/window.py:1141
+#: usr/share/biglinux/grub-restore/gui/window.py:1179
+#: usr/share/biglinux/grub-restore/gui/window.py:1181
 msgid "Could Not Save Log"
 msgstr "ログを保存できませんでした"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1173
+#: usr/share/biglinux/grub-restore/gui/window.py:1213
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "復元プロセスがコード%dで終了しました。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1211
+#: usr/share/biglinux/grub-restore/gui/window.py:1251
 msgid "Preparing mount points..."
 msgstr "マウントポイントを準備しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1212
+#: usr/share/biglinux/grub-restore/gui/window.py:1252
 msgid "Preparing the package database..."
 msgstr "パッケージデータベースを準備しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1213
+#: usr/share/biglinux/grub-restore/gui/window.py:1253
 msgid "Refreshing package signing keys..."
 msgstr "パッケージ署名鍵を更新しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1214
+#: usr/share/biglinux/grub-restore/gui/window.py:1254
 msgid "Updating the installed system..."
 msgstr "インストール済みのシステムを更新しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1215
+#: usr/share/biglinux/grub-restore/gui/window.py:1255
 msgid "Reinstalling the GRUB package..."
 msgstr "GRUBパッケージを再インストールしています..."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1216
+#: usr/share/biglinux/grub-restore/gui/window.py:1256
 msgid "Installing GRUB for EFI..."
 msgstr "EFI用のGRUBをインストールしています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1217
+#: usr/share/biglinux/grub-restore/gui/window.py:1257
 msgid "Installing GRUB in Legacy mode..."
 msgstr "レガシーモードでGRUBをインストールしています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1218
+#: usr/share/biglinux/grub-restore/gui/window.py:1258
 msgid "Regenerating initramfs..."
 msgstr "initramfsを再生成しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1219
+#: usr/share/biglinux/grub-restore/gui/window.py:1259
 msgid "Generating the GRUB configuration..."
 msgstr "GRUB設定を生成しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1221
+#: usr/share/biglinux/grub-restore/gui/window.py:1261
 msgid "Repairing the root filesystem configuration..."
 msgstr "ルートファイルシステムの設定を修復しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1223
+#: usr/share/biglinux/grub-restore/gui/window.py:1263
 msgid "Repairing the initramfs configuration..."
 msgstr "initramfsの設定を修復しています..."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1224
+#: usr/share/biglinux/grub-restore/gui/window.py:1264
 msgid "Validating the repaired boot files..."
 msgstr "修復したブートファイルを検証しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1225
+#: usr/share/biglinux/grub-restore/gui/window.py:1265
 msgid "Checking the GRUB configuration..."
 msgstr "GRUB設定を確認しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1226
+#: usr/share/biglinux/grub-restore/gui/window.py:1266
 msgid "Finishing the restore..."
 msgstr "復元を完了しています..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1240
+#: usr/share/biglinux/grub-restore/gui/window.py:1280
 msgid "The selected root UUID changed after detection. Run detection again."
-msgstr "検出後に、選択したルートのUUIDが変更されました。もう一度検出を実行してください。"
+msgstr ""
+"検出後に、選択したルートのUUIDが変更されました。もう一度検出を実行してくださ"
+"い。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1249
+#: usr/share/biglinux/grub-restore/gui/window.py:1289
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "生成されたGRUB設定がないか、空です。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1252
+#: usr/share/biglinux/grub-restore/gui/window.py:1292
 msgid "No bootable kernel image was found after the repair."
 msgstr "修復後に起動可能なカーネルイメージが見つかりませんでした。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1255
+#: usr/share/biglinux/grub-restore/gui/window.py:1295
 msgid "No initramfs image was found after regeneration."
 msgstr "再生成後にinitramfsイメージが見つかりませんでした。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1258
+#: usr/share/biglinux/grub-restore/gui/window.py:1298
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr "生成されたGRUB設定が、選択したルートのUUIDを参照していません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1261
+#: usr/share/biglinux/grub-restore/gui/window.py:1301
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
-msgstr "生成されたGRUB設定が、検出したBtrfsルートサブボリュームを参照していません。"
+msgstr ""
+"生成されたGRUB設定が、検出したBtrfsルートサブボリュームを参照していません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1264
+#: usr/share/biglinux/grub-restore/gui/window.py:1304
 msgid "GRUB was restored, but a filesystem could not be unmounted."
-msgstr "GRUBは復元されましたが、ファイルシステムをアンマウントできませんでした。"
+msgstr ""
+"GRUBは復元されましたが、ファイルシステムをアンマウントできませんでした。"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1271
-#: usr/share/biglinux/grub-restore/gui/window.py:1300
+#: usr/share/biglinux/grub-restore/gui/window.py:1311
+#: usr/share/biglinux/grub-restore/gui/window.py:1340
 msgid "VTE Terminal not available."
 msgstr "VTEターミナルは利用できません。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1284
+#: usr/share/biglinux/grub-restore/gui/window.py:1324
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1301,56 +1395,58 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 565
-#: usr/share/biglinux/grub-restore/gui/window.py:1294
+#: usr/share/biglinux/grub-restore/gui/window.py:1334
 #, python-format
 msgid "Failed to remove pacman lock: %s"
 msgstr "pacmanロックの削除に失敗しました: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1316
+#: usr/share/biglinux/grub-restore/gui/window.py:1356
 msgid "Interactive Session: Control Center"
 msgstr "インタラクティブセッション: コントロールセンター"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 551
-#: usr/share/biglinux/grub-restore/gui/window.py:1317
+#: usr/share/biglinux/grub-restore/gui/window.py:1357
 msgid "Interactive Session: Package Manager"
 msgstr "インタラクティブセッション: パッケージマネージャー"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1360
+#: usr/share/biglinux/grub-restore/gui/window.py:1400
 msgid "Cleaning up session..."
 msgstr "セッションをクリーンアップ中..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1388
+#: usr/share/biglinux/grub-restore/gui/window.py:1428
 msgid "The operation was cancelled. Review the log for cleanup details."
-msgstr "操作はキャンセルされました。クリーンアップの詳細はログを確認してください。"
+msgstr ""
+"操作はキャンセルされました。クリーンアップの詳細はログを確認してください。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1423
+#: usr/share/biglinux/grub-restore/gui/window.py:1463
 msgid "A restore operation is still running"
 msgstr "復元操作がまだ実行中です"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1424
-msgid ""
-"Closing now will cancel the operation and clean up mounted filesystems."
-msgstr "今閉じると操作がキャンセルされ、マウントされたファイルシステムがクリーンアップされます。"
+#: usr/share/biglinux/grub-restore/gui/window.py:1464
+msgid "Closing now will cancel the operation and clean up mounted filesystems."
+msgstr ""
+"今閉じると操作がキャンセルされ、マウントされたファイルシステムがクリーンアッ"
+"プされます。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1426
+#: usr/share/biglinux/grub-restore/gui/window.py:1466
 msgid "Keep Running"
 msgstr "実行を続ける"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1427
+#: usr/share/biglinux/grub-restore/gui/window.py:1467
 msgid "Cancel and Close"
 msgstr "キャンセルして閉じる"
