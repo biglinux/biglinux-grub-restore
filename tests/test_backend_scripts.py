@@ -240,6 +240,7 @@ manjaro-chroot() {
     "pacman -Q sddm-kcm") return 1 ;;
     "pacman --noconfirm -S --needed "*) return "$install_status" ;;
     "test -x /usr/bin/big-driver-manager-cli") return 0 ;;
+    "big-driver-manager-cli gpu install --help") printf '  --no-load\n' ;;
     "pacman -Q nvidia-470xx-utils") return 1 ;;
     "sh -c "*) printf 'autologin %s\n' "${!#}" >>"$MOUNT_POINT/calls" ;;
     esac
@@ -275,7 +276,7 @@ def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
     assert "systemctl enable --force plasmalogin.service" in calls
     assert "pacman --noconfirm -R sddm" in calls
     # The driver comes first: Plasma Login draws with it.
-    assert calls.index("big-driver-manager-cli gpu install") < calls.index(
+    assert calls.index("big-driver-manager-cli gpu install --no-load") < calls.index(
         "systemctl enable --force plasmalogin.service"
     )
 
@@ -285,7 +286,7 @@ def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
 
     assert not any(call.startswith("systemctl") for call in calls)
     assert "pacman --noconfirm -R sddm" not in calls
-    assert "big-driver-manager-cli gpu install" in calls
+    assert "big-driver-manager-cli gpu install --no-load" in calls
 
 
 def test_sddm_autologin_follows_sddm_precedence(tmp_path):

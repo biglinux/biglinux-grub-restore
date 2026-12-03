@@ -1291,6 +1291,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "The driver manager is not installed, so the video driver was not checked.": _(
                 "The driver manager is not installed, so the video driver was not checked."
             ),
+            "The driver manager is too old to change the driver from a live system; the one installed stays.": _(
+                "The driver manager is too old to change the driver from a live system; the one installed stays."
+            ),
             "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept.": _(
                 "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
             ),

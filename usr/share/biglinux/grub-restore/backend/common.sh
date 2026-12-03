@@ -460,12 +460,18 @@ sddm_autologin_user() {
 # in by itself. A step that fails is reported and GRUB is still restored.
 repair_desktop_after_update() {
     local user="" files=() config remove=() package
-    if chroot_has big-driver-manager-cli; then
-        show_progress "Choosing a video driver for this hardware"
-        manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install \
-            || warn_step "The video driver could not be changed; the one installed stays."
-    else
+    # --no-load keeps the driver manager from loading modules into the kernel of
+    # the live medium, which would take the rescue session's own devices; a
+    # version without it is not run at all.
+    if ! chroot_has big-driver-manager-cli; then
         warn_step "The driver manager is not installed, so the video driver was not checked."
+    elif ! manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install --help 2>/dev/null \
+        | grep -q -- --no-load; then
+        warn_step "The driver manager is too old to change the driver from a live system; the one installed stays."
+    else
+        show_progress "Choosing a video driver for this hardware"
+        manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install --no-load \
+            || warn_step "The video driver could not be changed; the one installed stays."
     fi
 
     manjaro-chroot "$MOUNT_POINT" pacman -Q sddm >/dev/null 2>&1 || return 0

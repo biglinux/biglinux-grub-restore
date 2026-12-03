@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:32-0300\n"
+"POT-Creation-Date: 2026-12-03 15:03-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: hr\n"
 "Language: hr\n"
@@ -81,7 +81,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:441
-#: usr/share/biglinux/grub-restore/gui/window.py:703
+#: usr/share/biglinux/grub-restore/gui/window.py:708
 msgid "Unknown disk"
 msgstr "Nepoznati disk"
 
@@ -151,7 +151,7 @@ msgstr "Nijedan sustav nije odabran."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:678
-#: usr/share/biglinux/grub-restore/gui/window.py:1274
+#: usr/share/biglinux/grub-restore/gui/window.py:1316
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr ""
 "Odabrana korijenska particija ne sadrži prepoznatljivu instalaciju Linuxa."
@@ -163,7 +163,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:684
-#: usr/share/biglinux/grub-restore/gui/window.py:1277
+#: usr/share/biglinux/grub-restore/gui/window.py:1319
 msgid "The selected root filesystem has no UUID."
 msgstr "Odabrani korijenski datotečni sustav nema UUID."
 
@@ -215,7 +215,7 @@ msgstr "Nije pronađena slika initramfs; popravak je mora ponovno stvoriti."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:762
-#: usr/share/biglinux/grub-restore/gui/window.py:1283
+#: usr/share/biglinux/grub-restore/gui/window.py:1325
 msgid "No supported initramfs generator was found in the installed system."
 msgstr "U instaliranom sustavu nije pronađen podržani generator za initramfs."
 
@@ -226,7 +226,7 @@ msgstr "U instaliranom sustavu nije pronađen podržani generator za initramfs."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:777
-#: usr/share/biglinux/grub-restore/gui/window.py:1286
+#: usr/share/biglinux/grub-restore/gui/window.py:1328
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Nije pronađen predložak za mkinitcpio; initramfs se ne može sigurno ponovno "
@@ -319,7 +319,7 @@ msgstr "Odabrani GPT disk nema BIOS boot particiju."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:968
-#: usr/share/biglinux/grub-restore/gui/window.py:1350
+#: usr/share/biglinux/grub-restore/gui/window.py:1392
 msgid "Invalid restore mode."
 msgstr "Neispravan način obnove."
 
@@ -363,31 +363,31 @@ msgstr "Alat za obnovu GRUB pokretača."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 28
-#: usr/share/biglinux/grub-restore/gui/window.py:31
+#: usr/share/biglinux/grub-restore/gui/window.py:35
 msgid "Restore the installed system"
 msgstr "Obnovi instalirani sustav"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 53
-#: usr/share/biglinux/grub-restore/gui/window.py:91
+#: usr/share/biglinux/grub-restore/gui/window.py:96
 msgid "About"
 msgstr "O programu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 54
-#: usr/share/biglinux/grub-restore/gui/window.py:92
+#: usr/share/biglinux/grub-restore/gui/window.py:97
 msgid "Quit"
 msgstr "Izlaz"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 130
-#: usr/share/biglinux/grub-restore/gui/window.py:130
+#: usr/share/biglinux/grub-restore/gui/window.py:135
 msgid "LIVE MODE"
 msgstr "NAČIN RADA UŽIVO"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 135
-#: usr/share/biglinux/grub-restore/gui/window.py:135
+#: usr/share/biglinux/grub-restore/gui/window.py:140
 msgid ""
 "Use this tool from a live system to restore the bootloader of an installed "
 "Linux system."
@@ -397,7 +397,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 145
-#: usr/share/biglinux/grub-restore/gui/window.py:145
+#: usr/share/biglinux/grub-restore/gui/window.py:150
 msgid ""
 "If the installed system starts correctly, do not continue: no boot repair is "
 "necessary."
@@ -407,13 +407,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 155
-#: usr/share/biglinux/grub-restore/gui/window.py:155
+#: usr/share/biglinux/grub-restore/gui/window.py:160
 msgid "Boot repair can also work with other Linux distributions."
 msgstr "Popravak pokretanja može raditi i s drugim Linux distribucijama."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 98
-#: usr/share/biglinux/grub-restore/gui/window.py:163
+#: usr/share/biglinux/grub-restore/gui/window.py:168
 msgid "Start Detection"
 msgstr "Pokreni otkrivanje"
 
@@ -421,40 +421,40 @@ msgstr "Pokreni otkrivanje"
 # line: 109
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
-#: usr/share/biglinux/grub-restore/gui/window.py:176
-#: usr/share/biglinux/grub-restore/gui/window.py:534
+#: usr/share/biglinux/grub-restore/gui/window.py:181
+#: usr/share/biglinux/grub-restore/gui/window.py:539
 msgid "Detecting Systems"
 msgstr "Otkrivanje sustava"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
-#: usr/share/biglinux/grub-restore/gui/window.py:177
-#: usr/share/biglinux/grub-restore/gui/window.py:535
+#: usr/share/biglinux/grub-restore/gui/window.py:182
+#: usr/share/biglinux/grub-restore/gui/window.py:540
 msgid "Scanning your drives for Linux installations..."
 msgstr "Pretraživanje vaših diskova za instalacije Linuxa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 126
-#: usr/share/biglinux/grub-restore/gui/window.py:202
+#: usr/share/biglinux/grub-restore/gui/window.py:207
 msgid "1. Select Linux System to Restore"
 msgstr "1. Odaberite Linux sustav za obnovu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 362
-#: usr/share/biglinux/grub-restore/gui/window.py:205
+#: usr/share/biglinux/grub-restore/gui/window.py:210
 msgid "2. Select Target EFI Partition"
 msgstr "2. Odaberite ciljanu EFI particiju"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 137
-#: usr/share/biglinux/grub-restore/gui/window.py:206
+#: usr/share/biglinux/grub-restore/gui/window.py:211
 msgid "2. Select Target Disk (MBR)"
 msgstr "2. Odaberite ciljani disk (MBR)"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
-#: usr/share/biglinux/grub-restore/gui/window.py:212
-#: usr/share/biglinux/grub-restore/gui/window.py:1087
+#: usr/share/biglinux/grub-restore/gui/window.py:217
+#: usr/share/biglinux/grub-restore/gui/window.py:1092
 msgid "Continue"
 msgstr "Nastavi"
 
@@ -462,13 +462,13 @@ msgstr "Nastavi"
 # line: 247
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 537
-#: usr/share/biglinux/grub-restore/gui/window.py:229
-#: usr/share/biglinux/grub-restore/gui/window.py:434
-#: usr/share/biglinux/grub-restore/gui/window.py:1501
+#: usr/share/biglinux/grub-restore/gui/window.py:234
+#: usr/share/biglinux/grub-restore/gui/window.py:439
+#: usr/share/biglinux/grub-restore/gui/window.py:1549
 msgid "Go Back"
 msgstr "Natrag"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:271
+#: usr/share/biglinux/grub-restore/gui/window.py:276
 msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
@@ -480,34 +480,34 @@ msgstr ""
 # line: 415
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 77
-#: usr/share/biglinux/grub-restore/gui/window.py:278
+#: usr/share/biglinux/grub-restore/gui/window.py:283
 msgid "Restore Methods"
 msgstr "Metode obnove"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 175
-#: usr/share/biglinux/grub-restore/gui/window.py:279
+#: usr/share/biglinux/grub-restore/gui/window.py:284
 msgid "Interactive Tools"
 msgstr "Interaktivni alati"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 181
-#: usr/share/biglinux/grub-restore/gui/window.py:281
+#: usr/share/biglinux/grub-restore/gui/window.py:286
 msgid "Configuration Summary"
 msgstr "Sažetak konfiguracije"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 288
-#: usr/share/biglinux/grub-restore/gui/window.py:289
+#: usr/share/biglinux/grub-restore/gui/window.py:294
 msgid "Change Selection"
 msgstr "Promijeni odabir"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:301
+#: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:303
-#: usr/share/biglinux/grub-restore/gui/window.py:955
+#: usr/share/biglinux/grub-restore/gui/window.py:308
+#: usr/share/biglinux/grub-restore/gui/window.py:960
 msgid ""
 "Requires internet. Updates the system, moves the login screen to Plasma "
 "Login, picks a video driver that works, and restores GRUB."
@@ -515,13 +515,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 300
-#: usr/share/biglinux/grub-restore/gui/window.py:310
+#: usr/share/biglinux/grub-restore/gui/window.py:315
 msgid "Diagnose and Repair Boot"
 msgstr "Dijagnosticiraj i popravi pokretanje"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 302
-#: usr/share/biglinux/grub-restore/gui/window.py:312
+#: usr/share/biglinux/grub-restore/gui/window.py:317
 msgid ""
 "Checks the root filesystem, rebuilds initramfs, reinstalls GRUB, and "
 "validates the result."
@@ -535,7 +535,7 @@ msgstr ""
 # line: 433
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 132
-#: usr/share/biglinux/grub-restore/gui/window.py:319
+#: usr/share/biglinux/grub-restore/gui/window.py:324
 msgid "Intermediate Restore"
 msgstr "Srednja obnova"
 
@@ -543,8 +543,8 @@ msgstr "Srednja obnova"
 # line: 310
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
-#: usr/share/biglinux/grub-restore/gui/window.py:320
-#: usr/share/biglinux/grub-restore/gui/window.py:946
+#: usr/share/biglinux/grub-restore/gui/window.py:325
+#: usr/share/biglinux/grub-restore/gui/window.py:951
 msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
 msgstr ""
 "Zahtijeva internet. Ponovno instalira GRUB paket i ponovno stvara "
@@ -556,7 +556,7 @@ msgstr ""
 # line: 448
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 151
-#: usr/share/biglinux/grub-restore/gui/window.py:326
+#: usr/share/biglinux/grub-restore/gui/window.py:331
 msgid "Complete Restore"
 msgstr "Potpuna obnova"
 
@@ -564,8 +564,8 @@ msgstr "Potpuna obnova"
 # line: 318
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
-#: usr/share/biglinux/grub-restore/gui/window.py:328
-#: usr/share/biglinux/grub-restore/gui/window.py:950
+#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:955
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
@@ -579,7 +579,7 @@ msgstr ""
 # line: 469
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 173
-#: usr/share/biglinux/grub-restore/gui/window.py:335
+#: usr/share/biglinux/grub-restore/gui/window.py:340
 msgid "Interactive Terminal"
 msgstr "Interaktivni terminal"
 
@@ -589,7 +589,7 @@ msgstr "Interaktivni terminal"
 # line: 470
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 174
-#: usr/share/biglinux/grub-restore/gui/window.py:336
+#: usr/share/biglinux/grub-restore/gui/window.py:341
 msgid "Opens a terminal inside the selected system."
 msgstr "Otvara terminal unutar odabranog sustava."
 
@@ -599,7 +599,7 @@ msgstr "Otvara terminal unutar odabranog sustava."
 # line: 483
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 187
-#: usr/share/biglinux/grub-restore/gui/window.py:342
+#: usr/share/biglinux/grub-restore/gui/window.py:347
 msgid "Control Center"
 msgstr "Kontrolni centar"
 
@@ -609,7 +609,7 @@ msgstr "Kontrolni centar"
 # line: 484
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 188
-#: usr/share/biglinux/grub-restore/gui/window.py:343
+#: usr/share/biglinux/grub-restore/gui/window.py:348
 msgid "Opens the control center inside the selected system."
 msgstr "Otvara kontrolni centar unutar odabranog sustava."
 
@@ -619,13 +619,13 @@ msgstr "Otvara kontrolni centar unutar odabranog sustava."
 # line: 497
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 201
-#: usr/share/biglinux/grub-restore/gui/window.py:349
+#: usr/share/biglinux/grub-restore/gui/window.py:354
 msgid "Package Manager"
 msgstr "Upravitelj paketa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 185
-#: usr/share/biglinux/grub-restore/gui/window.py:350
+#: usr/share/biglinux/grub-restore/gui/window.py:355
 msgid "Opens the package manager inside the selected system."
 msgstr "Otvara upravitelj paketa unutar odabranog sustava."
 
@@ -645,19 +645,19 @@ msgstr "Otvara upravitelj paketa unutar odabranog sustava."
 # restore/gui/widgets/restore_options.py, line: 159
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 353
-#: usr/share/biglinux/grub-restore/gui/window.py:362
+#: usr/share/biglinux/grub-restore/gui/window.py:367
 msgid "Execute"
 msgstr "Izvrši"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 223
-#: usr/share/biglinux/grub-restore/gui/window.py:404
+#: usr/share/biglinux/grub-restore/gui/window.py:409
 msgid "VTE terminal widget not available."
 msgstr "VTE terminal widget nije dostupan."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:415
+#: usr/share/biglinux/grub-restore/gui/window.py:420
 msgid "Close Terminal"
 msgstr "Zatvori terminal"
 
@@ -671,19 +671,19 @@ msgstr "Zatvori terminal"
 # restore/gui/widgets/restore_options.py, line: 462
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 474
-#: usr/share/biglinux/grub-restore/gui/window.py:436
+#: usr/share/biglinux/grub-restore/gui/window.py:441
 msgid "Close"
 msgstr "Zatvori"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 440
-#: usr/share/biglinux/grub-restore/gui/window.py:450
+#: usr/share/biglinux/grub-restore/gui/window.py:455
 msgid "Copy Log"
 msgstr "Kopiraj zapisnik"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 442
-#: usr/share/biglinux/grub-restore/gui/window.py:452
+#: usr/share/biglinux/grub-restore/gui/window.py:457
 msgid "Save Log"
 msgstr "Spremi zapisnik"
 
@@ -693,43 +693,43 @@ msgstr "Spremi zapisnik"
 # line: 926
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
-#: usr/share/biglinux/grub-restore/gui/window.py:455
-#: usr/share/biglinux/grub-restore/gui/window.py:1038
-#: usr/share/biglinux/grub-restore/gui/window.py:1086
+#: usr/share/biglinux/grub-restore/gui/window.py:460
+#: usr/share/biglinux/grub-restore/gui/window.py:1043
+#: usr/share/biglinux/grub-restore/gui/window.py:1091
 msgid "Cancel"
 msgstr "Odustani"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:467
+#: usr/share/biglinux/grub-restore/gui/window.py:472
 msgid "Operation Failed!"
 msgstr "Operacija nije uspjela!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:469
+#: usr/share/biglinux/grub-restore/gui/window.py:474
 msgid "Boot Repair Completed"
 msgstr "Popravak pokretanja završen"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:470
+#: usr/share/biglinux/grub-restore/gui/window.py:475
 msgid "Intermediate Restore Completed"
 msgstr "Srednja obnova završena"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:471
+#: usr/share/biglinux/grub-restore/gui/window.py:476
 msgid "Complete Restore Completed"
 msgstr "Potpuna obnova završena"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:472
+#: usr/share/biglinux/grub-restore/gui/window.py:477
 msgid "System Recovered"
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:476
+#: usr/share/biglinux/grub-restore/gui/window.py:481
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
@@ -739,17 +739,17 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:478
+#: usr/share/biglinux/grub-restore/gui/window.py:483
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr "GRUB paket je ponovno instaliran i konfiguracije su regenerirane."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:479
+#: usr/share/biglinux/grub-restore/gui/window.py:484
 msgid "The system was updated and GRUB was restored."
 msgstr "Sustav je ažuriran i GRUB je obnovljen."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:481
+#: usr/share/biglinux/grub-restore/gui/window.py:486
 msgid ""
 "The system was updated, its login screen and video driver were checked, and "
 "GRUB was restored. You can now restart your computer."
@@ -757,35 +757,35 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:485
+#: usr/share/biglinux/grub-restore/gui/window.py:490
 msgid "Operation Completed Successfully!"
 msgstr "Operacija je uspješno završena!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:487
+#: usr/share/biglinux/grub-restore/gui/window.py:492
 msgid "You can now close this tool and restart your computer."
 msgstr "Sada možete zatvoriti ovaj alat i ponovo pokrenuti svoje računalo."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:495
+#: usr/share/biglinux/grub-restore/gui/window.py:500
 msgid "Copy"
 msgstr "Kopiraj"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:496
+#: usr/share/biglinux/grub-restore/gui/window.py:501
 msgid "Paste"
 msgstr "Zalijepi"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:544
+#: usr/share/biglinux/grub-restore/gui/window.py:549
 msgid "Detection Failed"
 msgstr "Otkrivanje nije uspjelo"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:559
+#: usr/share/biglinux/grub-restore/gui/window.py:564
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
@@ -794,31 +794,31 @@ msgstr ""
 "Particija %(device)s (%(size)s) je šifrirana. Unesite njezinu lozinku kako "
 "bi se sustav instaliran na njoj mogao pronaći i popraviti."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:567
+#: usr/share/biglinux/grub-restore/gui/window.py:572
 msgid "Unlock the Encrypted Partition"
 msgstr "Otključaj šifriranu particiju"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:568
+#: usr/share/biglinux/grub-restore/gui/window.py:573
 msgid "Passphrase"
 msgstr "Lozinka"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:574
+#: usr/share/biglinux/grub-restore/gui/window.py:579
 msgid "Skip"
 msgstr "Preskoči"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:575
+#: usr/share/biglinux/grub-restore/gui/window.py:580
 msgid "Unlock"
 msgstr "Otključaj"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:596
+#: usr/share/biglinux/grub-restore/gui/window.py:601
 msgid "Unlocking the Encrypted Partition"
 msgstr "Otključavanje šifrirane particije"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:606
+#: usr/share/biglinux/grub-restore/gui/window.py:611
 msgid "Unlock Failed"
 msgstr "Otključavanje nije uspjelo"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:612
+#: usr/share/biglinux/grub-restore/gui/window.py:617
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
 msgstr ""
@@ -826,38 +826,38 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:638
+#: usr/share/biglinux/grub-restore/gui/window.py:643
 msgid "No Systems Found"
 msgstr "Nema pronađenih sustava"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:638
+#: usr/share/biglinux/grub-restore/gui/window.py:643
 msgid "No Linux installations could be detected on your drives."
 msgstr "Na vašim pogonima nisu pronađene instalacije Linuxa."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:647
+#: usr/share/biglinux/grub-restore/gui/window.py:652
 msgid "Partition:"
 msgstr "Particija:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:647
+#: usr/share/biglinux/grub-restore/gui/window.py:652
 msgid "FS:"
 msgstr "Datotečni sustav:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:647
-#: usr/share/biglinux/grub-restore/gui/window.py:704
+#: usr/share/biglinux/grub-restore/gui/window.py:652
+#: usr/share/biglinux/grub-restore/gui/window.py:709
 msgid "N/A"
 msgstr "nepoznato"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:647
+#: usr/share/biglinux/grub-restore/gui/window.py:652
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:686
+#: usr/share/biglinux/grub-restore/gui/window.py:691
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
@@ -867,7 +867,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:697
+#: usr/share/biglinux/grub-restore/gui/window.py:702
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
@@ -879,21 +879,21 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:701
+#: usr/share/biglinux/grub-restore/gui/window.py:706
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • disk %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:709
-#: usr/share/biglinux/grub-restore/gui/window.py:752
+#: usr/share/biglinux/grub-restore/gui/window.py:714
+#: usr/share/biglinux/grub-restore/gui/window.py:757
 msgid "Recommended"
 msgstr "Preporučeno"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:732
+#: usr/share/biglinux/grub-restore/gui/window.py:737
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
@@ -901,117 +901,117 @@ msgstr ""
 "U Legacy načinu GRUB se zapisuje na cijeli disk. Prije nastavka provjerite "
 "model i veličinu diska."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:741
+#: usr/share/biglinux/grub-restore/gui/window.py:746
 msgid "Model:"
 msgstr "Model:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:741
+#: usr/share/biglinux/grub-restore/gui/window.py:746
 msgid "Partition Table:"
 msgstr "Tablica particija:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:747
+#: usr/share/biglinux/grub-restore/gui/window.py:752
 msgid "Has GRUB"
 msgstr "Ima GRUB"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:748
+#: usr/share/biglinux/grub-restore/gui/window.py:753
 msgid "GRUB is already installed on this disk."
 msgstr "GRUB je već instaliran na ovom disku."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:754
+#: usr/share/biglinux/grub-restore/gui/window.py:759
 msgid "This disk holds the system's /boot."
 msgstr "Na ovom disku nalazi se /boot sustava."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:816
+#: usr/share/biglinux/grub-restore/gui/window.py:821
 msgid "Verifying Selection"
 msgstr "Provjera odabira"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:818
+#: usr/share/biglinux/grub-restore/gui/window.py:823
 msgid "Mounting the selected system safely for verification..."
 msgstr "Sigurno montiranje odabranog sustava radi provjere..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:831
+#: usr/share/biglinux/grub-restore/gui/window.py:836
 msgid "Failed to mount the selected system for verification:"
 msgstr "Montiranje odabranog sustava radi provjere nije uspjelo:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:876
+#: usr/share/biglinux/grub-restore/gui/window.py:881
 msgid "Mount Failed"
 msgstr "Montiranje nije uspjelo"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:896
+#: usr/share/biglinux/grub-restore/gui/window.py:901
 msgid "Live Boot Mode"
 msgstr "Način pokretanja sustava uživo"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:897
+#: usr/share/biglinux/grub-restore/gui/window.py:902
 msgid "Secure Boot"
 msgstr "Secure Boot"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:897
+#: usr/share/biglinux/grub-restore/gui/window.py:902
 msgid "Enabled"
 msgstr "Omogućeno"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:897
+#: usr/share/biglinux/grub-restore/gui/window.py:902
 msgid "Disabled"
 msgstr "Onemogućeno"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:898
+#: usr/share/biglinux/grub-restore/gui/window.py:903
 msgid "Selected System"
 msgstr "Odabrani sustav"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:900
+#: usr/share/biglinux/grub-restore/gui/window.py:905
 msgid "Selected Partition"
 msgstr "Odabrana particija"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:903
+#: usr/share/biglinux/grub-restore/gui/window.py:908
 msgid "Partition UUID"
 msgstr "UUID particije"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:908
+#: usr/share/biglinux/grub-restore/gui/window.py:913
 msgid "Ready for repair"
 msgstr "Spremno za popravak"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:909
+#: usr/share/biglinux/grub-restore/gui/window.py:914
 msgid "Boot issues detected; repair is recommended"
 msgstr "Otkriveni su problemi s pokretanjem; preporučuje se popravak"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Root configuration repair requires confirmation"
 msgstr "Popravak konfiguracije korijenske particije zahtijeva potvrdu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:911
+#: usr/share/biglinux/grub-restore/gui/window.py:916
 msgid "Repair blocked; review the detected errors"
 msgstr "Popravak je blokiran; pregledajte otkrivene greške"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:912
+#: usr/share/biglinux/grub-restore/gui/window.py:917
 msgid "Unknown status"
 msgstr "Nepoznato stanje"
 
@@ -1019,63 +1019,63 @@ msgstr "Nepoznato stanje"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:913
-#: usr/share/biglinux/grub-restore/gui/window.py:992
+#: usr/share/biglinux/grub-restore/gui/window.py:918
+#: usr/share/biglinux/grub-restore/gui/window.py:997
 msgid "Boot Check"
 msgstr "Provjera pokretanja"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:915
+#: usr/share/biglinux/grub-restore/gui/window.py:920
 msgid "Detected Root Subvolume"
 msgstr "Otkriveni korijenski podvolumen"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:922
 msgid "Configured Root"
 msgstr "Konfigurirana korijenska particija"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:920
+#: usr/share/biglinux/grub-restore/gui/window.py:925
 msgid "Target (EFI Restore)"
 msgstr "Cilj (EFI obnova)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:923
+#: usr/share/biglinux/grub-restore/gui/window.py:928
 msgid "Target (Legacy Restore)"
 msgstr "Cilj (obnova u Legacy načinu)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:926
+#: usr/share/biglinux/grub-restore/gui/window.py:931
 msgid "Disk Details"
 msgstr "Detalji diska"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:964
+#: usr/share/biglinux/grub-restore/gui/window.py:969
 msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr "Popravak paketa dostupan je samo za BigLinux, Arch Linux i Manjaro."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:967
-#: usr/share/biglinux/grub-restore/gui/window.py:970
+#: usr/share/biglinux/grub-restore/gui/window.py:972
+#: usr/share/biglinux/grub-restore/gui/window.py:975
 msgid "Complete system update is unavailable for this distribution."
 msgstr "Potpuno ažuriranje sustava nije dostupno za ovu distribuciju."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:975
+#: usr/share/biglinux/grub-restore/gui/window.py:980
 msgid "Secure Boot Is Enabled"
 msgstr "Secure Boot je omogućen"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:977
+#: usr/share/biglinux/grub-restore/gui/window.py:982
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
@@ -1086,39 +1086,39 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:980
-#: usr/share/biglinux/grub-restore/gui/window.py:995
-#: usr/share/biglinux/grub-restore/gui/window.py:1011
+#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:1000
+#: usr/share/biglinux/grub-restore/gui/window.py:1016
 msgid "OK"
 msgstr "U redu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:990
 msgid "Boot Repair Is Blocked"
 msgstr "Popravak pokretanja je blokiran"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:986
+#: usr/share/biglinux/grub-restore/gui/window.py:991
 msgid "Root Configuration Problem Detected"
 msgstr "Otkriven je problem s konfiguracijom korijenske particije"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:987
+#: usr/share/biglinux/grub-restore/gui/window.py:992
 msgid "Boot Problems Detected"
 msgstr "Otkriveni su problemi s pokretanjem"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:1006
+#: usr/share/biglinux/grub-restore/gui/window.py:1011
 msgid "No Internet Connection Detected"
 msgstr "Nema otkrivene internetske veze"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
+#: usr/share/biglinux/grub-restore/gui/window.py:1013
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
@@ -1128,7 +1128,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1029
+#: usr/share/biglinux/grub-restore/gui/window.py:1034
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1138,19 +1138,19 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1035
+#: usr/share/biglinux/grub-restore/gui/window.py:1040
 msgid "Confirm Boot Configuration Repair"
 msgstr "Potvrdi popravak konfiguracije pokretanja"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1039
+#: usr/share/biglinux/grub-restore/gui/window.py:1044
 msgid "Repair and Continue"
 msgstr "Popravi i nastavi"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1061
+#: usr/share/biglinux/grub-restore/gui/window.py:1066
 msgid ""
 "This operation changes packages in the installed system. Keep the computer "
 "connected to power and do not close the application."
@@ -1158,57 +1158,57 @@ msgstr ""
 "Ova operacija mijenja pakete u instaliranom sustavu. Držite računalo "
 "priključeno na napajanje i ne zatvarajte aplikaciju."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1065
+#: usr/share/biglinux/grub-restore/gui/window.py:1070
 msgid "This will:"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1067
+#: usr/share/biglinux/grub-restore/gui/window.py:1072
 msgid "update every package of the installed system;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1070
+#: usr/share/biglinux/grub-restore/gui/window.py:1075
 msgid ""
 "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
 "screen;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1074
+#: usr/share/biglinux/grub-restore/gui/window.py:1079
 msgid ""
 "install the video driver this hardware can use, such as nouveau for NVIDIA "
 "cards too old for the current driver;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1077
+#: usr/share/biglinux/grub-restore/gui/window.py:1082
 msgid "reinstall GRUB in the boot partition and in the system."
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1083
+#: usr/share/biglinux/grub-restore/gui/window.py:1088
 msgid "Confirm Package Repair"
 msgstr "Potvrdi popravak paketa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1124
+#: usr/share/biglinux/grub-restore/gui/window.py:1130
 msgid "Restore in Progress..."
 msgstr "Obnova u tijeku..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1132
+#: usr/share/biglinux/grub-restore/gui/window.py:1138
 msgid "Preparing Interactive Session..."
 msgstr "Priprema interaktivne sesije..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1145
+#: usr/share/biglinux/grub-restore/gui/window.py:1151
 msgid "Cancelling and cleaning up..."
 msgstr "Prekidanje i čišćenje..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1156
+#: usr/share/biglinux/grub-restore/gui/window.py:1162
 msgid "Save Restore Log"
 msgstr "Spremi zapisnik obnove"
 
@@ -1216,45 +1216,45 @@ msgstr "Spremi zapisnik obnove"
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1179
-#: usr/share/biglinux/grub-restore/gui/window.py:1181
+#: usr/share/biglinux/grub-restore/gui/window.py:1185
+#: usr/share/biglinux/grub-restore/gui/window.py:1187
 msgid "Could Not Save Log"
 msgstr "Zapisnik nije moguće spremiti"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1213
+#: usr/share/biglinux/grub-restore/gui/window.py:1222
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "Proces obnove završio je s kodom %d."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1251
+#: usr/share/biglinux/grub-restore/gui/window.py:1260
 msgid "Preparing mount points..."
 msgstr "Priprema točaka montiranja..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1252
+#: usr/share/biglinux/grub-restore/gui/window.py:1261
 msgid "Preparing the package database..."
 msgstr "Priprema baze podataka paketa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1253
+#: usr/share/biglinux/grub-restore/gui/window.py:1262
 msgid "Refreshing package signing keys..."
 msgstr "Osvježavanje ključeva za potpisivanje paketa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1254
+#: usr/share/biglinux/grub-restore/gui/window.py:1263
 msgid "Updating the installed system..."
 msgstr "Ažuriranje instaliranog sustava..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1255
+#: usr/share/biglinux/grub-restore/gui/window.py:1264
 msgid "Reinstalling the GRUB package..."
 msgstr "Ponovna instalacija GRUB paketa..."
 
@@ -1263,37 +1263,37 @@ msgstr "Ponovna instalacija GRUB paketa..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1256
+#: usr/share/biglinux/grub-restore/gui/window.py:1265
 msgid "Installing GRUB for EFI..."
 msgstr "Instalacija GRUB-a za EFI..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1257
+#: usr/share/biglinux/grub-restore/gui/window.py:1266
 msgid "Installing GRUB in Legacy mode..."
 msgstr "Instalacija GRUB-a u Legacy načinu..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1258
+#: usr/share/biglinux/grub-restore/gui/window.py:1267
 msgid "Regenerating initramfs..."
 msgstr "Ponovno stvaranje initramfsa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1259
+#: usr/share/biglinux/grub-restore/gui/window.py:1268
 msgid "Generating the GRUB configuration..."
 msgstr "Stvaranje GRUB konfiguracije..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1261
+#: usr/share/biglinux/grub-restore/gui/window.py:1270
 msgid "Repairing the root filesystem configuration..."
 msgstr "Popravak konfiguracije korijenskog datotečnog sustava..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1263
+#: usr/share/biglinux/grub-restore/gui/window.py:1272
 msgid "Repairing the initramfs configuration..."
 msgstr "Popravak konfiguracije initramfsa..."
 
@@ -1302,25 +1302,65 @@ msgstr "Popravak konfiguracije initramfsa..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1264
+#: usr/share/biglinux/grub-restore/gui/window.py:1273
 msgid "Validating the repaired boot files..."
 msgstr "Provjera popravljenih datoteka za pokretanje..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1265
+#: usr/share/biglinux/grub-restore/gui/window.py:1274
 msgid "Checking the GRUB configuration..."
 msgstr "Provjera GRUB konfiguracije..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1266
+#: usr/share/biglinux/grub-restore/gui/window.py:1275
 msgid "Finishing the restore..."
 msgstr "Završavanje obnove..."
 
+#: usr/share/biglinux/grub-restore/gui/window.py:1277
+msgid "Choosing a video driver for this hardware..."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1280
+msgid "Switching the login screen to Plasma Login..."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1289
+msgid "The video driver could not be changed; the one installed stays."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1292
+msgid ""
+"The driver manager is not installed, so the video driver was not checked."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1295
+msgid ""
+"The driver manager is too old to change the driver from a live system; the "
+"one installed stays."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1298
+msgid ""
+"The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1301
+msgid "Plasma Login could not be installed; SDDM stays the login screen."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1304
+msgid "Automatic login could not be kept; SDDM stays the login screen."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1307
+msgid "Plasma Login was installed but could not be made the login screen."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1280
+#: usr/share/biglinux/grub-restore/gui/window.py:1322
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "UUID odabrane korijenske particije promijenio se nakon otkrivanja. Ponovno "
@@ -1328,25 +1368,25 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1289
+#: usr/share/biglinux/grub-restore/gui/window.py:1331
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "Stvorena GRUB konfiguracija nedostaje ili je prazna."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1292
+#: usr/share/biglinux/grub-restore/gui/window.py:1334
 msgid "No bootable kernel image was found after the repair."
 msgstr "Nakon popravka nije pronađena slika jezgre za pokretanje."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1295
+#: usr/share/biglinux/grub-restore/gui/window.py:1337
 msgid "No initramfs image was found after regeneration."
 msgstr "Nakon ponovnog stvaranja nije pronađena slika initramfs."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1298
+#: usr/share/biglinux/grub-restore/gui/window.py:1340
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr ""
@@ -1354,7 +1394,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1301
+#: usr/share/biglinux/grub-restore/gui/window.py:1343
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1364,20 +1404,20 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1304
+#: usr/share/biglinux/grub-restore/gui/window.py:1346
 msgid "GRUB was restored, but a filesystem could not be unmounted."
 msgstr "GRUB je obnovljen, ali nije bilo moguće odmontirati datotečni sustav."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1311
-#: usr/share/biglinux/grub-restore/gui/window.py:1340
+#: usr/share/biglinux/grub-restore/gui/window.py:1353
+#: usr/share/biglinux/grub-restore/gui/window.py:1382
 msgid "VTE Terminal not available."
 msgstr "VTE terminal nije dostupan."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1324
+#: usr/share/biglinux/grub-restore/gui/window.py:1366
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1388,44 +1428,48 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 565
-#: usr/share/biglinux/grub-restore/gui/window.py:1334
+#: usr/share/biglinux/grub-restore/gui/window.py:1376
 #, python-format
 msgid "Failed to remove pacman lock: %s"
 msgstr "Neuspješno uklanjanje pacman zaključavanja: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1356
+#: usr/share/biglinux/grub-restore/gui/window.py:1398
 msgid "Interactive Session: Control Center"
 msgstr "Interaktivna sesija: Kontrolni centar"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 551
-#: usr/share/biglinux/grub-restore/gui/window.py:1357
+#: usr/share/biglinux/grub-restore/gui/window.py:1399
 msgid "Interactive Session: Package Manager"
 msgstr "Interaktivna sesija: Upravitelj paketa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1400
+#: usr/share/biglinux/grub-restore/gui/window.py:1442
 msgid "Cleaning up session..."
 msgstr "Čišćenje sesije..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1428
+#: usr/share/biglinux/grub-restore/gui/window.py:1470
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr "Operacija je prekinuta. Pojedinosti o čišćenju potražite u zapisniku."
 
+#: usr/share/biglinux/grub-restore/gui/window.py:1482
+msgid "GRUB was restored, but some steps could not be done:"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1463
+#: usr/share/biglinux/grub-restore/gui/window.py:1511
 msgid "A restore operation is still running"
 msgstr "Obnova je još u tijeku"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1464
+#: usr/share/biglinux/grub-restore/gui/window.py:1512
 msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr ""
 "Ako sada zatvorite prozor, operacija će se prekinuti, a montirani datotečni "
@@ -1433,12 +1477,12 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1466
+#: usr/share/biglinux/grub-restore/gui/window.py:1514
 msgid "Keep Running"
 msgstr "Nastavi s radom"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1467
+#: usr/share/biglinux/grub-restore/gui/window.py:1515
 msgid "Cancel and Close"
 msgstr "Prekini i zatvori"
