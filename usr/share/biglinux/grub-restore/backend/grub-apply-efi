@@ -8,7 +8,7 @@ source "$SCRIPT_DIR/common.sh"
 parse_arguments "$@"
 [[ -n "$ROOT_PARTITION" ]] || fail "System partition was not provided."
 [[ -n "$EFI_PARTITION" ]] || fail "EFI partition was not provided."
-[[ "$RESTORE_MODE" =~ ^[123]$ ]] || fail "Invalid restore mode: $RESTORE_MODE"
+[[ "$RESTORE_MODE" =~ ^[1237]$ ]] || fail "Invalid restore mode: $RESTORE_MODE"
 
 trap 'cleanup_mount_tree' EXIT
 trap 'exit 130' INT
@@ -22,6 +22,10 @@ repair_mkinitcpio_config
 case "$RESTORE_MODE" in
     2) repair_arch_packages 0 ;;
     3) repair_arch_packages 1 ;;
+    7)
+        repair_arch_packages 1
+        repair_desktop_after_update
+        ;;
 esac
 detect_grub_commands
 

@@ -964,11 +964,11 @@ class SystemInterface:
         return args
 
     def execute_restore(self, mode, *, repair_fstab=False, repair_mkinitcpio=False):
-        if mode not in {1, 2, 3}:
+        if mode not in {1, 2, 3, 7}:
             raise ValueError(_("Invalid restore mode."))
         if platform.machine() not in {"x86_64", "amd64"}:
             raise RuntimeError(_("This GRUB restore backend currently supports x86-64 only."))
-        if mode in {2, 3} and not self.selected_system.get("supported"):
+        if mode in {2, 3, 7} and not self.selected_system.get("supported"):
             raise RuntimeError(
                 _("Package repair is supported only for BigLinux, Arch Linux, and Manjaro systems.")
             )

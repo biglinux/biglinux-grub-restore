@@ -226,3 +226,59 @@ regenerate_initramfs
         "RUN mkinitcpio -p custom",
         "RUN mkinitcpio -p linux618",
     ]
+
+
+DESKTOP_REPAIR = r"""
+source "$1"
+MOUNT_POINT=$2
+install_status=$3
+manjaro-chroot() {
+    shift
+    printf '%s\n' "$*" >>"$MOUNT_POINT/calls"
+    case "$*" in
+    "pacman -Q sddm") return 0 ;;
+    "pacman -Q sddm-kcm") return 1 ;;
+    "pacman --noconfirm -S --needed "*) return "$install_status" ;;
+    "test -x /usr/bin/big-driver-manager-cli") return 0 ;;
+    esac
+    return 0
+}
+repair_desktop_after_update
+"""
+
+
+def _desktop_repair(tmp_path, install_status):
+    root = tmp_path / "root"
+    (root / "usr/share/wayland-sessions").mkdir(parents=True)
+    (root / "usr/share/wayland-sessions/plasma.desktop").touch()
+    (root / "etc/sddm.conf.d").mkdir(parents=True)
+    (root / "etc/sddm.conf.d/autologin.conf").write_text(
+        "[Autologin]\nUser=ana\nSession=plasmax11\n", encoding="utf-8"
+    )
+    (root / "etc/plasmalogin.conf").write_text("[Autologin]\nSession=plasma\n", encoding="utf-8")
+    result = subprocess.run(
+        ["bash", "-c", DESKTOP_REPAIR, "bash", BACKEND / "common.sh", root, str(install_status)],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stderr
+    return root, (root / "calls").read_text(encoding="utf-8").splitlines()
+
+
+def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
+    root, calls = _desktop_repair(tmp_path, 0)
+
+    assert "systemctl enable --force plasmalogin.service" in calls
+    assert "pacman --noconfirm -R sddm" in calls
+    assert "big-driver-manager-cli gpu install" in calls
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config == "[Autologin]\nUser=ana\nSession=plasma\n"
+
+
+def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
+    _root, calls = _desktop_repair(tmp_path, 1)
+
+    assert not any(call.startswith("systemctl") for call in calls)
+    assert "pacman --noconfirm -R sddm" not in calls
+    assert "big-driver-manager-cli gpu install" in calls

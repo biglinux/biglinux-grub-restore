@@ -268,7 +268,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         restore_guidance = Gtk.Label(
             label=_(
-                "Start with 'Diagnose and Repair Boot'. Package repair is needed only when GRUB itself is damaged or missing."
+                "After an update that left the system without starting, use 'Recover After an Update'. Otherwise start with 'Diagnose and Repair Boot'."
             ),
             justify=Gtk.Justification.CENTER,
             wrap=True,
@@ -297,6 +297,15 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         box.append(restore_back_button)
 
         modes = {
+            7: (
+                _("Recover After an Update"),
+                _(
+                    "Requires internet. Updates the system, moves the login screen to Plasma Login, picks a video driver that works, and restores GRUB."
+                ),
+                "system-reboot-symbolic",
+                restore_group,
+                False,
+            ),
             1: (
                 _("Diagnose and Repair Boot"),
                 _(
@@ -460,6 +469,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             1: _("Boot Repair Completed"),
             2: _("Intermediate Restore Completed"),
             3: _("Complete Restore Completed"),
+            7: _("System Recovered"),
         }
         descriptions = {
             1: _(
@@ -467,6 +477,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             ),
             2: _("The GRUB package was reinstalled and configurations were regenerated."),
             3: _("The system was updated and GRUB was restored."),
+            7: _(
+                "The system was updated, its login screen and video driver were checked, and GRUB was restored. You can now restart your computer."
+            ),
         }
         return {
             "title": titles.get(mode, _("Operation Completed Successfully!")),
@@ -937,7 +950,12 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 "Requires internet. Updates the system and restores GRUB without replacing the installed kernel."
             )
         )
-        for mode in (2, 3):
+        self.restore_rows[7].set_subtitle(
+            _(
+                "Requires internet. Updates the system, moves the login screen to Plasma Login, picks a video driver that works, and restores GRUB."
+            )
+        )
+        for mode in (2, 3, 7):
             self.restore_buttons[mode][0].set_sensitive(
                 package_repair_supported and restore_allowed
             )
@@ -946,6 +964,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 _("Package repair is available only for BigLinux, Arch Linux, and Manjaro.")
             )
             self.restore_rows[3].set_subtitle(
+                _("Complete system update is unavailable for this distribution.")
+            )
+            self.restore_rows[7].set_subtitle(
                 _("Complete system update is unavailable for this distribution.")
             )
         if summary.get("secure_boot"):
@@ -1035,13 +1056,32 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self._confirm_package_repair_or_start(mode, False, False)
 
     def _confirm_package_repair_or_start(self, mode, repair_fstab, repair_mkinitcpio):
-        if mode in [2, 3]:
+        if mode in [2, 3, 7]:
+            body = _(
+                "This operation changes packages in the installed system. Keep the computer connected to power and do not close the application."
+            )
+            if mode == 7:
+                body = (
+                    _("This will:")
+                    + "\n• "
+                    + _("update every package of the installed system;")
+                    + "\n• "
+                    + _(
+                        "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login screen;"
+                    )
+                    + "\n• "
+                    + _(
+                        "install the video driver this hardware can use, such as nouveau for NVIDIA cards too old for the current driver;"
+                    )
+                    + "\n• "
+                    + _("reinstall GRUB in the boot partition and in the system.")
+                    + "\n\n"
+                    + body
+                )
             dialog = Adw.MessageDialog(
                 parent=self,
                 heading=_("Confirm Package Repair"),
-                body=_(
-                    "This operation changes packages in the installed system. Keep the computer connected to power and do not close the application."
-                ),
+                body=body,
             )
             dialog.add_response("cancel", _("Cancel"))
             dialog.add_response("continue", _("Continue"))
