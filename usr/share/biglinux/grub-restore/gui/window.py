@@ -22,6 +22,10 @@ from backend.system_interface import SystemInterface  # noqa: E402
 from utils.translation import _  # noqa: E402
 
 
+# The modes run by the restore backend; the others open a session in the system.
+RESTORE_MODES = (1, 2, 3, 7)
+
+
 class GrubRestoreWindow(Adw.ApplicationWindow):
     """Main window for the GRUB Restore application, using a wizard-style flow."""
 
@@ -40,6 +44,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self.active_efi_candidates = []
         self.restore_log = []
         self.last_restore_error = None
+        self.restore_warnings = []
         self.boot_diagnostics = None
         self.cancel_requested = False
         self._shutdown_started = False
@@ -1111,16 +1116,17 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self.current_mode = mode
         self.cancel_requested = False
         self.last_restore_error = None
+        self.restore_warnings = []
         self.restore_log.clear()
         self.restore_content_flipper.set_visible_child_name("progress")
         self.completion_box.set_visible(False)
         self.interactive_finish_box.set_visible(False)
-        self.cancel_button.set_visible(mode in [1, 2, 3])
+        self.cancel_button.set_visible(mode in RESTORE_MODES)
         self.progress_spinner.start()
         if self.terminal:
             self.terminal.feed(b"\033c")
 
-        if mode in [1, 2, 3]:
+        if mode in RESTORE_MODES:
             self.progress_title_label.set_text(_("Restore in Progress..."))
             self.progress_title_label.set_visible(True)
             threading.Thread(
@@ -1195,6 +1201,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                         self.progress_title_label.set_text, self._translate_backend_step(step)
                     )
                     continue
+                if line.startswith("EVENT:WARNING:"):
+                    warning = line.removeprefix("EVENT:WARNING:").strip()
+                    self.restore_warnings.append(self._translate_backend_warning(warning))
                 if line.startswith("EVENT:ERROR:"):
                     backend_error = line.removeprefix("EVENT:ERROR:").strip()
                     self.last_restore_error = self._translate_backend_error(backend_error)
@@ -1264,8 +1273,38 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "Validating repaired boot files": _("Validating the repaired boot files..."),
             "Checking GRUB configuration": _("Checking the GRUB configuration..."),
             "Finishing the restore": _("Finishing the restore..."),
+            "Choosing a video driver for this hardware": _(
+                "Choosing a video driver for this hardware..."
+            ),
+            "Switching the login screen to Plasma Login": _(
+                "Switching the login screen to Plasma Login..."
+            ),
         }
         return translations.get(step, step)
+
+    @staticmethod
+    def _translate_backend_warning(warning):
+        translations = {
+            "The video driver could not be changed; the one installed stays.": _(
+                "The video driver could not be changed; the one installed stays."
+            ),
+            "The driver manager is not installed, so the video driver was not checked.": _(
+                "The driver manager is not installed, so the video driver was not checked."
+            ),
+            "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept.": _(
+                "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+            ),
+            "Plasma Login could not be installed; SDDM stays the login screen.": _(
+                "Plasma Login could not be installed; SDDM stays the login screen."
+            ),
+            "Automatic login could not be kept; SDDM stays the login screen.": _(
+                "Automatic login could not be kept; SDDM stays the login screen."
+            ),
+            "Plasma Login was installed but could not be made the login screen.": _(
+                "Plasma Login was installed but could not be made the login screen."
+            ),
+        }
+        return translations.get(warning, warning)
 
     @staticmethod
     def _translate_backend_error(error):
@@ -1434,9 +1473,15 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         # For non-interactive restores, update the current page instead of switching
         messages = self._get_result_messages(self.current_mode, error_msg)
+        description = messages["description"]
+        if success and self.restore_warnings:
+            description = "\n".join(
+                [_("GRUB was restored, but some steps could not be done:")]
+                + [f"• {warning}" for warning in self.restore_warnings]
+            )
         self.progress_title_label.set_text(messages["title"])
         self.progress_title_label.set_visible(True)
-        self.completion_status_label.set_text(messages["description"])
+        self.completion_status_label.set_text(description)
 
         # Add error class for visual feedback on failure
         if success:

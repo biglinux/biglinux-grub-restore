@@ -430,46 +430,88 @@ repair_arch_packages() {
     fi
 }
 
+# A step of the recovery that could not be done; the restore goes on.
+warn_step() {
+    log_message "Warning: $1"
+    printf 'EVENT:WARNING:%s\n' "$1"
+}
+
+# The account SDDM logs in by itself, if any. SDDM reads its drop-ins and then
+# /etc/sddm.conf, a later value overriding an earlier one; only [Autologin]
+# holds User, and an empty value turns automatic login off.
+sddm_autologin_user() {
+    awk '
+        FNR == 1 { section = "" }
+        /^[[:space:]]*\[/ { section = $0; gsub(/[[:space:]]/, "", section); next }
+        section == "[Autologin]" && /^[[:space:]]*User[[:space:]]*=/ {
+            user = $0
+            sub(/^[^=]*=[[:space:]]*/, "", user)
+            sub(/[[:space:]]*$/, "", user)
+        }
+        END { print user }
+    ' "$@"
+}
+
 # After weeks without updates a system can come back without a desktop: Plasma
 # dropped its X11 session, so SDDM set to start it fails, and the NVIDIA 470xx
-# driver, which has no Wayland support, leaves a black screen. The login screen
+# driver, which has no Wayland support, leaves a black screen. The driver
+# manager first picks a driver the session can draw with; then the login screen
 # moves to Plasma Login with the BigLinux theme, keeping the account that logs
-# in by itself, and the driver manager picks a driver the session can draw
-# with. A step that fails is reported and skipped: GRUB still gets restored.
+# in by itself. A step that fails is reported and GRUB is still restored.
 repair_desktop_after_update() {
-    local config autologin_user="" user remove=() package
-    if manjaro-chroot "$MOUNT_POINT" pacman -Q sddm >/dev/null 2>&1 \
-        && [[ -e "$MOUNT_POINT/usr/share/wayland-sessions/plasma.desktop" ]]; then
-        for config in "$MOUNT_POINT/etc/sddm.conf" "$MOUNT_POINT"/etc/sddm.conf.d/*.conf; do
-            [[ -f "$config" ]] || continue
-            user=$(sed -n 's/^[[:space:]]*User[[:space:]]*=[[:space:]]*\([[:alnum:]_.-]*\)[[:space:]]*$/\1/p' \
-                "$config" | tail -n 1)
-            [[ -n "$user" ]] && autologin_user=$user
-        done
-        show_progress "Switching the login screen to Plasma Login"
-        if ! manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -S --needed \
-            plasma-login-manager plasma-login-manager-theme-biglinux; then
-            log_message "Warning: Plasma Login could not be installed; SDDM stays the login screen"
-        elif ! manjaro-chroot "$MOUNT_POINT" systemctl enable --force plasmalogin.service; then
-            log_message "Warning: Plasma Login was installed but could not be made the login screen"
-        else
-            config=$MOUNT_POINT/etc/plasmalogin.conf
-            if [[ -n "$autologin_user" ]]; then
-                grep -q '^\[Autologin\]' "$config" 2>/dev/null || printf '[Autologin]\n' >>"$config"
-                sed -i -e '/^User=/d' -e '/^Session=/d' \
-                    -e "/^\[Autologin\]/a User=$autologin_user\nSession=plasma" "$config"
-                log_message "Kept automatic login for $autologin_user, now in a Wayland session"
-            fi
-            for package in sddm sddm-kcm; do
-                manjaro-chroot "$MOUNT_POINT" pacman -Q "$package" >/dev/null 2>&1 && remove+=("$package")
-            done
-            manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -R "${remove[@]}" \
-                || log_message "Warning: SDDM stays installed because another package needs it; Plasma Login is the login screen"
-        fi
-    fi
+    local user="" files=() config remove=() package
     if chroot_has big-driver-manager-cli; then
         show_progress "Choosing a video driver for this hardware"
         manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install \
-            || log_message "Warning: the video driver could not be changed; the one installed stays"
+            || warn_step "The video driver could not be changed; the one installed stays."
+    else
+        warn_step "The driver manager is not installed, so the video driver was not checked."
     fi
+
+    manjaro-chroot "$MOUNT_POINT" pacman -Q sddm >/dev/null 2>&1 || return 0
+    [[ -e "$MOUNT_POINT/usr/share/wayland-sessions/plasma.desktop" ]] || return 0
+    if manjaro-chroot "$MOUNT_POINT" pacman -Q nvidia-470xx-utils >/dev/null 2>&1 \
+        && ! compgen -G "$MOUNT_POINT/usr/share/xsessions/*.desktop" >/dev/null; then
+        warn_step "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+        return 0
+    fi
+
+    for config in "$MOUNT_POINT"/usr/lib/sddm/sddm.conf.d/*.conf \
+        "$MOUNT_POINT"/etc/sddm.conf.d/*.conf "$MOUNT_POINT/etc/sddm.conf"; do
+        [[ -f "$config" ]] && files+=("$config")
+    done
+    ((${#files[@]})) && user=$(sddm_autologin_user "${files[@]}")
+    [[ "$user" =~ ^[a-z_][a-z0-9_-]*\$?$ ]] || user=""
+
+    show_progress "Switching the login screen to Plasma Login"
+    if ! manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -S --needed \
+        plasma-login-manager plasma-login-manager-theme-biglinux; then
+        warn_step "Plasma Login could not be installed; SDDM stays the login screen."
+        return 0
+    fi
+    # Written inside the installed system, so a link in its /etc resolves there,
+    # and replaced whole.
+    # shellcheck disable=SC2016 # expanded by the shell in the installed system
+    if [[ -n "$user" ]] && ! manjaro-chroot "$MOUNT_POINT" sh -c '
+        set -e
+        new=$(mktemp /etc/plasmalogin.conf.XXXXXX)
+        [ -f /etc/plasmalogin.conf ] && sed -e "/^User=/d" -e "/^Session=/d" /etc/plasmalogin.conf >"$new"
+        grep -q "^\[Autologin\]" "$new" || printf "[Autologin]\n" >>"$new"
+        sed -i "/^\[Autologin\]/a User=$1\nSession=plasma" "$new"
+        chmod 644 "$new"
+        mv -f "$new" /etc/plasmalogin.conf
+    ' sh "$user"; then
+        warn_step "Automatic login could not be kept; SDDM stays the login screen."
+        return 0
+    fi
+    if ! manjaro-chroot "$MOUNT_POINT" systemctl enable --force plasmalogin.service; then
+        warn_step "Plasma Login was installed but could not be made the login screen."
+        return 0
+    fi
+    [[ -n "$user" ]] && log_message "Kept automatic login for $user, now in a Wayland session"
+    for package in sddm sddm-kcm; do
+        manjaro-chroot "$MOUNT_POINT" pacman -Q "$package" >/dev/null 2>&1 && remove+=("$package")
+    done
+    manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -R "${remove[@]}" \
+        || log_message "SDDM stays installed because another package needs it; Plasma Login is the login screen"
 }

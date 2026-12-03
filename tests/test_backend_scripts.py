@@ -240,6 +240,8 @@ manjaro-chroot() {
     "pacman -Q sddm-kcm") return 1 ;;
     "pacman --noconfirm -S --needed "*) return "$install_status" ;;
     "test -x /usr/bin/big-driver-manager-cli") return 0 ;;
+    "pacman -Q nvidia-470xx-utils") return 1 ;;
+    "sh -c "*) printf 'autologin %s\n' "${!#}" >>"$MOUNT_POINT/calls" ;;
     esac
     return 0
 }
@@ -267,13 +269,15 @@ def _desktop_repair(tmp_path, install_status):
 
 
 def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
-    root, calls = _desktop_repair(tmp_path, 0)
+    _root, calls = _desktop_repair(tmp_path, 0)
 
+    assert "autologin ana" in calls
     assert "systemctl enable --force plasmalogin.service" in calls
     assert "pacman --noconfirm -R sddm" in calls
-    assert "big-driver-manager-cli gpu install" in calls
-    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
-    assert config == "[Autologin]\nUser=ana\nSession=plasma\n"
+    # The driver comes first: Plasma Login draws with it.
+    assert calls.index("big-driver-manager-cli gpu install") < calls.index(
+        "systemctl enable --force plasmalogin.service"
+    )
 
 
 def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
@@ -282,3 +286,24 @@ def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
     assert not any(call.startswith("systemctl") for call in calls)
     assert "pacman --noconfirm -R sddm" not in calls
     assert "big-driver-manager-cli gpu install" in calls
+
+
+def test_sddm_autologin_follows_sddm_precedence(tmp_path):
+    drop_in = tmp_path / "10-autologin.conf"
+    drop_in.write_text("[Autologin]\nUser=ana\n", encoding="utf-8")
+    main = tmp_path / "sddm.conf"
+    cases = [
+        ("[Autologin]\nUser=\n", ""),
+        ("[Users]\nUser=bob\n", "ana"),
+        ("[Autologin]\nUser=carla\n", "carla"),
+    ]
+    for content, expected in cases:
+        main.write_text(content, encoding="utf-8")
+        result = subprocess.run(
+            ["bash", "-c", 'source "$1"; shift; sddm_autologin_user "$@"', "bash"]
+            + [str(BACKEND / "common.sh"), str(drop_in), str(main)],
+            text=True,
+            capture_output=True,
+            check=True,
+        )
+        assert result.stdout.strip() == expected, content
