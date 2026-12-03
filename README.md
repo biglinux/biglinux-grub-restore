@@ -21,6 +21,7 @@ Boot repair uses the GRUB and initramfs tools already installed in the selected 
 
 ## Restore modes
 
+- **Recover After an Update:** for a system an update left without starting or without a desktop. Updates the installed system, lets `big-driver-manager-cli gpu install --no-load` pick a video driver the session can use (nouveau for NVIDIA cards only the 470xx driver supports, when no X11 session is installed), moves an SDDM login screen to Plasma Login with the BigLinux theme, keeping automatic login, and restores GRUB. Steps that could not be done are listed on the result page.
 - **Diagnose and Repair Boot:** verifies the root UUID and subvolume, repairs confirmed configuration mismatches, regenerates initramfs, reinstalls GRUB, and validates the result.
 - **Intermediate:** reinstalls the GRUB package, then performs the validated boot repair.
 - **Complete:** updates the installed Arch-based system, preserves its installed kernel packages, and restores GRUB.
