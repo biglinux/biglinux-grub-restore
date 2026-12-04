@@ -468,14 +468,19 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         return progress_box
 
     def _get_result_messages(self, mode, error_msg=None, warnings=()):
+        steps = [f"• {warning}" for warning in warnings]
         if error_msg:
-            return {"title": _("Operation Failed!"), "description": error_msg}
-        if warnings:
+            description = error_msg
+            if steps:
+                description = "\n".join(
+                    [error_msg, "", _("Steps that could not be done before the error:"), *steps]
+                )
+            return {"title": _("Operation Failed!"), "description": description}
+        if steps:
             return {
                 "title": _("Recovery Completed with Warnings"),
                 "description": "\n".join(
-                    [_("GRUB was restored, but some steps could not be done:")]
-                    + [f"• {warning}" for warning in warnings]
+                    [_("GRUB was restored, but some steps could not be done:"), *steps]
                 ),
             }
         titles = {

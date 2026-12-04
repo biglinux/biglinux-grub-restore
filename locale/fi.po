@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 02:23-0300\n"
+"POT-Creation-Date: 2026-12-04 02:24-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: fi\n"
 "Language: fi\n"
@@ -82,7 +82,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:441
-#: usr/share/biglinux/grub-restore/gui/window.py:716
+#: usr/share/biglinux/grub-restore/gui/window.py:721
 msgid "Unknown disk"
 msgstr "Tuntematon levy"
 
@@ -152,7 +152,7 @@ msgstr "Järjestelmää ei ole valittu."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:678
-#: usr/share/biglinux/grub-restore/gui/window.py:1324
+#: usr/share/biglinux/grub-restore/gui/window.py:1329
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr "Valittu juuriosio ei sisällä tunnistettavaa Linux-asennusta."
 
@@ -163,7 +163,7 @@ msgstr "Valittu juuriosio ei sisällä tunnistettavaa Linux-asennusta."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:684
-#: usr/share/biglinux/grub-restore/gui/window.py:1327
+#: usr/share/biglinux/grub-restore/gui/window.py:1332
 msgid "The selected root filesystem has no UUID."
 msgstr "Valitulla juuritiedostojärjestelmällä ei ole UUID-tunnistetta."
 
@@ -218,7 +218,7 @@ msgstr "Initramfs-levykuvaa ei löytynyt; korjauksen on luotava se uudelleen."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:762
-#: usr/share/biglinux/grub-restore/gui/window.py:1333
+#: usr/share/biglinux/grub-restore/gui/window.py:1338
 msgid "No supported initramfs generator was found in the installed system."
 msgstr ""
 "Asennetusta järjestelmästä ei löytynyt tuettua initramfs-generaattoria."
@@ -230,7 +230,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:777
-#: usr/share/biglinux/grub-restore/gui/window.py:1336
+#: usr/share/biglinux/grub-restore/gui/window.py:1341
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "mkinitcpio-esiasetusta ei löytynyt; initramfs-levykuvaa ei voi luoda "
@@ -322,7 +322,7 @@ msgstr "Valitulla GPT-levyllä ei ole BIOS-käynnistysosiota."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:968
-#: usr/share/biglinux/grub-restore/gui/window.py:1400
+#: usr/share/biglinux/grub-restore/gui/window.py:1405
 msgid "Invalid restore mode."
 msgstr "Virheellinen palautustila."
 
@@ -428,14 +428,14 @@ msgstr "Aloita tunnistus"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
 #: usr/share/biglinux/grub-restore/gui/window.py:181
-#: usr/share/biglinux/grub-restore/gui/window.py:547
+#: usr/share/biglinux/grub-restore/gui/window.py:552
 msgid "Detecting Systems"
 msgstr "Tunnistetaan järjestelmiä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
 #: usr/share/biglinux/grub-restore/gui/window.py:182
-#: usr/share/biglinux/grub-restore/gui/window.py:548
+#: usr/share/biglinux/grub-restore/gui/window.py:553
 msgid "Scanning your drives for Linux installations..."
 msgstr "Etsitään Linux-asennuksia levyiltä..."
 
@@ -460,7 +460,7 @@ msgstr "2. Valitse kohdelevy (MBR)"
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
 #: usr/share/biglinux/grub-restore/gui/window.py:217
-#: usr/share/biglinux/grub-restore/gui/window.py:1100
+#: usr/share/biglinux/grub-restore/gui/window.py:1105
 msgid "Continue"
 msgstr "Jatka"
 
@@ -470,7 +470,7 @@ msgstr "Jatka"
 # line: 537
 #: usr/share/biglinux/grub-restore/gui/window.py:234
 #: usr/share/biglinux/grub-restore/gui/window.py:439
-#: usr/share/biglinux/grub-restore/gui/window.py:1551
+#: usr/share/biglinux/grub-restore/gui/window.py:1556
 msgid "Go Back"
 msgstr "Takaisin"
 
@@ -513,7 +513,7 @@ msgid "Recover After an Update"
 msgstr ""
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
-#: usr/share/biglinux/grub-restore/gui/window.py:968
+#: usr/share/biglinux/grub-restore/gui/window.py:973
 msgid ""
 "Requires internet. Updates the system, moves the login screen to Plasma "
 "Login, picks a video driver that works, and restores GRUB."
@@ -550,7 +550,7 @@ msgstr "Keskitason palautus"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
 #: usr/share/biglinux/grub-restore/gui/window.py:325
-#: usr/share/biglinux/grub-restore/gui/window.py:959
+#: usr/share/biglinux/grub-restore/gui/window.py:964
 msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
 msgstr ""
 "Vaatii internetyhteyden. Asentaa GRUB-paketin uudelleen ja luo määritykset "
@@ -571,7 +571,7 @@ msgstr "Täydellinen palautus"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
 #: usr/share/biglinux/grub-restore/gui/window.py:333
-#: usr/share/biglinux/grub-restore/gui/window.py:963
+#: usr/share/biglinux/grub-restore/gui/window.py:968
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
@@ -700,50 +700,54 @@ msgstr "Tallenna loki"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
 #: usr/share/biglinux/grub-restore/gui/window.py:460
-#: usr/share/biglinux/grub-restore/gui/window.py:1051
-#: usr/share/biglinux/grub-restore/gui/window.py:1099
+#: usr/share/biglinux/grub-restore/gui/window.py:1056
+#: usr/share/biglinux/grub-restore/gui/window.py:1104
 msgid "Cancel"
 msgstr "Peru"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:476
+msgid "Steps that could not be done before the error:"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:472
+#: usr/share/biglinux/grub-restore/gui/window.py:478
 msgid "Operation Failed!"
 msgstr "Toiminto epäonnistui!"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:475
+#: usr/share/biglinux/grub-restore/gui/window.py:481
 msgid "Recovery Completed with Warnings"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:477
+#: usr/share/biglinux/grub-restore/gui/window.py:483
 msgid "GRUB was restored, but some steps could not be done:"
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:482
+#: usr/share/biglinux/grub-restore/gui/window.py:487
 msgid "Boot Repair Completed"
 msgstr "Käynnistyksen korjaus valmis"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:483
+#: usr/share/biglinux/grub-restore/gui/window.py:488
 msgid "Intermediate Restore Completed"
 msgstr "Keskitason palautus valmis"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:484
+#: usr/share/biglinux/grub-restore/gui/window.py:489
 msgid "Complete Restore Completed"
 msgstr "Täydellinen palautus valmis"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:485
+#: usr/share/biglinux/grub-restore/gui/window.py:490
 msgid "System Recovered"
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:489
+#: usr/share/biglinux/grub-restore/gui/window.py:494
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
@@ -753,17 +757,17 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:491
+#: usr/share/biglinux/grub-restore/gui/window.py:496
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr "GRUB-paketti asennettiin uudelleen ja määritykset luotiin uudelleen."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:492
+#: usr/share/biglinux/grub-restore/gui/window.py:497
 msgid "The system was updated and GRUB was restored."
 msgstr "Järjestelmä päivitettiin ja GRUB palautettiin."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:494
+#: usr/share/biglinux/grub-restore/gui/window.py:499
 msgid ""
 "The system was updated, its login screen and video driver were checked, and "
 "GRUB was restored. You can now restart your computer."
@@ -771,35 +775,35 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:498
+#: usr/share/biglinux/grub-restore/gui/window.py:503
 msgid "Operation Completed Successfully!"
 msgstr "Toiminto suoritettu onnistuneesti!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:500
+#: usr/share/biglinux/grub-restore/gui/window.py:505
 msgid "You can now close this tool and restart your computer."
 msgstr "Voit nyt sulkea tämän työkalun ja käynnistää tietokoneesi uudelleen."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:508
+#: usr/share/biglinux/grub-restore/gui/window.py:513
 msgid "Copy"
 msgstr "Kopioi"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:509
+#: usr/share/biglinux/grub-restore/gui/window.py:514
 msgid "Paste"
 msgstr "Liitä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:557
+#: usr/share/biglinux/grub-restore/gui/window.py:562
 msgid "Detection Failed"
 msgstr "Tunnistus epäonnistui"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:572
+#: usr/share/biglinux/grub-restore/gui/window.py:577
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
@@ -808,31 +812,31 @@ msgstr ""
 "%(device)s (%(size)s) on salattu. Anna sen tunnuslause, jotta siihen "
 "asennettu järjestelmä voidaan löytää ja korjata."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:580
+#: usr/share/biglinux/grub-restore/gui/window.py:585
 msgid "Unlock the Encrypted Partition"
 msgstr "Avaa salatun osion lukitus"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:581
+#: usr/share/biglinux/grub-restore/gui/window.py:586
 msgid "Passphrase"
 msgstr "Tunnuslause"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:587
+#: usr/share/biglinux/grub-restore/gui/window.py:592
 msgid "Skip"
 msgstr "Ohita"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:588
+#: usr/share/biglinux/grub-restore/gui/window.py:593
 msgid "Unlock"
 msgstr "Avaa lukitus"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:609
+#: usr/share/biglinux/grub-restore/gui/window.py:614
 msgid "Unlocking the Encrypted Partition"
 msgstr "Avataan salatun osion lukitusta"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:619
+#: usr/share/biglinux/grub-restore/gui/window.py:624
 msgid "Unlock Failed"
 msgstr "Lukituksen avaaminen epäonnistui"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:625
+#: usr/share/biglinux/grub-restore/gui/window.py:630
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
 msgstr ""
@@ -841,38 +845,38 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:651
+#: usr/share/biglinux/grub-restore/gui/window.py:656
 msgid "No Systems Found"
 msgstr "Järjestelmiä ei löytynyt"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:651
+#: usr/share/biglinux/grub-restore/gui/window.py:656
 msgid "No Linux installations could be detected on your drives."
 msgstr "Levyiltäsi ei tunnistettu yhtään Linux-asennusta."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:660
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "Partition:"
 msgstr "Osio:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:660
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "FS:"
 msgstr "Tiedostojärjestelmä:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:660
-#: usr/share/biglinux/grub-restore/gui/window.py:717
+#: usr/share/biglinux/grub-restore/gui/window.py:665
+#: usr/share/biglinux/grub-restore/gui/window.py:722
 msgid "N/A"
 msgstr "Ei tiedossa"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:660
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:699
+#: usr/share/biglinux/grub-restore/gui/window.py:704
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
@@ -882,7 +886,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:710
+#: usr/share/biglinux/grub-restore/gui/window.py:715
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
@@ -894,21 +898,21 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:714
+#: usr/share/biglinux/grub-restore/gui/window.py:719
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • levy %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:722
-#: usr/share/biglinux/grub-restore/gui/window.py:765
+#: usr/share/biglinux/grub-restore/gui/window.py:727
+#: usr/share/biglinux/grub-restore/gui/window.py:770
 msgid "Recommended"
 msgstr "Suositeltu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:745
+#: usr/share/biglinux/grub-restore/gui/window.py:750
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
@@ -916,117 +920,117 @@ msgstr ""
 "Legacy-tilassa GRUB kirjoitetaan koko levylle. Tarkista malli ja koko ennen "
 "jatkamista."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:754
+#: usr/share/biglinux/grub-restore/gui/window.py:759
 msgid "Model:"
 msgstr "Malli:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:754
+#: usr/share/biglinux/grub-restore/gui/window.py:759
 msgid "Partition Table:"
 msgstr "Osiotaulu:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:760
+#: usr/share/biglinux/grub-restore/gui/window.py:765
 msgid "Has GRUB"
 msgstr "GRUB asennettu"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:761
+#: usr/share/biglinux/grub-restore/gui/window.py:766
 msgid "GRUB is already installed on this disk."
 msgstr "GRUB on jo asennettu tälle levylle."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:767
+#: usr/share/biglinux/grub-restore/gui/window.py:772
 msgid "This disk holds the system's /boot."
 msgstr "Tällä levyllä on järjestelmän /boot."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:829
+#: usr/share/biglinux/grub-restore/gui/window.py:834
 msgid "Verifying Selection"
 msgstr "Tarkistetaan valintaa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:831
+#: usr/share/biglinux/grub-restore/gui/window.py:836
 msgid "Mounting the selected system safely for verification..."
 msgstr "Liitetään valittu järjestelmä turvallisesti tarkistusta varten..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:844
+#: usr/share/biglinux/grub-restore/gui/window.py:849
 msgid "Failed to mount the selected system for verification:"
 msgstr "Valitun järjestelmän liittäminen tarkistusta varten epäonnistui:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:889
+#: usr/share/biglinux/grub-restore/gui/window.py:894
 msgid "Mount Failed"
 msgstr "Liittäminen epäonnistui"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:909
+#: usr/share/biglinux/grub-restore/gui/window.py:914
 msgid "Live Boot Mode"
 msgstr "Live-järjestelmän käynnistystila"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Secure Boot"
 msgstr "Secure Boot"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Enabled"
 msgstr "Käytössä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Disabled"
 msgstr "Ei käytössä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:911
+#: usr/share/biglinux/grub-restore/gui/window.py:916
 msgid "Selected System"
 msgstr "Valittu järjestelmä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:913
+#: usr/share/biglinux/grub-restore/gui/window.py:918
 msgid "Selected Partition"
 msgstr "Valittu osio"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:916
+#: usr/share/biglinux/grub-restore/gui/window.py:921
 msgid "Partition UUID"
 msgstr "Osion UUID"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:921
+#: usr/share/biglinux/grub-restore/gui/window.py:926
 msgid "Ready for repair"
 msgstr "Valmis korjattavaksi"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:922
+#: usr/share/biglinux/grub-restore/gui/window.py:927
 msgid "Boot issues detected; repair is recommended"
 msgstr "Käynnistysongelmia havaittu; korjausta suositellaan"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:923
+#: usr/share/biglinux/grub-restore/gui/window.py:928
 msgid "Root configuration repair requires confirmation"
 msgstr "Juurimäärityksen korjaus vaatii vahvistuksen"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:924
+#: usr/share/biglinux/grub-restore/gui/window.py:929
 msgid "Repair blocked; review the detected errors"
 msgstr "Korjaus estetty; tarkista havaitut virheet"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:925
+#: usr/share/biglinux/grub-restore/gui/window.py:930
 msgid "Unknown status"
 msgstr "Tuntematon tila"
 
@@ -1034,44 +1038,44 @@ msgstr "Tuntematon tila"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:926
-#: usr/share/biglinux/grub-restore/gui/window.py:1005
+#: usr/share/biglinux/grub-restore/gui/window.py:931
+#: usr/share/biglinux/grub-restore/gui/window.py:1010
 msgid "Boot Check"
 msgstr "Käynnistyksen tarkistus"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:928
+#: usr/share/biglinux/grub-restore/gui/window.py:933
 msgid "Detected Root Subvolume"
 msgstr "Havaittu juurialitaltio"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:930
+#: usr/share/biglinux/grub-restore/gui/window.py:935
 msgid "Configured Root"
 msgstr "Määritetty juuri"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:933
+#: usr/share/biglinux/grub-restore/gui/window.py:938
 msgid "Target (EFI Restore)"
 msgstr "Kohde (EFI-palautus)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:936
+#: usr/share/biglinux/grub-restore/gui/window.py:941
 msgid "Target (Legacy Restore)"
 msgstr "Kohde (Legacy-palautus)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:939
+#: usr/share/biglinux/grub-restore/gui/window.py:944
 msgid "Disk Details"
 msgstr "Levyn tiedot"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:977
+#: usr/share/biglinux/grub-restore/gui/window.py:982
 msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr ""
 "Pakettien korjaus on käytettävissä vain BigLinux-, Arch Linux- ja Manjaro-"
@@ -1079,20 +1083,20 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:980
-#: usr/share/biglinux/grub-restore/gui/window.py:983
+#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:988
 msgid "Complete system update is unavailable for this distribution."
 msgstr "Koko järjestelmän päivitys ei ole käytettävissä tälle jakelulle."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:988
+#: usr/share/biglinux/grub-restore/gui/window.py:993
 msgid "Secure Boot Is Enabled"
 msgstr "Secure Boot on käytössä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:990
+#: usr/share/biglinux/grub-restore/gui/window.py:995
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
@@ -1102,39 +1106,39 @@ msgstr ""
 "ennen uudelleenkäynnistystä."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:993
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
-#: usr/share/biglinux/grub-restore/gui/window.py:1024
+#: usr/share/biglinux/grub-restore/gui/window.py:998
+#: usr/share/biglinux/grub-restore/gui/window.py:1013
+#: usr/share/biglinux/grub-restore/gui/window.py:1029
 msgid "OK"
 msgstr "OK"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:998
+#: usr/share/biglinux/grub-restore/gui/window.py:1003
 msgid "Boot Repair Is Blocked"
 msgstr "Käynnistyksen korjaus on estetty"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:999
+#: usr/share/biglinux/grub-restore/gui/window.py:1004
 msgid "Root Configuration Problem Detected"
 msgstr "Juurimäärityksessä havaittiin ongelma"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:1000
+#: usr/share/biglinux/grub-restore/gui/window.py:1005
 msgid "Boot Problems Detected"
 msgstr "Käynnistysongelmia havaittu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:1019
+#: usr/share/biglinux/grub-restore/gui/window.py:1024
 msgid "No Internet Connection Detected"
 msgstr "Internetyhteyttä ei havaittu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:1021
+#: usr/share/biglinux/grub-restore/gui/window.py:1026
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
@@ -1144,7 +1148,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1042
+#: usr/share/biglinux/grub-restore/gui/window.py:1047
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1153,19 +1157,19 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1048
+#: usr/share/biglinux/grub-restore/gui/window.py:1053
 msgid "Confirm Boot Configuration Repair"
 msgstr "Vahvista käynnistysmäärityksen korjaus"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1052
+#: usr/share/biglinux/grub-restore/gui/window.py:1057
 msgid "Repair and Continue"
 msgstr "Korjaa ja jatka"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1074
+#: usr/share/biglinux/grub-restore/gui/window.py:1079
 msgid ""
 "This operation changes packages in the installed system. Keep the computer "
 "connected to power and do not close the application."
@@ -1173,33 +1177,33 @@ msgstr ""
 "Tämä toiminto muuttaa asennetun järjestelmän paketteja. Pidä tietokone "
 "kytkettynä virtalähteeseen äläkä sulje sovellusta."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1078
+#: usr/share/biglinux/grub-restore/gui/window.py:1083
 msgid "This will:"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1080
+#: usr/share/biglinux/grub-restore/gui/window.py:1085
 msgid "update every package of the installed system;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1083
+#: usr/share/biglinux/grub-restore/gui/window.py:1088
 msgid ""
 "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
 "screen;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1087
+#: usr/share/biglinux/grub-restore/gui/window.py:1092
 msgid ""
 "install the video driver this hardware can use, such as nouveau for NVIDIA "
 "cards too old for the current driver;"
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1090
+#: usr/share/biglinux/grub-restore/gui/window.py:1095
 msgid "reinstall GRUB in the boot partition and in the system."
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1096
+#: usr/share/biglinux/grub-restore/gui/window.py:1101
 msgid "Confirm Package Repair"
 msgstr "Vahvista pakettien korjaus"
 
@@ -1211,25 +1215,25 @@ msgstr "Vahvista pakettien korjaus"
 #
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1138
+#: usr/share/biglinux/grub-restore/gui/window.py:1143
 msgid "Restore in Progress..."
 msgstr "Palautus käynnissä..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1146
+#: usr/share/biglinux/grub-restore/gui/window.py:1151
 msgid "Preparing Interactive Session..."
 msgstr "Valmistellaan interaktiivista istuntoa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1159
+#: usr/share/biglinux/grub-restore/gui/window.py:1164
 msgid "Cancelling and cleaning up..."
 msgstr "Perutaan ja siivotaan..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1170
+#: usr/share/biglinux/grub-restore/gui/window.py:1175
 msgid "Save Restore Log"
 msgstr "Tallenna palautusloki"
 
@@ -1237,45 +1241,45 @@ msgstr "Tallenna palautusloki"
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1193
-#: usr/share/biglinux/grub-restore/gui/window.py:1195
+#: usr/share/biglinux/grub-restore/gui/window.py:1198
+#: usr/share/biglinux/grub-restore/gui/window.py:1200
 msgid "Could Not Save Log"
 msgstr "Lokia ei voitu tallentaa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1230
+#: usr/share/biglinux/grub-restore/gui/window.py:1235
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "Palautusprosessi päättyi koodilla %d."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1268
+#: usr/share/biglinux/grub-restore/gui/window.py:1273
 msgid "Preparing mount points..."
 msgstr "Valmistellaan liitoskohtia..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1269
+#: usr/share/biglinux/grub-restore/gui/window.py:1274
 msgid "Preparing the package database..."
 msgstr "Valmistellaan pakettitietokantaa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1270
+#: usr/share/biglinux/grub-restore/gui/window.py:1275
 msgid "Refreshing package signing keys..."
 msgstr "Päivitetään pakettien allekirjoitusavaimia..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1271
+#: usr/share/biglinux/grub-restore/gui/window.py:1276
 msgid "Updating the installed system..."
 msgstr "Päivitetään asennettua järjestelmää..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1272
+#: usr/share/biglinux/grub-restore/gui/window.py:1277
 msgid "Reinstalling the GRUB package..."
 msgstr "Asennetaan GRUB-pakettia uudelleen..."
 
@@ -1284,37 +1288,37 @@ msgstr "Asennetaan GRUB-pakettia uudelleen..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1273
+#: usr/share/biglinux/grub-restore/gui/window.py:1278
 msgid "Installing GRUB for EFI..."
 msgstr "Asennetaan GRUB EFI-tilaan..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1274
+#: usr/share/biglinux/grub-restore/gui/window.py:1279
 msgid "Installing GRUB in Legacy mode..."
 msgstr "Asennetaan GRUB Legacy-tilaan..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1275
+#: usr/share/biglinux/grub-restore/gui/window.py:1280
 msgid "Regenerating initramfs..."
 msgstr "Luodaan initramfs uudelleen..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1276
+#: usr/share/biglinux/grub-restore/gui/window.py:1281
 msgid "Generating the GRUB configuration..."
 msgstr "Luodaan GRUB-määritystä..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1278
+#: usr/share/biglinux/grub-restore/gui/window.py:1283
 msgid "Repairing the root filesystem configuration..."
 msgstr "Korjataan juuritiedostojärjestelmän määritystä..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1280
+#: usr/share/biglinux/grub-restore/gui/window.py:1285
 msgid "Repairing the initramfs configuration..."
 msgstr "Korjataan initramfs-määritystä..."
 
@@ -1323,66 +1327,66 @@ msgstr "Korjataan initramfs-määritystä..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1281
+#: usr/share/biglinux/grub-restore/gui/window.py:1286
 msgid "Validating the repaired boot files..."
 msgstr "Vahvistetaan korjattuja käynnistystiedostoja..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1282
+#: usr/share/biglinux/grub-restore/gui/window.py:1287
 msgid "Checking the GRUB configuration..."
 msgstr "Tarkistetaan GRUB-määritystä..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1283
+#: usr/share/biglinux/grub-restore/gui/window.py:1288
 msgid "Finishing the restore..."
 msgstr "Viimeistellään palautusta..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1285
+#: usr/share/biglinux/grub-restore/gui/window.py:1290
 msgid "Choosing a video driver for this hardware..."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1288
+#: usr/share/biglinux/grub-restore/gui/window.py:1293
 msgid "Switching the login screen to Plasma Login..."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1297
+#: usr/share/biglinux/grub-restore/gui/window.py:1302
 msgid "The video driver could not be changed; the one installed stays."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1300
+#: usr/share/biglinux/grub-restore/gui/window.py:1305
 msgid ""
 "The driver manager is not installed, so the video driver was not checked."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1303
+#: usr/share/biglinux/grub-restore/gui/window.py:1308
 msgid ""
 "The driver manager is too old to change the driver from a live system; the "
 "one installed stays."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1306
+#: usr/share/biglinux/grub-restore/gui/window.py:1311
 msgid ""
 "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1309
+#: usr/share/biglinux/grub-restore/gui/window.py:1314
 msgid "Plasma Login could not be installed; SDDM stays the login screen."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1312
+#: usr/share/biglinux/grub-restore/gui/window.py:1317
 msgid ""
 "Plasma Login's automatic login could not be set; SDDM stays the login screen."
 msgstr ""
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1315
+#: usr/share/biglinux/grub-restore/gui/window.py:1320
 msgid "Plasma Login was installed but could not be made the login screen."
 msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1330
+#: usr/share/biglinux/grub-restore/gui/window.py:1335
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "Valitun juuren UUID muuttui tunnistuksen jälkeen. Suorita tunnistus "
@@ -1390,32 +1394,32 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1339
+#: usr/share/biglinux/grub-restore/gui/window.py:1344
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "Luotu GRUB-määritys puuttuu tai on tyhjä."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1342
+#: usr/share/biglinux/grub-restore/gui/window.py:1347
 msgid "No bootable kernel image was found after the repair."
 msgstr "Korjauksen jälkeen ei löytynyt käynnistyskelpoista ydintiedostoa."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1345
+#: usr/share/biglinux/grub-restore/gui/window.py:1350
 msgid "No initramfs image was found after regeneration."
 msgstr "Uudelleenluonnin jälkeen ei löytynyt initramfs-levykuvaa."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
+#: usr/share/biglinux/grub-restore/gui/window.py:1353
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr "Luotu GRUB-määritys ei viittaa valitun juuren UUID:hen."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1351
+#: usr/share/biglinux/grub-restore/gui/window.py:1356
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1423,20 +1427,20 @@ msgstr "Luotu GRUB-määritys ei viittaa havaittuun Btrfs-juurialitaltioon."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1354
+#: usr/share/biglinux/grub-restore/gui/window.py:1359
 msgid "GRUB was restored, but a filesystem could not be unmounted."
 msgstr "GRUB palautettiin, mutta tiedostojärjestelmää ei voitu irrottaa."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1361
-#: usr/share/biglinux/grub-restore/gui/window.py:1390
+#: usr/share/biglinux/grub-restore/gui/window.py:1366
+#: usr/share/biglinux/grub-restore/gui/window.py:1395
 msgid "VTE Terminal not available."
 msgstr "VTE-terminaali ei ole käytettävissä."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1374
+#: usr/share/biglinux/grub-restore/gui/window.py:1379
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1447,56 +1451,56 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 565
-#: usr/share/biglinux/grub-restore/gui/window.py:1384
+#: usr/share/biglinux/grub-restore/gui/window.py:1389
 #, python-format
 msgid "Failed to remove pacman lock: %s"
 msgstr "Ei voitu poistaa pacman-lukkoa: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1406
+#: usr/share/biglinux/grub-restore/gui/window.py:1411
 msgid "Interactive Session: Control Center"
 msgstr "Interaktiivinen istunto: Ohjauskeskus"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 551
-#: usr/share/biglinux/grub-restore/gui/window.py:1407
+#: usr/share/biglinux/grub-restore/gui/window.py:1412
 msgid "Interactive Session: Package Manager"
 msgstr "Interaktiivinen istunto: Pakettienhallinta"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1450
+#: usr/share/biglinux/grub-restore/gui/window.py:1455
 msgid "Cleaning up session..."
 msgstr "Siivotaan istuntoa..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1478
+#: usr/share/biglinux/grub-restore/gui/window.py:1483
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr "Toiminto peruttiin. Katso siivouksen tiedot lokista."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1513
+#: usr/share/biglinux/grub-restore/gui/window.py:1518
 msgid "A restore operation is still running"
 msgstr "Palautustoiminto on yhä käynnissä"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1514
+#: usr/share/biglinux/grub-restore/gui/window.py:1519
 msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr ""
 "Sulkeminen nyt peruu toiminnon ja irrottaa liitetyt tiedostojärjestelmät."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1516
+#: usr/share/biglinux/grub-restore/gui/window.py:1521
 msgid "Keep Running"
 msgstr "Jatka toimintoa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1517
+#: usr/share/biglinux/grub-restore/gui/window.py:1522
 msgid "Cancel and Close"
 msgstr "Peru ja sulje"
