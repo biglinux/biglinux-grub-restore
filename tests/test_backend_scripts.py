@@ -226,3 +226,149 @@ regenerate_initramfs
         "RUN mkinitcpio -p custom",
         "RUN mkinitcpio -p linux618",
     ]
+
+
+DESKTOP_REPAIR = r"""
+source "$1"
+MOUNT_POINT=$2
+install_status=$3
+legacy_status=$4
+manjaro-chroot() {
+    shift
+    printf '%s\n' "$*" >>"$MOUNT_POINT/calls"
+    case "$*" in
+    "pacman -Q sddm") return 0 ;;
+    "pacman -Q sddm-kcm") return 1 ;;
+    "pacman --noconfirm -S --needed "*) return "$install_status" ;;
+    "test -x /usr/bin/big-driver-manager-cli") return 0 ;;
+    "big-driver-manager-cli gpu install --help") printf '  --no-load\n' ;;
+    "pacman -Q nvidia-470xx-utils") return "$legacy_status" ;;
+    esac
+    return 0
+}
+repair_desktop_after_update
+"""
+
+
+def _desktop_repair(
+    tmp_path,
+    install_status,
+    legacy_status=1,
+    display_manager="sddm.service",
+    sddm_user="ana",
+    drop_in="autologin.conf",
+):
+    root = tmp_path / "root"
+    (root / "etc/systemd/system").mkdir(parents=True)
+    (root / "etc/systemd/system/display-manager.service").symlink_to(
+        f"/usr/lib/systemd/system/{display_manager}"
+    )
+    (root / "usr/share/wayland-sessions").mkdir(parents=True)
+    (root / "usr/share/wayland-sessions/plasma.desktop").touch()
+    (root / "etc/sddm.conf.d").mkdir()
+    (root / "etc/sddm.conf.d" / drop_in).write_text(
+        f"[Autologin]\nUser={sddm_user}\nSession=plasmax11\n", encoding="utf-8"
+    )
+    (root / "etc/plasmalogin.conf").write_text(
+        "[Autologin] # earlier\nUser=old\n[Theme]\nCurrent=biglinux\n[Autologin][$i]\nUser=old\n",
+        encoding="utf-8",
+    )
+    calls_file = root / "calls"
+    calls_file.touch()
+    result = subprocess.run(
+        ["bash", "-c", DESKTOP_REPAIR, "bash", BACKEND / "common.sh", root]
+        + [str(install_status), str(legacy_status)],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stderr
+    return root, calls_file.read_text(encoding="utf-8").splitlines()
+
+
+def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
+    root, calls = _desktop_repair(tmp_path, 0)
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config == "[Autologin]\nUser=ana\nSession=plasma\n[Theme]\nCurrent=biglinux\n"
+
+    assert "systemctl enable --force plasmalogin.service" in calls
+    assert "pacman --noconfirm -R sddm" in calls
+    # The driver comes first: Plasma Login draws with it.
+    assert calls.index("big-driver-manager-cli gpu install --no-load") < calls.index(
+        "systemctl enable --force plasmalogin.service"
+    )
+
+
+def test_drop_in_without_conf_suffix_read(tmp_path):
+    root, _calls = _desktop_repair(tmp_path, 0, drop_in="90-local")
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config.startswith("[Autologin]\nUser=ana\n")
+
+
+def test_linked_sddm_setting_keeps_sddm(tmp_path):
+    root = tmp_path / "root"
+    (root / "etc").mkdir(parents=True)
+    (root / "etc/sddm.conf").symlink_to("/etc/sddm-shared.conf")
+    _root, calls = _desktop_repair(tmp_path, 0)
+
+    assert not any(call.startswith(("systemctl", "pacman --noconfirm")) for call in calls)
+
+
+def test_stale_plasma_login_autologin_cleared(tmp_path):
+    root, calls = _desktop_repair(tmp_path, 0, sddm_user="")
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config == "[Autologin]\nUser=\nSession=plasma\n[Theme]\nCurrent=biglinux\n"
+    assert "systemctl enable --force plasmalogin.service" in calls
+
+
+def test_plasma_login_settings_never_moved_into_a_folder(tmp_path):
+    config = tmp_path / "plasmalogin.conf"
+    config.mkdir()
+    result = subprocess.run(
+        ["bash", "-c", 'source "$1"; write_plasmalogin_autologin "$2" ana', "bash"]
+        + [str(BACKEND / "common.sh"), str(config)],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert result.returncode != 0
+    assert not any(config.iterdir())
+
+
+def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
+    _root, calls = _desktop_repair(tmp_path, 1)
+
+    assert not any(call.startswith("systemctl") for call in calls)
+    assert "pacman --noconfirm -R sddm" not in calls
+    assert "big-driver-manager-cli gpu install --no-load" in calls
+
+
+def test_sddm_autologin_follows_sddm_precedence(tmp_path):
+    drop_in = tmp_path / "10-autologin.conf"
+    drop_in.write_text("[Autologin]\nUser=ana\n", encoding="utf-8")
+    main = tmp_path / "sddm.conf"
+    cases = [
+        ("[Autologin]\nUser=\n", ""),
+        ("[Users]\nUser=bob\n", "ana"),
+        ("[Autologin]\nUser=carla\n", "carla"),
+        ("[Autologin] # login\nUser=dora # main account\n", "dora"),
+        ("[Auto login]\nUser=eva\n", "ana"),
+    ]
+    for content, expected in cases:
+        main.write_text(content, encoding="utf-8")
+        result = subprocess.run(
+            ["bash", "-c", 'source "$1"; shift; sddm_autologin_user "$@"', "bash"]
+            + [str(BACKEND / "common.sh"), str(drop_in), str(main)],
+            text=True,
+            capture_output=True,
+            check=True,
+        )
+        assert result.stdout.strip() == expected, content
+
+
+def test_login_screen_stays_with_470xx_or_another_display_manager(tmp_path):
+    _root, calls = _desktop_repair(tmp_path / "legacy", 0, legacy_status=0)
+    assert not any(call.startswith(("systemctl", "pacman --noconfirm")) for call in calls)
+
+    _root, calls = _desktop_repair(tmp_path / "gdm", 0, display_manager="gdm.service")
+    assert not any(call.startswith(("systemctl", "pacman --noconfirm")) for call in calls)

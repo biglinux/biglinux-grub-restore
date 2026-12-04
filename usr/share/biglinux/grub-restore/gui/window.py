@@ -22,6 +22,10 @@ from backend.system_interface import SystemInterface  # noqa: E402
 from utils.translation import _  # noqa: E402
 
 
+# The modes run by the restore backend; the others open a session in the system.
+RESTORE_MODES = (1, 2, 3, 7)
+
+
 class GrubRestoreWindow(Adw.ApplicationWindow):
     """Main window for the GRUB Restore application, using a wizard-style flow."""
 
@@ -40,6 +44,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self.active_efi_candidates = []
         self.restore_log = []
         self.last_restore_error = None
+        self.restore_warnings = []
         self.boot_diagnostics = None
         self.cancel_requested = False
         self._shutdown_started = False
@@ -268,7 +273,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         restore_guidance = Gtk.Label(
             label=_(
-                "Start with 'Diagnose and Repair Boot'. Package repair is needed only when GRUB itself is damaged or missing."
+                "After an update that left the system without starting, use 'Recover After an Update'. Otherwise start with 'Diagnose and Repair Boot'."
             ),
             justify=Gtk.Justification.CENTER,
             wrap=True,
@@ -297,6 +302,15 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         box.append(restore_back_button)
 
         modes = {
+            7: (
+                _("Recover After an Update"),
+                _(
+                    "Requires internet. Updates the system, moves the login screen to Plasma Login, picks a video driver that works, and restores GRUB."
+                ),
+                "system-reboot-symbolic",
+                restore_group,
+                False,
+            ),
             1: (
                 _("Diagnose and Repair Boot"),
                 _(
@@ -453,13 +467,27 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         return progress_box
 
-    def _get_result_messages(self, mode, error_msg=None):
+    def _get_result_messages(self, mode, error_msg=None, warnings=()):
+        steps = [f"• {warning}" for warning in warnings]
         if error_msg:
-            return {"title": _("Operation Failed!"), "description": error_msg}
+            description = error_msg
+            if steps:
+                description = "\n".join(
+                    [error_msg, "", _("Steps that could not be done before the error:"), *steps]
+                )
+            return {"title": _("Operation Failed!"), "description": description}
+        if steps:
+            return {
+                "title": _("Recovery Completed with Warnings"),
+                "description": "\n".join(
+                    [_("GRUB was restored, but some steps could not be done:"), *steps]
+                ),
+            }
         titles = {
             1: _("Boot Repair Completed"),
             2: _("Intermediate Restore Completed"),
             3: _("Complete Restore Completed"),
+            7: _("System Recovered"),
         }
         descriptions = {
             1: _(
@@ -467,6 +495,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             ),
             2: _("The GRUB package was reinstalled and configurations were regenerated."),
             3: _("The system was updated and GRUB was restored."),
+            7: _(
+                "The system was updated, its login screen and video driver were checked, and GRUB was restored. You can now restart your computer."
+            ),
         }
         return {
             "title": titles.get(mode, _("Operation Completed Successfully!")),
@@ -937,7 +968,12 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 "Requires internet. Updates the system and restores GRUB without replacing the installed kernel."
             )
         )
-        for mode in (2, 3):
+        self.restore_rows[7].set_subtitle(
+            _(
+                "Requires internet. Updates the system, moves the login screen to Plasma Login, picks a video driver that works, and restores GRUB."
+            )
+        )
+        for mode in (2, 3, 7):
             self.restore_buttons[mode][0].set_sensitive(
                 package_repair_supported and restore_allowed
             )
@@ -946,6 +982,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 _("Package repair is available only for BigLinux, Arch Linux, and Manjaro.")
             )
             self.restore_rows[3].set_subtitle(
+                _("Complete system update is unavailable for this distribution.")
+            )
+            self.restore_rows[7].set_subtitle(
                 _("Complete system update is unavailable for this distribution.")
             )
         if summary.get("secure_boot"):
@@ -1035,13 +1074,32 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self._confirm_package_repair_or_start(mode, False, False)
 
     def _confirm_package_repair_or_start(self, mode, repair_fstab, repair_mkinitcpio):
-        if mode in [2, 3]:
+        if mode in [2, 3, 7]:
+            body = _(
+                "This operation changes packages in the installed system. Keep the computer connected to power and do not close the application."
+            )
+            if mode == 7:
+                body = (
+                    _("This will:")
+                    + "\n• "
+                    + _("update every package of the installed system;")
+                    + "\n• "
+                    + _(
+                        "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login screen;"
+                    )
+                    + "\n• "
+                    + _(
+                        "install the video driver this hardware can use, such as nouveau for NVIDIA cards too old for the current driver;"
+                    )
+                    + "\n• "
+                    + _("reinstall GRUB in the boot partition and in the system.")
+                    + "\n\n"
+                    + body
+                )
             dialog = Adw.MessageDialog(
                 parent=self,
                 heading=_("Confirm Package Repair"),
-                body=_(
-                    "This operation changes packages in the installed system. Keep the computer connected to power and do not close the application."
-                ),
+                body=body,
             )
             dialog.add_response("cancel", _("Cancel"))
             dialog.add_response("continue", _("Continue"))
@@ -1071,16 +1129,17 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         self.current_mode = mode
         self.cancel_requested = False
         self.last_restore_error = None
+        self.restore_warnings = []
         self.restore_log.clear()
         self.restore_content_flipper.set_visible_child_name("progress")
         self.completion_box.set_visible(False)
         self.interactive_finish_box.set_visible(False)
-        self.cancel_button.set_visible(mode in [1, 2, 3])
+        self.cancel_button.set_visible(mode in RESTORE_MODES)
         self.progress_spinner.start()
         if self.terminal:
             self.terminal.feed(b"\033c")
 
-        if mode in [1, 2, 3]:
+        if mode in RESTORE_MODES:
             self.progress_title_label.set_text(_("Restore in Progress..."))
             self.progress_title_label.set_visible(True)
             threading.Thread(
@@ -1155,6 +1214,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                         self.progress_title_label.set_text, self._translate_backend_step(step)
                     )
                     continue
+                if line.startswith("EVENT:WARNING:"):
+                    warning = line.removeprefix("EVENT:WARNING:").strip()
+                    self.restore_warnings.append(self._translate_backend_warning(warning))
                 if line.startswith("EVENT:ERROR:"):
                     backend_error = line.removeprefix("EVENT:ERROR:").strip()
                     self.last_restore_error = self._translate_backend_error(backend_error)
@@ -1224,8 +1286,44 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "Validating repaired boot files": _("Validating the repaired boot files..."),
             "Checking GRUB configuration": _("Checking the GRUB configuration..."),
             "Finishing the restore": _("Finishing the restore..."),
+            "Choosing a video driver for this hardware": _(
+                "Choosing a video driver for this hardware..."
+            ),
+            "Switching the login screen to Plasma Login": _(
+                "Switching the login screen to Plasma Login..."
+            ),
         }
         return translations.get(step, step)
+
+    @staticmethod
+    def _translate_backend_warning(warning):
+        translations = {
+            "The video driver could not be changed; the one installed stays.": _(
+                "The video driver could not be changed; the one installed stays."
+            ),
+            "The driver manager is not installed, so the video driver was not checked.": _(
+                "The driver manager is not installed, so the video driver was not checked."
+            ),
+            "The driver manager is too old to change the driver from a live system; the one installed stays.": _(
+                "The driver manager is too old to change the driver from a live system; the one installed stays."
+            ),
+            "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept.": _(
+                "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+            ),
+            "Plasma Login could not be installed; SDDM stays the login screen.": _(
+                "Plasma Login could not be installed; SDDM stays the login screen."
+            ),
+            "Plasma Login's automatic login could not be set; SDDM stays the login screen.": _(
+                "Plasma Login's automatic login could not be set; SDDM stays the login screen."
+            ),
+            "Plasma Login was installed but could not be made the login screen.": _(
+                "Plasma Login was installed but could not be made the login screen."
+            ),
+            "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept.": _(
+                "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept."
+            ),
+        }
+        return translations.get(warning, warning)
 
     @staticmethod
     def _translate_backend_error(error):
@@ -1393,7 +1491,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
 
         # For non-interactive restores, update the current page instead of switching
-        messages = self._get_result_messages(self.current_mode, error_msg)
+        messages = self._get_result_messages(self.current_mode, error_msg, self.restore_warnings)
         self.progress_title_label.set_text(messages["title"])
         self.progress_title_label.set_visible(True)
         self.completion_status_label.set_text(messages["description"])

@@ -429,3 +429,120 @@ repair_arch_packages() {
         fi
     fi
 }
+
+# A step of the recovery that could not be done; the restore goes on.
+warn_step() {
+    log_message "Warning: $1"
+    printf 'EVENT:WARNING:%s\n' "$1"
+}
+
+# The account SDDM logs in by itself, if any. SDDM reads its drop-ins and then
+# /etc/sddm.conf, a later value overriding an earlier one; only [Autologin]
+# holds User, and an empty value turns automatic login off. As SDDM does, a
+# line is cut at its first # and trimmed, a line with = is an assignment, and
+# a section name matches exactly.
+sddm_autologin_user() {
+    awk '
+        FNR == 1 { section = "" }
+        { sub(/#.*/, ""); sub(/^[[:space:]]+/, ""); sub(/[[:space:]]+$/, "") }
+        !index($0, "=") && /^\[.*\]$/ { section = $0; next }
+        section == "[Autologin]" && /^User[[:space:]]*=/ {
+            user = $0
+            sub(/^[^=]*=[[:space:]]*/, "", user)
+        }
+        END { print user }
+    ' "$@"
+}
+
+# Plasma Login's [Autologin] becomes USER in a Wayland session, or no automatic
+# login when USER is empty; other keys stay. KConfig reads [Autologin][$i] as
+# the same group, locked, so it goes too. The file is replaced whole. A link
+# there could point outside the installed system, so a link is refused rather
+# than followed.
+write_plasmalogin_autologin() {
+    local config=$1 user=$2 new
+    [[ ! -L "${config%/*}" && ! -L "$config" ]] || return 1
+    new=$(mktemp "$config.XXXXXX") || return 1
+    if ! {
+        printf '[Autologin]\nUser=%s\nSession=plasma\n' "$user" &&
+        if [[ -f "$config" ]]; then awk '
+            /^[[:space:]]*\[/ { section = $0; sub(/#.*/, "", section); gsub(/[[:space:]]/, "", section) }
+            index(section, "[Autologin]") == 1 { next }
+            { print }
+        ' "$config"; fi
+    } >"$new" || ! chmod 644 "$new" || ! mv -fT "$new" "$config"; then
+        rm -f "$new"
+        return 1
+    fi
+}
+
+# After weeks without updates a system can come back without a desktop: Plasma
+# dropped its X11 session, so SDDM set to start it fails, and the NVIDIA 470xx
+# driver, which has no Wayland support, leaves a black screen. The driver
+# manager first picks a driver the session can draw with; then an SDDM login
+# screen moves to Plasma Login with the BigLinux theme, keeping the account
+# that logs in by itself. A step that fails is reported and GRUB is still
+# restored.
+repair_desktop_after_update() {
+    local help="" user="" files=() config remove=() package display_manager
+    # --no-load keeps the driver manager from loading modules into the kernel of
+    # the live medium, which would take the rescue session's own devices; a
+    # version without it is not run at all.
+    if ! chroot_has big-driver-manager-cli; then
+        warn_step "The driver manager is not installed, so the video driver was not checked."
+    else
+        help=$(manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install --help 2>/dev/null) || help=""
+        if [[ $help != *--no-load* ]]; then
+            warn_step "The driver manager is too old to change the driver from a live system; the one installed stays."
+        else
+            show_progress "Choosing a video driver for this hardware"
+            manjaro-chroot "$MOUNT_POINT" big-driver-manager-cli gpu install --no-load \
+                || warn_step "The video driver could not be changed; the one installed stays."
+        fi
+    fi
+
+    display_manager=$(readlink "$MOUNT_POINT/etc/systemd/system/display-manager.service" 2>/dev/null) || return 0
+    [[ ${display_manager##*/} == sddm.service ]] || return 0
+    [[ -e "$MOUNT_POINT/usr/share/wayland-sessions/plasma.desktop" ]] || return 0
+    # The driver manager keeps 470xx only where an X11 session can use it, or
+    # when it could not run; Plasma Login draws in Wayland, so SDDM stays.
+    if manjaro-chroot "$MOUNT_POINT" pacman -Q nvidia-470xx-utils >/dev/null 2>&1; then
+        warn_step "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+        return 0
+    fi
+
+    # Every file that is not hidden, whatever its name, as SDDM reads them. A
+    # link would be read through the live system, not the installed one.
+    for config in "$MOUNT_POINT"/usr/lib/sddm/sddm.conf.d/* \
+        "$MOUNT_POINT"/etc/sddm.conf.d/* "$MOUNT_POINT/etc/sddm.conf"; do
+        if [[ -L "$config" ]]; then
+            warn_step "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept."
+            return 0
+        fi
+        [[ -f "$config" ]] && files+=("$config")
+    done
+    ((${#files[@]})) && user=$(sddm_autologin_user "${files[@]}")
+
+    show_progress "Switching the login screen to Plasma Login"
+    if ! manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -S --needed \
+        plasma-login-manager plasma-login-manager-theme-biglinux; then
+        warn_step "Plasma Login could not be installed; SDDM stays the login screen."
+        return 0
+    fi
+    # Written without an account too: an automatic login left in Plasma Login's
+    # settings from before would start once it is the login screen.
+    if ! write_plasmalogin_autologin "$MOUNT_POINT/etc/plasmalogin.conf" "$user"; then
+        warn_step "Plasma Login's automatic login could not be set; SDDM stays the login screen."
+        return 0
+    fi
+    if ! manjaro-chroot "$MOUNT_POINT" systemctl enable --force plasmalogin.service; then
+        warn_step "Plasma Login was installed but could not be made the login screen."
+        return 0
+    fi
+    [[ -n "$user" ]] && log_message "Kept automatic login for $user, now in a Wayland session"
+    for package in sddm sddm-kcm; do
+        manjaro-chroot "$MOUNT_POINT" pacman -Q "$package" >/dev/null 2>&1 && remove+=("$package")
+    done
+    manjaro-chroot "$MOUNT_POINT" pacman --noconfirm -R "${remove[@]}" \
+        || log_message "SDDM stays installed because another package needs it; Plasma Login is the login screen"
+}

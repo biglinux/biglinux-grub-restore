@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 05:51-0300\n"
+"POT-Creation-Date: 2026-12-04 02:55-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -29,8 +29,8 @@ msgid ""
 "This application must be run as root to function correctly. Please run it "
 "with sudo or pkexec."
 msgstr ""
-"Aplikacja musi być uruchomiona jako root, aby działała poprawnie. Uruchom ją"
-" za pomocą sudo lub pkexec."
+"Aplikacja musi być uruchomiona jako root, aby działała poprawnie. Uruchom ją "
+"za pomocą sudo lub pkexec."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/main.py, line:
 # 125
@@ -64,25 +64,25 @@ msgstr "System Linux"
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:353
 msgid "Could not unmount the temporary system inspection point."
 msgstr ""
-"Nie można odmontować tymczasowego punktu montowania używanego do sprawdzania"
-" systemu."
+"Nie można odmontować tymczasowego punktu montowania używanego do sprawdzania "
+"systemu."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 417
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:418
 msgid "Could not unmount the temporary EFI inspection point."
 msgstr ""
-"Nie można odmontować tymczasowego punktu montowania używanego do sprawdzania"
-" partycji EFI."
+"Nie można odmontować tymczasowego punktu montowania używanego do sprawdzania "
+"partycji EFI."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 614
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:441
-#: usr/share/biglinux/grub-restore/gui/window.py:690
+#: usr/share/biglinux/grub-restore/gui/window.py:721
 msgid "Unknown disk"
 msgstr "Nieznany dysk"
 
@@ -146,25 +146,25 @@ msgid "No system was selected."
 msgstr "Nie wybrano systemu."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1110
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:678
-#: usr/share/biglinux/grub-restore/gui/window.py:1234
+#: usr/share/biglinux/grub-restore/gui/window.py:1332
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr ""
 "Wybrana partycja główna nie zawiera rozpoznawalnej instalacji systemu Linux."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1113
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:684
-#: usr/share/biglinux/grub-restore/gui/window.py:1237
+#: usr/share/biglinux/grub-restore/gui/window.py:1335
 msgid "The selected root filesystem has no UUID."
 msgstr "Wybrany główny system plików nie ma identyfikatora UUID."
 
@@ -179,8 +179,8 @@ msgstr "W /etc/fstab nie znaleziono wpisu głównego systemu plików."
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:700
 msgid "The root entry in /etc/fstab points to a different or missing device."
 msgstr ""
-"Wpis głównego systemu plików w /etc/fstab wskazuje na inne lub nieistniejące"
-" urządzenie."
+"Wpis głównego systemu plików w /etc/fstab wskazuje na inne lub nieistniejące "
+"urządzenie."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 635
@@ -188,8 +188,7 @@ msgstr ""
 msgid ""
 "The root filesystem type in /etc/fstab does not match the detected system."
 msgstr ""
-"Typ głównego systemu plików w /etc/fstab nie jest zgodny z wykrytym "
-"systemem."
+"Typ głównego systemu plików w /etc/fstab nie jest zgodny z wykrytym systemem."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 647
@@ -207,31 +206,29 @@ msgstr "W /boot nie znaleziono rozruchowego obrazu jądra."
 # restore/backend/system_interface.py, line: 677
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:750
 msgid "No initramfs image was found; the repair must regenerate it."
-msgstr ""
-"Nie znaleziono obrazu initramfs; naprawa musi go wygenerować ponownie."
+msgstr "Nie znaleziono obrazu initramfs; naprawa musi go wygenerować ponownie."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1119
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:762
-#: usr/share/biglinux/grub-restore/gui/window.py:1243
+#: usr/share/biglinux/grub-restore/gui/window.py:1341
 msgid "No supported initramfs generator was found in the installed system."
 msgstr ""
 "W zainstalowanym systemie nie znaleziono obsługiwanego generatora initramfs."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1122
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:777
-#: usr/share/biglinux/grub-restore/gui/window.py:1246
-msgid ""
-"No mkinitcpio preset was found; no initramfs can be regenerated safely."
+#: usr/share/biglinux/grub-restore/gui/window.py:1344
+msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Nie znaleziono presetu mkinitcpio; nie można bezpiecznie wygenerować "
 "ponownie initramfs."
@@ -277,15 +274,15 @@ msgstr "Nie znaleziono pliku konfiguracji GRUB; naprawa musi go utworzyć."
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:846
 msgid "Btrfs reports device errors. Back up important data before writing."
 msgstr ""
-"Btrfs zgłasza błędy urządzenia. Przed zapisaniem zmian utwórz kopię zapasową"
-" ważnych danych."
+"Btrfs zgłasza błędy urządzenia. Przed zapisaniem zmian utwórz kopię zapasową "
+"ważnych danych."
 
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:864
 #, python-format
 msgid ""
 "GRUB is also installed on %s. The computer starts from only one disk: if it "
-"still stops at \"grub rescue\" after this repair, repeat the repair choosing"
-" that disk."
+"still stops at \"grub rescue\" after this repair, repeat the repair choosing "
+"that disk."
 msgstr ""
 "GRUB jest zainstalowany także na %s. Komputer uruchamia się tylko z jednego "
 "dysku: jeśli po tej naprawie nadal zatrzymuje się na „grub rescue”, powtórz "
@@ -318,13 +315,13 @@ msgid "The selected GPT disk has no BIOS boot partition."
 msgstr "Wybrany dysk GPT nie ma partycji rozruchowej BIOS."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1183
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:968
-#: usr/share/biglinux/grub-restore/gui/window.py:1310
+#: usr/share/biglinux/grub-restore/gui/window.py:1408
 msgid "Invalid restore mode."
 msgstr "Nieprawidłowy tryb przywracania."
 
@@ -353,7 +350,7 @@ msgid "Failed to execute restore: %s"
 msgstr "Nie udało się wykonać przywracania: %s"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/application.py, line: 59
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
@@ -370,31 +367,31 @@ msgstr "Narzędzie do przywracania bootloadera GRUB."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 28
-#: usr/share/biglinux/grub-restore/gui/window.py:31
+#: usr/share/biglinux/grub-restore/gui/window.py:35
 msgid "Restore the installed system"
 msgstr "Przywróć zainstalowany system"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 53
-#: usr/share/biglinux/grub-restore/gui/window.py:91
+#: usr/share/biglinux/grub-restore/gui/window.py:96
 msgid "About"
 msgstr "O programie"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 54
-#: usr/share/biglinux/grub-restore/gui/window.py:92
+#: usr/share/biglinux/grub-restore/gui/window.py:97
 msgid "Quit"
 msgstr "Zakończ"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 130
-#: usr/share/biglinux/grub-restore/gui/window.py:130
+#: usr/share/biglinux/grub-restore/gui/window.py:135
 msgid "LIVE MODE"
 msgstr "TRYB LIVE"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 135
-#: usr/share/biglinux/grub-restore/gui/window.py:135
+#: usr/share/biglinux/grub-restore/gui/window.py:140
 msgid ""
 "Use this tool from a live system to restore the bootloader of an installed "
 "Linux system."
@@ -404,23 +401,23 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 145
-#: usr/share/biglinux/grub-restore/gui/window.py:145
+#: usr/share/biglinux/grub-restore/gui/window.py:150
 msgid ""
-"If the installed system starts correctly, do not continue: no boot repair is"
-" necessary."
+"If the installed system starts correctly, do not continue: no boot repair is "
+"necessary."
 msgstr ""
 "Jeśli zainstalowany system uruchamia się poprawnie, nie kontynuuj: naprawa "
 "rozruchu nie jest potrzebna."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 155
-#: usr/share/biglinux/grub-restore/gui/window.py:155
+#: usr/share/biglinux/grub-restore/gui/window.py:160
 msgid "Boot repair can also work with other Linux distributions."
 msgstr "Naprawa rozruchu działa także z innymi dystrybucjami Linuksa."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 98
-#: usr/share/biglinux/grub-restore/gui/window.py:163
+#: usr/share/biglinux/grub-restore/gui/window.py:168
 msgid "Start Detection"
 msgstr "Rozpocznij wykrywanie"
 
@@ -428,40 +425,40 @@ msgstr "Rozpocznij wykrywanie"
 # line: 109
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
-#: usr/share/biglinux/grub-restore/gui/window.py:176
-#: usr/share/biglinux/grub-restore/gui/window.py:521
+#: usr/share/biglinux/grub-restore/gui/window.py:181
+#: usr/share/biglinux/grub-restore/gui/window.py:552
 msgid "Detecting Systems"
 msgstr "Wykrywanie systemów"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
-#: usr/share/biglinux/grub-restore/gui/window.py:177
-#: usr/share/biglinux/grub-restore/gui/window.py:522
+#: usr/share/biglinux/grub-restore/gui/window.py:182
+#: usr/share/biglinux/grub-restore/gui/window.py:553
 msgid "Scanning your drives for Linux installations..."
 msgstr "Wyszukiwanie instalacji systemu Linux na dyskach..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 126
-#: usr/share/biglinux/grub-restore/gui/window.py:202
+#: usr/share/biglinux/grub-restore/gui/window.py:207
 msgid "1. Select Linux System to Restore"
 msgstr "1. Wybierz system Linux do przywrócenia"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 362
-#: usr/share/biglinux/grub-restore/gui/window.py:205
+#: usr/share/biglinux/grub-restore/gui/window.py:210
 msgid "2. Select Target EFI Partition"
 msgstr "2. Wybierz docelową partycję EFI"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 137
-#: usr/share/biglinux/grub-restore/gui/window.py:206
+#: usr/share/biglinux/grub-restore/gui/window.py:211
 msgid "2. Select Target Disk (MBR)"
 msgstr "2. Wybierz dysk docelowy (MBR)"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
-#: usr/share/biglinux/grub-restore/gui/window.py:212
-#: usr/share/biglinux/grub-restore/gui/window.py:1047
+#: usr/share/biglinux/grub-restore/gui/window.py:217
+#: usr/share/biglinux/grub-restore/gui/window.py:1105
 msgid "Continue"
 msgstr "Kontynuuj"
 
@@ -469,73 +466,82 @@ msgstr "Kontynuuj"
 # line: 247
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 537
-#: usr/share/biglinux/grub-restore/gui/window.py:229
-#: usr/share/biglinux/grub-restore/gui/window.py:425
-#: usr/share/biglinux/grub-restore/gui/window.py:1461
+#: usr/share/biglinux/grub-restore/gui/window.py:234
+#: usr/share/biglinux/grub-restore/gui/window.py:439
+#: usr/share/biglinux/grub-restore/gui/window.py:1559
 msgid "Go Back"
 msgstr "Wróć"
 
-# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
-# line: 270
-#: usr/share/biglinux/grub-restore/gui/window.py:271
+#: usr/share/biglinux/grub-restore/gui/window.py:276
 msgid ""
-"Start with 'Diagnose and Repair Boot'. Package repair is needed only when "
-"GRUB itself is damaged or missing."
+"After an update that left the system without starting, use 'Recover After an "
+"Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
-"Zacznij od „Diagnozuj i napraw rozruch”. Naprawa pakietów jest potrzebna "
-"tylko wtedy, gdy sam GRUB jest uszkodzony lub go brakuje."
+"Jeśli po aktualizacji system się nie uruchamia, użyj „Przywróć po "
+"aktualizacji”. W przeciwnym razie zacznij od „Diagnozuj i napraw rozruch”."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 415
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 77
-#: usr/share/biglinux/grub-restore/gui/window.py:278
+#: usr/share/biglinux/grub-restore/gui/window.py:283
 msgid "Restore Methods"
 msgstr "Metody przywracania"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 175
-#: usr/share/biglinux/grub-restore/gui/window.py:279
+#: usr/share/biglinux/grub-restore/gui/window.py:284
 msgid "Interactive Tools"
 msgstr "Narzędzia interaktywne"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 181
-#: usr/share/biglinux/grub-restore/gui/window.py:281
+#: usr/share/biglinux/grub-restore/gui/window.py:286
 msgid "Configuration Summary"
 msgstr "Podsumowanie konfiguracji"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 288
-#: usr/share/biglinux/grub-restore/gui/window.py:289
+#: usr/share/biglinux/grub-restore/gui/window.py:294
 msgid "Change Selection"
 msgstr "Zmień wybór"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:306
+msgid "Recover After an Update"
+msgstr "Przywróć po aktualizacji"
+
+#: usr/share/biglinux/grub-restore/gui/window.py:308
+#: usr/share/biglinux/grub-restore/gui/window.py:973
+msgid ""
+"Requires internet. Updates the system, moves the login screen to Plasma "
+"Login, picks a video driver that works, and restores GRUB."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 300
-#: usr/share/biglinux/grub-restore/gui/window.py:301
+#: usr/share/biglinux/grub-restore/gui/window.py:315
 msgid "Diagnose and Repair Boot"
 msgstr "Diagnozuj i napraw rozruch"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 302
-#: usr/share/biglinux/grub-restore/gui/window.py:303
+#: usr/share/biglinux/grub-restore/gui/window.py:317
 msgid ""
 "Checks the root filesystem, rebuilds initramfs, reinstalls GRUB, and "
 "validates the result."
 msgstr ""
-"Sprawdza główny system plików, odbudowuje initramfs, ponownie instaluje GRUB"
-" i weryfikuje wynik."
+"Sprawdza główny system plików, odbudowuje initramfs, ponownie instaluje GRUB "
+"i weryfikuje wynik."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 433
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 132
-#: usr/share/biglinux/grub-restore/gui/window.py:310
+#: usr/share/biglinux/grub-restore/gui/window.py:324
 msgid "Intermediate Restore"
 msgstr "Przywracanie pośrednie"
 
@@ -543,21 +549,20 @@ msgstr "Przywracanie pośrednie"
 # line: 310
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
-#: usr/share/biglinux/grub-restore/gui/window.py:311
-#: usr/share/biglinux/grub-restore/gui/window.py:933
-msgid ""
-"Requires internet. Reinstalls the GRUB package and regenerates configs."
+#: usr/share/biglinux/grub-restore/gui/window.py:325
+#: usr/share/biglinux/grub-restore/gui/window.py:964
+msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
 msgstr ""
 "Wymaga internetu. Ponownie instaluje pakiet GRUB i generuje konfiguracje na "
 "nowo."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 448
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 151
-#: usr/share/biglinux/grub-restore/gui/window.py:317
+#: usr/share/biglinux/grub-restore/gui/window.py:331
 msgid "Complete Restore"
 msgstr "Pełne przywracanie"
 
@@ -565,8 +570,8 @@ msgstr "Pełne przywracanie"
 # line: 318
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
-#: usr/share/biglinux/grub-restore/gui/window.py:319
-#: usr/share/biglinux/grub-restore/gui/window.py:937
+#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:968
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
@@ -575,63 +580,63 @@ msgstr ""
 "zainstalowanego jądra."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 469
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 173
-#: usr/share/biglinux/grub-restore/gui/window.py:326
+#: usr/share/biglinux/grub-restore/gui/window.py:340
 msgid "Interactive Terminal"
 msgstr "Interaktywny terminal"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 470
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 174
-#: usr/share/biglinux/grub-restore/gui/window.py:327
+#: usr/share/biglinux/grub-restore/gui/window.py:341
 msgid "Opens a terminal inside the selected system."
 msgstr "Otwiera terminal wewnątrz wybranego systemu."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 483
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 187
-#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:347
 msgid "Control Center"
 msgstr "Centrum sterowania"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 484
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 188
-#: usr/share/biglinux/grub-restore/gui/window.py:334
+#: usr/share/biglinux/grub-restore/gui/window.py:348
 msgid "Opens the control center inside the selected system."
 msgstr "Otwiera centrum sterowania wewnątrz wybranego systemu."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 497
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 201
-#: usr/share/biglinux/grub-restore/gui/window.py:340
+#: usr/share/biglinux/grub-restore/gui/window.py:354
 msgid "Package Manager"
 msgstr "Menedżer pakietów"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 185
-#: usr/share/biglinux/grub-restore/gui/window.py:341
+#: usr/share/biglinux/grub-restore/gui/window.py:355
 msgid "Opens the package manager inside the selected system."
 msgstr "Otwiera menedżera pakietów w wybranym systemie."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 424
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
@@ -646,24 +651,24 @@ msgstr "Otwiera menedżera pakietów w wybranym systemie."
 # restore/gui/widgets/restore_options.py, line: 159
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 353
-#: usr/share/biglinux/grub-restore/gui/window.py:353
+#: usr/share/biglinux/grub-restore/gui/window.py:367
 msgid "Execute"
 msgstr "Wykonaj"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 223
-#: usr/share/biglinux/grub-restore/gui/window.py:395
+#: usr/share/biglinux/grub-restore/gui/window.py:409
 msgid "VTE terminal widget not available."
 msgstr "Widget terminala VTE niedostępny."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:406
+#: usr/share/biglinux/grub-restore/gui/window.py:420
 msgid "Close Terminal"
 msgstr "Zamknij terminal"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 664
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
@@ -672,19 +677,19 @@ msgstr "Zamknij terminal"
 # restore/gui/widgets/restore_options.py, line: 462
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 474
-#: usr/share/biglinux/grub-restore/gui/window.py:427
+#: usr/share/biglinux/grub-restore/gui/window.py:441
 msgid "Close"
 msgstr "Zamknij"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 440
-#: usr/share/biglinux/grub-restore/gui/window.py:441
+#: usr/share/biglinux/grub-restore/gui/window.py:455
 msgid "Copy Log"
 msgstr "Kopiuj dziennik"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 442
-#: usr/share/biglinux/grub-restore/gui/window.py:443
+#: usr/share/biglinux/grub-restore/gui/window.py:457
 msgid "Save Log"
 msgstr "Zapisz dziennik"
 
@@ -694,39 +699,55 @@ msgstr "Zapisz dziennik"
 # line: 926
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
-#: usr/share/biglinux/grub-restore/gui/window.py:446
-#: usr/share/biglinux/grub-restore/gui/window.py:1017
-#: usr/share/biglinux/grub-restore/gui/window.py:1046
+#: usr/share/biglinux/grub-restore/gui/window.py:460
+#: usr/share/biglinux/grub-restore/gui/window.py:1056
+#: usr/share/biglinux/grub-restore/gui/window.py:1104
 msgid "Cancel"
 msgstr "Anuluj"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:476
+msgid "Steps that could not be done before the error:"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:458
+#: usr/share/biglinux/grub-restore/gui/window.py:478
 msgid "Operation Failed!"
 msgstr "Operacja nie powiodła się!"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:481
+msgid "Recovery Completed with Warnings"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:483
+msgid "GRUB was restored, but some steps could not be done:"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:460
+#: usr/share/biglinux/grub-restore/gui/window.py:487
 msgid "Boot Repair Completed"
 msgstr "Naprawa rozruchu zakończona"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:461
+#: usr/share/biglinux/grub-restore/gui/window.py:488
 msgid "Intermediate Restore Completed"
 msgstr "Przywracanie pośrednie zakończone"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:462
+#: usr/share/biglinux/grub-restore/gui/window.py:489
 msgid "Complete Restore Completed"
 msgstr "Pełne przywracanie zakończone"
 
+#: usr/share/biglinux/grub-restore/gui/window.py:490
+msgid "System Recovered"
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:466
+#: usr/share/biglinux/grub-restore/gui/window.py:494
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
@@ -736,7 +757,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:468
+#: usr/share/biglinux/grub-restore/gui/window.py:496
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr ""
 "Pakiet GRUB został ponownie zainstalowany, a konfiguracje zostały "
@@ -744,41 +765,47 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:469
+#: usr/share/biglinux/grub-restore/gui/window.py:497
 msgid "The system was updated and GRUB was restored."
 msgstr "System został zaktualizowany, a GRUB przywrócony."
 
+#: usr/share/biglinux/grub-restore/gui/window.py:499
+msgid ""
+"The system was updated, its login screen and video driver were checked, and "
+"GRUB was restored. You can now restart your computer."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:472
+#: usr/share/biglinux/grub-restore/gui/window.py:503
 msgid "Operation Completed Successfully!"
 msgstr "Operacja zakończona pomyślnie!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:474
+#: usr/share/biglinux/grub-restore/gui/window.py:505
 msgid "You can now close this tool and restart your computer."
 msgstr "Możesz teraz zamknąć to narzędzie i uruchomić komputer ponownie."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:482
+#: usr/share/biglinux/grub-restore/gui/window.py:513
 msgid "Copy"
 msgstr "Kopiuj"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:483
+#: usr/share/biglinux/grub-restore/gui/window.py:514
 msgid "Paste"
 msgstr "Wklej"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:531
+#: usr/share/biglinux/grub-restore/gui/window.py:562
 msgid "Detection Failed"
 msgstr "Wykrywanie nie powiodło się"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:546
+#: usr/share/biglinux/grub-restore/gui/window.py:577
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
@@ -787,71 +814,70 @@ msgstr ""
 "Partycja %(device)s (%(size)s) jest zaszyfrowana. Wprowadź hasło, aby można "
 "było znaleźć i naprawić zainstalowany na niej system."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:554
+#: usr/share/biglinux/grub-restore/gui/window.py:585
 msgid "Unlock the Encrypted Partition"
 msgstr "Odblokuj zaszyfrowaną partycję"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:555
+#: usr/share/biglinux/grub-restore/gui/window.py:586
 msgid "Passphrase"
 msgstr "Hasło"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:561
+#: usr/share/biglinux/grub-restore/gui/window.py:592
 msgid "Skip"
 msgstr "Pomiń"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:562
+#: usr/share/biglinux/grub-restore/gui/window.py:593
 msgid "Unlock"
 msgstr "Odblokuj"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:583
+#: usr/share/biglinux/grub-restore/gui/window.py:614
 msgid "Unlocking the Encrypted Partition"
 msgstr "Odblokowywanie zaszyfrowanej partycji"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:593
+#: usr/share/biglinux/grub-restore/gui/window.py:624
 msgid "Unlock Failed"
 msgstr "Odblokowanie nie powiodło się"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:599
+#: usr/share/biglinux/grub-restore/gui/window.py:630
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
 msgstr ""
-"Hasło nie zostało zaakceptowane. Sprawdź układ klawiatury i spróbuj "
-"ponownie."
+"Hasło nie zostało zaakceptowane. Sprawdź układ klawiatury i spróbuj ponownie."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:625
+#: usr/share/biglinux/grub-restore/gui/window.py:656
 msgid "No Systems Found"
 msgstr "Nie znaleziono systemów"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:625
+#: usr/share/biglinux/grub-restore/gui/window.py:656
 msgid "No Linux installations could be detected on your drives."
 msgstr "Nie wykryto żadnych instalacji systemu Linux na twoich dyskach."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "Partition:"
 msgstr "Partycja:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "FS:"
 msgstr "System plików:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:634
-#: usr/share/biglinux/grub-restore/gui/window.py:691
+#: usr/share/biglinux/grub-restore/gui/window.py:665
+#: usr/share/biglinux/grub-restore/gui/window.py:722
 msgid "N/A"
 msgstr "b.d."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:634
+#: usr/share/biglinux/grub-restore/gui/window.py:665
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:673
+#: usr/share/biglinux/grub-restore/gui/window.py:704
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
@@ -861,7 +887,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:684
+#: usr/share/biglinux/grub-restore/gui/window.py:715
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
@@ -873,139 +899,139 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:688
+#: usr/share/biglinux/grub-restore/gui/window.py:719
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • dysk %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:696
-#: usr/share/biglinux/grub-restore/gui/window.py:739
+#: usr/share/biglinux/grub-restore/gui/window.py:727
+#: usr/share/biglinux/grub-restore/gui/window.py:770
 msgid "Recommended"
 msgstr "Zalecane"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:719
+#: usr/share/biglinux/grub-restore/gui/window.py:750
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
 msgstr ""
-"Tryb Legacy zapisuje GRUB na całym dysku. Przed kontynuowaniem sprawdź model"
-" i rozmiar."
+"Tryb Legacy zapisuje GRUB na całym dysku. Przed kontynuowaniem sprawdź model "
+"i rozmiar."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:759
 msgid "Model:"
 msgstr "Model:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:759
 msgid "Partition Table:"
 msgstr "Tablica partycji:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:734
+#: usr/share/biglinux/grub-restore/gui/window.py:765
 msgid "Has GRUB"
 msgstr "Zawiera GRUB"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:735
+#: usr/share/biglinux/grub-restore/gui/window.py:766
 msgid "GRUB is already installed on this disk."
 msgstr "GRUB jest już zainstalowany na tym dysku."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:741
+#: usr/share/biglinux/grub-restore/gui/window.py:772
 msgid "This disk holds the system's /boot."
 msgstr "Ten dysk zawiera katalog /boot systemu."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:803
+#: usr/share/biglinux/grub-restore/gui/window.py:834
 msgid "Verifying Selection"
 msgstr "Weryfikowanie wyboru"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:805
+#: usr/share/biglinux/grub-restore/gui/window.py:836
 msgid "Mounting the selected system safely for verification..."
 msgstr "Bezpieczne montowanie wybranego systemu w celu weryfikacji..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:818
+#: usr/share/biglinux/grub-restore/gui/window.py:849
 msgid "Failed to mount the selected system for verification:"
 msgstr "Nie udało się zamontować wybranego systemu w celu weryfikacji:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:863
+#: usr/share/biglinux/grub-restore/gui/window.py:894
 msgid "Mount Failed"
 msgstr "Montowanie nie powiodło się"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:883
+#: usr/share/biglinux/grub-restore/gui/window.py:914
 msgid "Live Boot Mode"
 msgstr "Tryb rozruchu systemu live"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Secure Boot"
 msgstr "Secure Boot"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Enabled"
 msgstr "Włączony"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:884
+#: usr/share/biglinux/grub-restore/gui/window.py:915
 msgid "Disabled"
 msgstr "Wyłączony"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:885
+#: usr/share/biglinux/grub-restore/gui/window.py:916
 msgid "Selected System"
 msgstr "Wybrany system"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:887
+#: usr/share/biglinux/grub-restore/gui/window.py:918
 msgid "Selected Partition"
 msgstr "Wybrana partycja"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:890
+#: usr/share/biglinux/grub-restore/gui/window.py:921
 msgid "Partition UUID"
 msgstr "UUID partycji"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:895
+#: usr/share/biglinux/grub-restore/gui/window.py:926
 msgid "Ready for repair"
 msgstr "Gotowy do naprawy"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:896
+#: usr/share/biglinux/grub-restore/gui/window.py:927
 msgid "Boot issues detected; repair is recommended"
 msgstr "Wykryto problemy z rozruchem; zalecana naprawa"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:897
+#: usr/share/biglinux/grub-restore/gui/window.py:928
 msgid "Root configuration repair requires confirmation"
 msgstr "Naprawa konfiguracji głównego systemu plików wymaga potwierdzenia"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:898
+#: usr/share/biglinux/grub-restore/gui/window.py:929
 msgid "Repair blocked; review the detected errors"
 msgstr "Naprawa zablokowana; przejrzyj wykryte błędy"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:899
+#: usr/share/biglinux/grub-restore/gui/window.py:930
 msgid "Unknown status"
 msgstr "Nieznany stan"
 
@@ -1013,65 +1039,65 @@ msgstr "Nieznany stan"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:900
-#: usr/share/biglinux/grub-restore/gui/window.py:971
+#: usr/share/biglinux/grub-restore/gui/window.py:931
+#: usr/share/biglinux/grub-restore/gui/window.py:1010
 msgid "Boot Check"
 msgstr "Sprawdzenie rozruchu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:902
+#: usr/share/biglinux/grub-restore/gui/window.py:933
 msgid "Detected Root Subvolume"
 msgstr "Wykryty podwolumin główny"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:904
+#: usr/share/biglinux/grub-restore/gui/window.py:935
 msgid "Configured Root"
 msgstr "Skonfigurowany główny system plików"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:907
+#: usr/share/biglinux/grub-restore/gui/window.py:938
 msgid "Target (EFI Restore)"
 msgstr "Cel (przywracanie EFI)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:910
+#: usr/share/biglinux/grub-restore/gui/window.py:941
 msgid "Target (Legacy Restore)"
 msgstr "Cel (przywracanie w trybie Legacy)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:913
+#: usr/share/biglinux/grub-restore/gui/window.py:944
 msgid "Disk Details"
 msgstr "Szczegóły dysku"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:946
-msgid ""
-"Package repair is available only for BigLinux, Arch Linux, and Manjaro."
+#: usr/share/biglinux/grub-restore/gui/window.py:982
+msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr ""
 "Naprawa pakietów jest dostępna tylko dla systemów BigLinux, Arch Linux i "
 "Manjaro."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:949
+#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:988
 msgid "Complete system update is unavailable for this distribution."
 msgstr "Pełna aktualizacja systemu nie jest dostępna dla tej dystrybucji."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:954
+#: usr/share/biglinux/grub-restore/gui/window.py:993
 msgid "Secure Boot Is Enabled"
 msgstr "Secure Boot jest włączony"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:956
+#: usr/share/biglinux/grub-restore/gui/window.py:995
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
@@ -1082,39 +1108,39 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:959
-#: usr/share/biglinux/grub-restore/gui/window.py:974
-#: usr/share/biglinux/grub-restore/gui/window.py:990
+#: usr/share/biglinux/grub-restore/gui/window.py:998
+#: usr/share/biglinux/grub-restore/gui/window.py:1013
+#: usr/share/biglinux/grub-restore/gui/window.py:1029
 msgid "OK"
 msgstr "OK"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:964
+#: usr/share/biglinux/grub-restore/gui/window.py:1003
 msgid "Boot Repair Is Blocked"
 msgstr "Naprawa rozruchu jest zablokowana"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:965
+#: usr/share/biglinux/grub-restore/gui/window.py:1004
 msgid "Root Configuration Problem Detected"
 msgstr "Wykryto problem z konfiguracją głównego systemu plików"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:966
+#: usr/share/biglinux/grub-restore/gui/window.py:1005
 msgid "Boot Problems Detected"
 msgstr "Wykryto problemy z rozruchem"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:1024
 msgid "No Internet Connection Detected"
 msgstr "Nie wykryto połączenia z Internetem"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:987
+#: usr/share/biglinux/grub-restore/gui/window.py:1026
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
@@ -1125,7 +1151,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
+#: usr/share/biglinux/grub-restore/gui/window.py:1047
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1135,25 +1161,19 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1014
+#: usr/share/biglinux/grub-restore/gui/window.py:1053
 msgid "Confirm Boot Configuration Repair"
 msgstr "Potwierdź naprawę konfiguracji rozruchu"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1018
+#: usr/share/biglinux/grub-restore/gui/window.py:1057
 msgid "Repair and Continue"
 msgstr "Napraw i kontynuuj"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
-# line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1041
-msgid "Confirm Package Repair"
-msgstr "Potwierdź naprawę pakietów"
-
-# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1043
+#: usr/share/biglinux/grub-restore/gui/window.py:1079
 msgid ""
 "This operation changes packages in the installed system. Keep the computer "
 "connected to power and do not close the application."
@@ -1161,27 +1181,57 @@ msgstr ""
 "Ta operacja zmienia pakiety w zainstalowanym systemie. Nie odłączaj "
 "komputera od zasilania i nie zamykaj aplikacji."
 
+#: usr/share/biglinux/grub-restore/gui/window.py:1083
+msgid "This will:"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1085
+msgid "update every package of the installed system;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1088
+msgid ""
+"replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
+"screen;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1092
+msgid ""
+"install the video driver this hardware can use, such as nouveau for NVIDIA "
+"cards too old for the current driver;"
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1095
+msgid "reinstall GRUB in the boot partition and in the system."
+msgstr ""
+
+# File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
+# line: 950
+#: usr/share/biglinux/grub-restore/gui/window.py:1101
+msgid "Confirm Package Repair"
+msgstr "Potwierdź naprawę pakietów"
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1084
+#: usr/share/biglinux/grub-restore/gui/window.py:1143
 msgid "Restore in Progress..."
 msgstr "Przywracanie w toku..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1092
+#: usr/share/biglinux/grub-restore/gui/window.py:1151
 msgid "Preparing Interactive Session..."
 msgstr "Przygotowywanie interaktywnej sesji..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1105
+#: usr/share/biglinux/grub-restore/gui/window.py:1164
 msgid "Cancelling and cleaning up..."
 msgstr "Anulowanie i porządkowanie..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1116
+#: usr/share/biglinux/grub-restore/gui/window.py:1175
 msgid "Save Restore Log"
 msgstr "Zapisz dziennik przywracania"
 
@@ -1189,111 +1239,158 @@ msgstr "Zapisz dziennik przywracania"
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1139
-#: usr/share/biglinux/grub-restore/gui/window.py:1141
+#: usr/share/biglinux/grub-restore/gui/window.py:1198
+#: usr/share/biglinux/grub-restore/gui/window.py:1200
 msgid "Could Not Save Log"
 msgstr "Nie można zapisać dziennika"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1173
+#: usr/share/biglinux/grub-restore/gui/window.py:1235
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "Proces przywracania zakończył się z kodem %d."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1211
+#: usr/share/biglinux/grub-restore/gui/window.py:1273
 msgid "Preparing mount points..."
 msgstr "Przygotowywanie punktów montowania..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1212
+#: usr/share/biglinux/grub-restore/gui/window.py:1274
 msgid "Preparing the package database..."
 msgstr "Przygotowywanie bazy danych pakietów..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1213
+#: usr/share/biglinux/grub-restore/gui/window.py:1275
 msgid "Refreshing package signing keys..."
 msgstr "Odświeżanie kluczy podpisów pakietów..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1214
+#: usr/share/biglinux/grub-restore/gui/window.py:1276
 msgid "Updating the installed system..."
 msgstr "Aktualizowanie zainstalowanego systemu..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1215
+#: usr/share/biglinux/grub-restore/gui/window.py:1277
 msgid "Reinstalling the GRUB package..."
 msgstr "Ponowne instalowanie pakietu GRUB..."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1216
+#: usr/share/biglinux/grub-restore/gui/window.py:1278
 msgid "Installing GRUB for EFI..."
 msgstr "Instalowanie GRUB dla EFI..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1217
+#: usr/share/biglinux/grub-restore/gui/window.py:1279
 msgid "Installing GRUB in Legacy mode..."
 msgstr "Instalowanie GRUB w trybie Legacy..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1218
+#: usr/share/biglinux/grub-restore/gui/window.py:1280
 msgid "Regenerating initramfs..."
 msgstr "Ponowne generowanie initramfs..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1219
+#: usr/share/biglinux/grub-restore/gui/window.py:1281
 msgid "Generating the GRUB configuration..."
 msgstr "Generowanie konfiguracji GRUB..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1221
+#: usr/share/biglinux/grub-restore/gui/window.py:1283
 msgid "Repairing the root filesystem configuration..."
 msgstr "Naprawianie konfiguracji głównego systemu plików..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1223
+#: usr/share/biglinux/grub-restore/gui/window.py:1285
 msgid "Repairing the initramfs configuration..."
 msgstr "Naprawianie konfiguracji initramfs..."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
-# 
+#
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1224
+#: usr/share/biglinux/grub-restore/gui/window.py:1286
 msgid "Validating the repaired boot files..."
 msgstr "Weryfikowanie naprawionych plików rozruchowych..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1225
+#: usr/share/biglinux/grub-restore/gui/window.py:1287
 msgid "Checking the GRUB configuration..."
 msgstr "Sprawdzanie konfiguracji GRUB..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1226
+#: usr/share/biglinux/grub-restore/gui/window.py:1288
 msgid "Finishing the restore..."
 msgstr "Kończenie przywracania..."
 
+#: usr/share/biglinux/grub-restore/gui/window.py:1290
+msgid "Choosing a video driver for this hardware..."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1293
+msgid "Switching the login screen to Plasma Login..."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1302
+msgid "The video driver could not be changed; the one installed stays."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1305
+msgid ""
+"The driver manager is not installed, so the video driver was not checked."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1308
+msgid ""
+"The driver manager is too old to change the driver from a live system; the "
+"one installed stays."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1311
+msgid ""
+"The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1314
+msgid "Plasma Login could not be installed; SDDM stays the login screen."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1317
+msgid ""
+"Plasma Login's automatic login could not be set; SDDM stays the login screen."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1320
+msgid "Plasma Login was installed but could not be made the login screen."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1323
+msgid ""
+"An SDDM setting is a link, so its automatic login could not be read; SDDM "
+"was kept."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1240
+#: usr/share/biglinux/grub-restore/gui/window.py:1338
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "UUID wybranego głównego systemu plików zmienił się po wykryciu. Uruchom "
@@ -1301,25 +1398,25 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1249
+#: usr/share/biglinux/grub-restore/gui/window.py:1347
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "Wygenerowana konfiguracja GRUB nie istnieje lub jest pusta."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1252
+#: usr/share/biglinux/grub-restore/gui/window.py:1350
 msgid "No bootable kernel image was found after the repair."
 msgstr "Po naprawie nie znaleziono rozruchowego obrazu jądra."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1255
+#: usr/share/biglinux/grub-restore/gui/window.py:1353
 msgid "No initramfs image was found after regeneration."
 msgstr "Po ponownym wygenerowaniu nie znaleziono obrazu initramfs."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1258
+#: usr/share/biglinux/grub-restore/gui/window.py:1356
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr ""
@@ -1328,7 +1425,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1261
+#: usr/share/biglinux/grub-restore/gui/window.py:1359
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1338,21 +1435,20 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1264
+#: usr/share/biglinux/grub-restore/gui/window.py:1362
 msgid "GRUB was restored, but a filesystem could not be unmounted."
-msgstr ""
-"GRUB został przywrócony, ale nie można było odmontować systemu plików."
+msgstr "GRUB został przywrócony, ale nie można było odmontować systemu plików."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1271
-#: usr/share/biglinux/grub-restore/gui/window.py:1300
+#: usr/share/biglinux/grub-restore/gui/window.py:1369
+#: usr/share/biglinux/grub-restore/gui/window.py:1398
 msgid "VTE Terminal not available."
 msgstr "Terminal VTE niedostępny."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1284
+#: usr/share/biglinux/grub-restore/gui/window.py:1382
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1363,59 +1459,58 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 565
-#: usr/share/biglinux/grub-restore/gui/window.py:1294
+#: usr/share/biglinux/grub-restore/gui/window.py:1392
 #, python-format
 msgid "Failed to remove pacman lock: %s"
 msgstr "Nie udało się usunąć blokady pacmana: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1316
+#: usr/share/biglinux/grub-restore/gui/window.py:1414
 msgid "Interactive Session: Control Center"
 msgstr "Interaktywna sesja: Centrum sterowania"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 551
-#: usr/share/biglinux/grub-restore/gui/window.py:1317
+#: usr/share/biglinux/grub-restore/gui/window.py:1415
 msgid "Interactive Session: Package Manager"
 msgstr "Interaktywna sesja: Menedżer pakietów"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1360
+#: usr/share/biglinux/grub-restore/gui/window.py:1458
 msgid "Cleaning up session..."
 msgstr "Czyszczenie sesji..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1388
+#: usr/share/biglinux/grub-restore/gui/window.py:1486
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr ""
 "Operacja została anulowana. Szczegóły porządkowania znajdziesz w dzienniku."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1423
+#: usr/share/biglinux/grub-restore/gui/window.py:1521
 msgid "A restore operation is still running"
 msgstr "Przywracanie jest nadal w toku"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1424
-msgid ""
-"Closing now will cancel the operation and clean up mounted filesystems."
+#: usr/share/biglinux/grub-restore/gui/window.py:1522
+msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr ""
 "Zamknięcie teraz spowoduje anulowanie operacji i odmontowanie zamontowanych "
 "systemów plików."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1426
+#: usr/share/biglinux/grub-restore/gui/window.py:1524
 msgid "Keep Running"
 msgstr "Kontynuuj działanie"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1427
+#: usr/share/biglinux/grub-restore/gui/window.py:1525
 msgid "Cancel and Close"
 msgstr "Anuluj i zamknij"

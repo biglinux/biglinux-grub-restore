@@ -18,6 +18,25 @@ def test_failed_process_never_uses_success_copy():
     assert result["description"] == "backend failed"
 
 
+def test_recovery_with_warnings_never_claims_full_success():
+    warning = "Plasma Login could not be installed; SDDM stays the login screen."
+    result = GrubRestoreWindow._get_result_messages(None, 7, None, [warning])
+
+    assert result["title"] == _("Recovery Completed with Warnings")
+    assert warning in result["description"]
+    assert GrubRestoreWindow._get_result_messages(None, 7)["title"] == _("System Recovered")
+
+
+def test_failure_keeps_earlier_step_warnings():
+    warning = "The video driver could not be changed; the one installed stays."
+    result = GrubRestoreWindow._get_result_messages(None, 7, "backend failed", [warning])
+
+    assert result["title"] == _("Operation Failed!")
+    assert result["description"].startswith("backend failed")
+    assert warning in result["description"]
+    assert _("GRUB was restored, but some steps could not be done:") not in result["description"]
+
+
 def test_backend_steps_have_user_facing_progress_text():
     assert GrubRestoreWindow._translate_backend_step("Installing GRUB for EFI") == _(
         "Installing GRUB for EFI..."
