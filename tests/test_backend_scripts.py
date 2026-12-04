@@ -305,6 +305,15 @@ def test_drop_in_without_conf_suffix_read(tmp_path):
     assert config.startswith("[Autologin]\nUser=ana\n")
 
 
+def test_linked_sddm_setting_keeps_sddm(tmp_path):
+    root = tmp_path / "root"
+    (root / "etc").mkdir(parents=True)
+    (root / "etc/sddm.conf").symlink_to("/etc/sddm-shared.conf")
+    _root, calls = _desktop_repair(tmp_path, 0)
+
+    assert not any(call.startswith(("systemctl", "pacman --noconfirm")) for call in calls)
+
+
 def test_stale_plasma_login_autologin_cleared(tmp_path):
     root, calls = _desktop_repair(tmp_path, 0, sddm_user="")
     config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")

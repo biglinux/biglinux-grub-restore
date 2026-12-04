@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 02:24-0300\n"
+"POT-Creation-Date: 2026-12-04 02:55-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: it\n"
 "Language: it\n"
@@ -151,7 +151,7 @@ msgstr "Nessun sistema selezionato."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:678
-#: usr/share/biglinux/grub-restore/gui/window.py:1329
+#: usr/share/biglinux/grub-restore/gui/window.py:1332
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr ""
 "La partizione root selezionata non contiene un'installazione Linux "
@@ -164,7 +164,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:684
-#: usr/share/biglinux/grub-restore/gui/window.py:1332
+#: usr/share/biglinux/grub-restore/gui/window.py:1335
 msgid "The selected root filesystem has no UUID."
 msgstr "Il file system root selezionato non ha un UUID."
 
@@ -214,7 +214,7 @@ msgstr "Nessuna immagine initramfs trovata; la riparazione dovrà rigenerarla."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:762
-#: usr/share/biglinux/grub-restore/gui/window.py:1338
+#: usr/share/biglinux/grub-restore/gui/window.py:1341
 msgid "No supported initramfs generator was found in the installed system."
 msgstr ""
 "Nessun generatore di initramfs supportato trovato nel sistema installato."
@@ -226,7 +226,7 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:777
-#: usr/share/biglinux/grub-restore/gui/window.py:1341
+#: usr/share/biglinux/grub-restore/gui/window.py:1344
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Nessun preset di mkinitcpio trovato; impossibile rigenerare l'initramfs in "
@@ -323,7 +323,7 @@ msgstr "Il disco GPT selezionato non ha una partizione di avvio BIOS."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:968
-#: usr/share/biglinux/grub-restore/gui/window.py:1405
+#: usr/share/biglinux/grub-restore/gui/window.py:1408
 msgid "Invalid restore mode."
 msgstr "Modalità di ripristino non valida."
 
@@ -470,7 +470,7 @@ msgstr "Continua"
 # line: 537
 #: usr/share/biglinux/grub-restore/gui/window.py:234
 #: usr/share/biglinux/grub-restore/gui/window.py:439
-#: usr/share/biglinux/grub-restore/gui/window.py:1556
+#: usr/share/biglinux/grub-restore/gui/window.py:1559
 msgid "Go Back"
 msgstr "Indietro"
 
@@ -1392,9 +1392,15 @@ msgstr ""
 msgid "Plasma Login was installed but could not be made the login screen."
 msgstr ""
 
+#: usr/share/biglinux/grub-restore/gui/window.py:1323
+msgid ""
+"An SDDM setting is a link, so its automatic login could not be read; SDDM "
+"was kept."
+msgstr ""
+
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1335
+#: usr/share/biglinux/grub-restore/gui/window.py:1338
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "L'UUID della partizione root selezionata è cambiato dopo il rilevamento. "
@@ -1402,25 +1408,25 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1344
+#: usr/share/biglinux/grub-restore/gui/window.py:1347
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "La configurazione di GRUB generata è mancante o vuota."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1347
+#: usr/share/biglinux/grub-restore/gui/window.py:1350
 msgid "No bootable kernel image was found after the repair."
 msgstr "Nessuna immagine del kernel avviabile trovata dopo la riparazione."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1350
+#: usr/share/biglinux/grub-restore/gui/window.py:1353
 msgid "No initramfs image was found after regeneration."
 msgstr "Nessuna immagine initramfs trovata dopo la rigenerazione."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1353
+#: usr/share/biglinux/grub-restore/gui/window.py:1356
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr ""
@@ -1429,7 +1435,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1356
+#: usr/share/biglinux/grub-restore/gui/window.py:1359
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1439,21 +1445,21 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1359
+#: usr/share/biglinux/grub-restore/gui/window.py:1362
 msgid "GRUB was restored, but a filesystem could not be unmounted."
 msgstr ""
 "GRUB è stato ripristinato, ma non è stato possibile smontare un file system."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1366
-#: usr/share/biglinux/grub-restore/gui/window.py:1395
+#: usr/share/biglinux/grub-restore/gui/window.py:1369
+#: usr/share/biglinux/grub-restore/gui/window.py:1398
 msgid "VTE Terminal not available."
 msgstr "Terminale VTE non disponibile."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1379
+#: usr/share/biglinux/grub-restore/gui/window.py:1382
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1464,32 +1470,32 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 565
-#: usr/share/biglinux/grub-restore/gui/window.py:1389
+#: usr/share/biglinux/grub-restore/gui/window.py:1392
 #, python-format
 msgid "Failed to remove pacman lock: %s"
 msgstr "Impossibile rimuovere il blocco di pacman: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1411
+#: usr/share/biglinux/grub-restore/gui/window.py:1414
 msgid "Interactive Session: Control Center"
 msgstr "Sessione interattiva: Centro di controllo"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 551
-#: usr/share/biglinux/grub-restore/gui/window.py:1412
+#: usr/share/biglinux/grub-restore/gui/window.py:1415
 msgid "Interactive Session: Package Manager"
 msgstr "Sessione interattiva: Gestore pacchetti"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1455
+#: usr/share/biglinux/grub-restore/gui/window.py:1458
 msgid "Cleaning up session..."
 msgstr "Pulizia della sessione..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1483
+#: usr/share/biglinux/grub-restore/gui/window.py:1486
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr ""
 "L'operazione è stata annullata. Consulta il registro per i dettagli della "
@@ -1497,13 +1503,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1518
+#: usr/share/biglinux/grub-restore/gui/window.py:1521
 msgid "A restore operation is still running"
 msgstr "Un ripristino è ancora in corso"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1519
+#: usr/share/biglinux/grub-restore/gui/window.py:1522
 msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr ""
 "Chiudendo ora, l'operazione verrà annullata e i file system montati verranno "
@@ -1511,12 +1517,12 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1521
+#: usr/share/biglinux/grub-restore/gui/window.py:1524
 msgid "Keep Running"
 msgstr "Lascia in esecuzione"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1522
+#: usr/share/biglinux/grub-restore/gui/window.py:1525
 msgid "Cancel and Close"
 msgstr "Annulla e chiudi"

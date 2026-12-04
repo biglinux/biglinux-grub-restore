@@ -1319,6 +1319,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "Plasma Login was installed but could not be made the login screen.": _(
                 "Plasma Login was installed but could not be made the login screen."
             ),
+            "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept.": _(
+                "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept."
+            ),
         }
         return translations.get(warning, warning)
 

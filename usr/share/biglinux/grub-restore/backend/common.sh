@@ -511,10 +511,15 @@ repair_desktop_after_update() {
         return 0
     fi
 
-    # Every file that is not hidden, whatever its name, as SDDM reads them.
+    # Every file that is not hidden, whatever its name, as SDDM reads them. A
+    # link would be read through the live system, not the installed one.
     for config in "$MOUNT_POINT"/usr/lib/sddm/sddm.conf.d/* \
         "$MOUNT_POINT"/etc/sddm.conf.d/* "$MOUNT_POINT/etc/sddm.conf"; do
-        [[ -f "$config" && ! -L "$config" ]] && files+=("$config")
+        if [[ -L "$config" ]]; then
+            warn_step "An SDDM setting is a link, so its automatic login could not be read; SDDM was kept."
+            return 0
+        fi
+        [[ -f "$config" ]] && files+=("$config")
     done
     ((${#files[@]})) && user=$(sddm_autologin_user "${files[@]}")
 
