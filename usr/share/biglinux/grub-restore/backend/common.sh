@@ -438,10 +438,12 @@ warn_step() {
 
 # The account SDDM logs in by itself, if any. SDDM reads its drop-ins and then
 # /etc/sddm.conf, a later value overriding an earlier one; only [Autologin]
-# holds User, and an empty value turns automatic login off.
+# holds User, and an empty value turns automatic login off. SDDM drops
+# everything from a # to the end of the line before it parses one.
 sddm_autologin_user() {
     awk '
         FNR == 1 { section = "" }
+        { sub(/#.*/, "") }
         /^[[:space:]]*\[/ { section = $0; gsub(/[[:space:]]/, "", section); next }
         section == "[Autologin]" && /^[[:space:]]*User[[:space:]]*=/ {
             user = $0
@@ -462,7 +464,7 @@ write_plasmalogin_autologin() {
     if ! {
         printf '[Autologin]\nUser=%s\nSession=plasma\n' "$user"
         if [[ -f "$config" ]]; then awk '
-            /^[[:space:]]*\[/ { section = $0; gsub(/[[:space:]]/, "", section) }
+            /^[[:space:]]*\[/ { section = $0; sub(/#.*/, "", section); gsub(/[[:space:]]/, "", section) }
             section == "[Autologin]" { next }
             { print }
         ' "$config"; fi

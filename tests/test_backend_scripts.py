@@ -307,6 +307,7 @@ def test_sddm_autologin_follows_sddm_precedence(tmp_path):
         ("[Autologin]\nUser=\n", ""),
         ("[Users]\nUser=bob\n", "ana"),
         ("[Autologin]\nUser=carla\n", "carla"),
+        ("[Autologin] # login\nUser=dora # main account\n", "dora"),
     ]
     for content, expected in cases:
         main.write_text(content, encoding="utf-8")
