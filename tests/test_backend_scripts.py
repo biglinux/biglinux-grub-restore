@@ -270,7 +270,8 @@ def _desktop_repair(
         f"[Autologin]\nUser={sddm_user}\nSession=plasmax11\n", encoding="utf-8"
     )
     (root / "etc/plasmalogin.conf").write_text(
-        "[Autologin] # earlier\nUser=old\n[Theme]\nCurrent=biglinux\n", encoding="utf-8"
+        "[Autologin] # earlier\nUser=old\n[Theme]\nCurrent=biglinux\n[Autologin][$i]\nUser=old\n",
+        encoding="utf-8",
     )
     calls_file = root / "calls"
     calls_file.touch()

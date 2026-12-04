@@ -455,9 +455,10 @@ sddm_autologin_user() {
 }
 
 # Plasma Login's [Autologin] becomes USER in a Wayland session, or no automatic
-# login when USER is empty; other keys stay.
-# The file is replaced whole. A link there could point outside the installed
-# system, so a link is refused rather than followed.
+# login when USER is empty; other keys stay. KConfig reads [Autologin][$i] as
+# the same group, locked, so it goes too. The file is replaced whole. A link
+# there could point outside the installed system, so a link is refused rather
+# than followed.
 write_plasmalogin_autologin() {
     local config=$1 user=$2 new
     [[ ! -L "${config%/*}" && ! -L "$config" ]] || return 1
@@ -466,7 +467,7 @@ write_plasmalogin_autologin() {
         printf '[Autologin]\nUser=%s\nSession=plasma\n' "$user"
         if [[ -f "$config" ]]; then awk '
             /^[[:space:]]*\[/ { section = $0; sub(/#.*/, "", section); gsub(/[[:space:]]/, "", section) }
-            section == "[Autologin]" { next }
+            index(section, "[Autologin]") == 1 { next }
             { print }
         ' "$config"; fi
     } >"$new" || ! chmod 644 "$new" || ! mv -f "$new" "$config"; then
