@@ -13,8 +13,10 @@
 # Change to application directory
 cd /usr/share/biglinux/grub-restore || exit 1
 
-# Permission to root use graphical apps
-xhost +si:localuser:root
+# Root may use an X display only when granted; the Wayland socket needs none.
+if [[ -n ${DISPLAY-} ]] && command -v xhost >/dev/null; then
+    xhost +si:localuser:root >/dev/null
+fi
 
 # Execute the Python application
 exec python3 main.py "$@"
