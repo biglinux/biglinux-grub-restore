@@ -467,9 +467,17 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         return progress_box
 
-    def _get_result_messages(self, mode, error_msg=None):
+    def _get_result_messages(self, mode, error_msg=None, warnings=()):
         if error_msg:
             return {"title": _("Operation Failed!"), "description": error_msg}
+        if warnings:
+            return {
+                "title": _("Recovery Completed with Warnings"),
+                "description": "\n".join(
+                    [_("GRUB was restored, but some steps could not be done:")]
+                    + [f"• {warning}" for warning in warnings]
+                ),
+            }
         titles = {
             1: _("Boot Repair Completed"),
             2: _("Intermediate Restore Completed"),
@@ -1475,16 +1483,10 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
 
         # For non-interactive restores, update the current page instead of switching
-        messages = self._get_result_messages(self.current_mode, error_msg)
-        description = messages["description"]
-        if success and self.restore_warnings:
-            description = "\n".join(
-                [_("GRUB was restored, but some steps could not be done:")]
-                + [f"• {warning}" for warning in self.restore_warnings]
-            )
+        messages = self._get_result_messages(self.current_mode, error_msg, self.restore_warnings)
         self.progress_title_label.set_text(messages["title"])
         self.progress_title_label.set_visible(True)
-        self.completion_status_label.set_text(description)
+        self.completion_status_label.set_text(messages["description"])
 
         # Add error class for visual feedback on failure
         if success:
