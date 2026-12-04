@@ -1300,8 +1300,8 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "Plasma Login could not be installed; SDDM stays the login screen.": _(
                 "Plasma Login could not be installed; SDDM stays the login screen."
             ),
-            "Automatic login could not be kept; SDDM stays the login screen.": _(
-                "Automatic login could not be kept; SDDM stays the login screen."
+            "Plasma Login's automatic login could not be set; SDDM stays the login screen.": _(
+                "Plasma Login's automatic login could not be set; SDDM stays the login screen."
             ),
             "Plasma Login was installed but could not be made the login screen.": _(
                 "Plasma Login was installed but could not be made the login screen."

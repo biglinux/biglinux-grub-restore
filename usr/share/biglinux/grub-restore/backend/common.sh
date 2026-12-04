@@ -454,7 +454,8 @@ sddm_autologin_user() {
     ' "$@"
 }
 
-# Plasma Login's [Autologin] becomes USER in a Wayland session; other keys stay.
+# Plasma Login's [Autologin] becomes USER in a Wayland session, or no automatic
+# login when USER is empty; other keys stay.
 # The file is replaced whole. A link there could point outside the installed
 # system, so a link is refused rather than followed.
 write_plasmalogin_autologin() {
@@ -521,8 +522,10 @@ repair_desktop_after_update() {
         warn_step "Plasma Login could not be installed; SDDM stays the login screen."
         return 0
     fi
-    if [[ -n "$user" ]] && ! write_plasmalogin_autologin "$MOUNT_POINT/etc/plasmalogin.conf" "$user"; then
-        warn_step "Automatic login could not be kept; SDDM stays the login screen."
+    # Written without an account too: an automatic login left in Plasma Login's
+    # settings from before would start once it is the login screen.
+    if ! write_plasmalogin_autologin "$MOUNT_POINT/etc/plasmalogin.conf" "$user"; then
+        warn_step "Plasma Login's automatic login could not be set; SDDM stays the login screen."
         return 0
     fi
     if ! manjaro-chroot "$MOUNT_POINT" systemctl enable --force plasmalogin.service; then

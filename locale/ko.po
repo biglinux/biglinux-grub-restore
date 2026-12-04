@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 15:03-0300\n"
+"POT-Creation-Date: 2026-12-04 02:15-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: ko\n"
 "Language: ko\n"
@@ -1340,7 +1340,8 @@ msgid "Plasma Login could not be installed; SDDM stays the login screen."
 msgstr ""
 
 #: usr/share/biglinux/grub-restore/gui/window.py:1304
-msgid "Automatic login could not be kept; SDDM stays the login screen."
+msgid ""
+"Plasma Login's automatic login could not be set; SDDM stays the login screen."
 msgstr ""
 
 #: usr/share/biglinux/grub-restore/gui/window.py:1307

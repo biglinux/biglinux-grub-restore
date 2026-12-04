@@ -250,7 +250,9 @@ repair_desktop_after_update
 """
 
 
-def _desktop_repair(tmp_path, install_status, legacy_status=1, display_manager="sddm.service"):
+def _desktop_repair(
+    tmp_path, install_status, legacy_status=1, display_manager="sddm.service", sddm_user="ana"
+):
     root = tmp_path / "root"
     (root / "etc/systemd/system").mkdir(parents=True)
     (root / "etc/systemd/system/display-manager.service").symlink_to(
@@ -260,10 +262,10 @@ def _desktop_repair(tmp_path, install_status, legacy_status=1, display_manager="
     (root / "usr/share/wayland-sessions/plasma.desktop").touch()
     (root / "etc/sddm.conf.d").mkdir()
     (root / "etc/sddm.conf.d/autologin.conf").write_text(
-        "[Autologin]\nUser=ana\nSession=plasmax11\n", encoding="utf-8"
+        f"[Autologin]\nUser={sddm_user}\nSession=plasmax11\n", encoding="utf-8"
     )
     (root / "etc/plasmalogin.conf").write_text(
-        "[Autologin]\nSession=plasma\n[Theme]\nCurrent=biglinux\n", encoding="utf-8"
+        "[Autologin] # earlier\nUser=old\n[Theme]\nCurrent=biglinux\n", encoding="utf-8"
     )
     calls_file = root / "calls"
     calls_file.touch()
@@ -289,6 +291,13 @@ def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
     assert calls.index("big-driver-manager-cli gpu install --no-load") < calls.index(
         "systemctl enable --force plasmalogin.service"
     )
+
+
+def test_stale_plasma_login_autologin_cleared(tmp_path):
+    root, calls = _desktop_repair(tmp_path, 0, sddm_user="")
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config == "[Autologin]\nUser=\nSession=plasma\n[Theme]\nCurrent=biglinux\n"
+    assert "systemctl enable --force plasmalogin.service" in calls
 
 
 def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
