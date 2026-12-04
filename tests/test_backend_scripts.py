@@ -251,7 +251,12 @@ repair_desktop_after_update
 
 
 def _desktop_repair(
-    tmp_path, install_status, legacy_status=1, display_manager="sddm.service", sddm_user="ana"
+    tmp_path,
+    install_status,
+    legacy_status=1,
+    display_manager="sddm.service",
+    sddm_user="ana",
+    drop_in="autologin.conf",
 ):
     root = tmp_path / "root"
     (root / "etc/systemd/system").mkdir(parents=True)
@@ -261,7 +266,7 @@ def _desktop_repair(
     (root / "usr/share/wayland-sessions").mkdir(parents=True)
     (root / "usr/share/wayland-sessions/plasma.desktop").touch()
     (root / "etc/sddm.conf.d").mkdir()
-    (root / "etc/sddm.conf.d/autologin.conf").write_text(
+    (root / "etc/sddm.conf.d" / drop_in).write_text(
         f"[Autologin]\nUser={sddm_user}\nSession=plasmax11\n", encoding="utf-8"
     )
     (root / "etc/plasmalogin.conf").write_text(
@@ -293,6 +298,12 @@ def test_sddm_gives_way_to_plasma_login_keeping_autologin(tmp_path):
     )
 
 
+def test_drop_in_without_conf_suffix_read(tmp_path):
+    root, _calls = _desktop_repair(tmp_path, 0, drop_in="90-local")
+    config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
+    assert config.startswith("[Autologin]\nUser=ana\n")
+
+
 def test_stale_plasma_login_autologin_cleared(tmp_path):
     root, calls = _desktop_repair(tmp_path, 0, sddm_user="")
     config = (root / "etc/plasmalogin.conf").read_text(encoding="utf-8")
@@ -317,6 +328,7 @@ def test_sddm_autologin_follows_sddm_precedence(tmp_path):
         ("[Users]\nUser=bob\n", "ana"),
         ("[Autologin]\nUser=carla\n", "carla"),
         ("[Autologin] # login\nUser=dora # main account\n", "dora"),
+        ("[Auto login]\nUser=eva\n", "ana"),
     ]
     for content, expected in cases:
         main.write_text(content, encoding="utf-8")

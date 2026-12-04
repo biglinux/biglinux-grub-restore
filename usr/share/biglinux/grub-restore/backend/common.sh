@@ -438,17 +438,17 @@ warn_step() {
 
 # The account SDDM logs in by itself, if any. SDDM reads its drop-ins and then
 # /etc/sddm.conf, a later value overriding an earlier one; only [Autologin]
-# holds User, and an empty value turns automatic login off. SDDM drops
-# everything from a # to the end of the line before it parses one.
+# holds User, and an empty value turns automatic login off. As SDDM does, a
+# line is cut at its first # and trimmed, a line with = is an assignment, and
+# a section name matches exactly.
 sddm_autologin_user() {
     awk '
         FNR == 1 { section = "" }
-        { sub(/#.*/, "") }
-        /^[[:space:]]*\[/ { section = $0; gsub(/[[:space:]]/, "", section); next }
-        section == "[Autologin]" && /^[[:space:]]*User[[:space:]]*=/ {
+        { sub(/#.*/, ""); sub(/^[[:space:]]+/, ""); sub(/[[:space:]]+$/, "") }
+        !index($0, "=") && /^\[.*\]$/ { section = $0; next }
+        section == "[Autologin]" && /^User[[:space:]]*=/ {
             user = $0
             sub(/^[^=]*=[[:space:]]*/, "", user)
-            sub(/[[:space:]]*$/, "", user)
         }
         END { print user }
     ' "$@"
@@ -510,8 +510,9 @@ repair_desktop_after_update() {
         return 0
     fi
 
-    for config in "$MOUNT_POINT"/usr/lib/sddm/sddm.conf.d/*.conf \
-        "$MOUNT_POINT"/etc/sddm.conf.d/*.conf "$MOUNT_POINT/etc/sddm.conf"; do
+    # Every file that is not hidden, whatever its name, as SDDM reads them.
+    for config in "$MOUNT_POINT"/usr/lib/sddm/sddm.conf.d/* \
+        "$MOUNT_POINT"/etc/sddm.conf.d/* "$MOUNT_POINT/etc/sddm.conf"; do
         [[ -f "$config" && ! -L "$config" ]] && files+=("$config")
     done
     ((${#files[@]})) && user=$(sddm_autologin_user "${files[@]}")
