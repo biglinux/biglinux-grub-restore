@@ -464,13 +464,13 @@ write_plasmalogin_autologin() {
     [[ ! -L "${config%/*}" && ! -L "$config" ]] || return 1
     new=$(mktemp "$config.XXXXXX") || return 1
     if ! {
-        printf '[Autologin]\nUser=%s\nSession=plasma\n' "$user"
+        printf '[Autologin]\nUser=%s\nSession=plasma\n' "$user" &&
         if [[ -f "$config" ]]; then awk '
             /^[[:space:]]*\[/ { section = $0; sub(/#.*/, "", section); gsub(/[[:space:]]/, "", section) }
             index(section, "[Autologin]") == 1 { next }
             { print }
         ' "$config"; fi
-    } >"$new" || ! chmod 644 "$new" || ! mv -f "$new" "$config"; then
+    } >"$new" || ! chmod 644 "$new" || ! mv -fT "$new" "$config"; then
         rm -f "$new"
         return 1
     fi

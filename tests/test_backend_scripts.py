@@ -312,6 +312,20 @@ def test_stale_plasma_login_autologin_cleared(tmp_path):
     assert "systemctl enable --force plasmalogin.service" in calls
 
 
+def test_plasma_login_settings_never_moved_into_a_folder(tmp_path):
+    config = tmp_path / "plasmalogin.conf"
+    config.mkdir()
+    result = subprocess.run(
+        ["bash", "-c", 'source "$1"; write_plasmalogin_autologin "$2" ana', "bash"]
+        + [str(BACKEND / "common.sh"), str(config)],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert result.returncode != 0
+    assert not any(config.iterdir())
+
+
 def test_sddm_stays_when_plasma_login_cannot_be_installed(tmp_path):
     _root, calls = _desktop_repair(tmp_path, 1)
 
