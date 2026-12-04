@@ -479,6 +479,9 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"Wenn das System nach einem Update nicht mehr startet, verwenden Sie „Nach "
+"einem Update wiederherstellen“. Andernfalls beginnen Sie mit „Boot "
+"diagnostizieren und reparieren“."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -509,7 +512,7 @@ msgstr "Auswahl ändern"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "Nach einem Update wiederherstellen"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

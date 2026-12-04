@@ -452,6 +452,7 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"如果更新后系统无法启动，请使用“更新后恢复”。否则，请先使用“诊断并修复启动”。"
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -483,7 +484,7 @@ msgstr "更改选择"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "更新后恢复"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

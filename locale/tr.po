@@ -473,6 +473,8 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"Bir güncellemeden sonra sistem başlamıyorsa 'Güncellemeden Sonra Kurtar' "
+"seçeneğini kullanın. Aksi halde 'Önyüklemeyi Tanıla ve Onar' ile başlayın."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -504,7 +506,7 @@ msgstr "Seçimi Değiştir"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "Güncellemeden Sonra Kurtar"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

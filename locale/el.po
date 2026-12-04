@@ -485,6 +485,9 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"Αν το σύστημα δεν ξεκινά μετά από μια ενημέρωση, χρησιμοποιήστε «Ανάκτηση "
+"μετά από ενημέρωση». Διαφορετικά, ξεκινήστε με «Διάγνωση και επισκευή "
+"εκκίνησης»."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -516,7 +519,7 @@ msgstr "Αλλαγή επιλογής"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "Ανάκτηση μετά από ενημέρωση"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

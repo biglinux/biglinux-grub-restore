@@ -467,6 +467,8 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"Ak sa systém po aktualizácii nespustí, použite možnosť „Obnoviť po "
+"aktualizácii“. Inak začnite možnosťou „Diagnostikovať a opraviť zavádzanie“."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -498,7 +500,7 @@ msgstr "Zmeniť výber"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "Obnoviť po aktualizácii"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

@@ -457,6 +457,8 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"אם המערכת לא עולה לאחר עדכון, השתמש ב'שחזור לאחר עדכון'. אחרת, התחל עם "
+"'אבחון ותיקון האתחול'."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -488,7 +490,7 @@ msgstr "שנה בחירה"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "שחזור לאחר עדכון"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973

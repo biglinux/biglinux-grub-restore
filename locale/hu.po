@@ -475,6 +475,9 @@ msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
 msgstr ""
+"Ha a rendszer egy frissítés után nem indul el, használja a „Helyreállítás "
+"frissítés után” lehetőséget. Egyébként kezdje a „Rendszerindítás "
+"diagnosztizálása és javítása” lehetőséggel."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #
@@ -506,7 +509,7 @@ msgstr "Kiválasztás módosítása"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:306
 msgid "Recover After an Update"
-msgstr ""
+msgstr "Helyreállítás frissítés után"
 
 #: usr/share/biglinux/grub-restore/gui/window.py:308
 #: usr/share/biglinux/grub-restore/gui/window.py:973
