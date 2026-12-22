@@ -148,6 +148,39 @@ repair_root_fstab
     ) == original
 
 
+def test_subvolume_found_among_many_kernels(tmp_path):
+    boot = tmp_path / "boot"
+    (boot / "grub").mkdir(parents=True)
+    (boot / "vmlinuz-linux").touch()
+    (boot / "initramfs-linux.img").touch()
+    # More text than a pipe holds, so a reader that stops early breaks the writer.
+    entry = "linux /@/boot/vmlinuz-linux root=UUID=ROOT-UUID rootflags=subvol=@ rw\n"
+    (boot / "grub/grub.cfg").write_text(entry * 2000, encoding="utf-8")
+    script = """
+source "$1"
+MOUNT_POINT=$2
+GRUB_CONFIG_PATH=/boot/grub/grub.cfg
+GRUB_SCRIPT_CHECK_COMMAND=
+ROOT_UUID=ROOT-UUID
+ROOT_FILESYSTEM=btrfs
+ROOT_SUBVOL=$3
+btrfs() { printf 'ID 5 (FS_TREE)\\n'; }
+validate_boot_files
+"""
+
+    def validate(subvolume):
+        return subprocess.run(
+            ["bash", "-c", script, "bash", BACKEND / "common.sh", tmp_path, subvolume],
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+
+    found = validate("@")
+    assert found.returncode == 0, found.stderr
+    assert validate("@other").returncode != 0
+
+
 def test_initramfs_regeneration_is_mandatory():
     script = """
 source "$1"

@@ -376,7 +376,7 @@ detect_grub_commands() {
 
 validate_boot_files() {
     local config="$MOUNT_POINT$GRUB_CONFIG_PATH"
-    local default_output=""
+    local default_output="" kernel_lines
     show_progress "Validating repaired boot files"
     [[ -s "$config" ]] || fail "The generated GRUB configuration is missing or empty."
 
@@ -391,18 +391,16 @@ validate_boot_files() {
         fail "No bootable kernel image was found after the repair."
     fi
 
-    if grep -Eq '^[[:space:]]*(linux|linuxefi)[[:space:]]' "$config"; then
+    if kernel_lines=$(grep -E '^[[:space:]]*(linux|linuxefi)[[:space:]]' "$config"); then
         find "$MOUNT_POINT/boot" -maxdepth 1 \( -type f -o -type l \) \
             \( -name 'initramfs-*.img' -o -name 'initrd.img-*' \) -print -quit | grep -q . \
             || fail "No initramfs image was found after regeneration."
         grep -Fq "root=UUID=$ROOT_UUID" "$config" \
             || fail "The generated GRUB configuration does not reference the selected root UUID."
 
-        if [[ "$ROOT_FILESYSTEM" == btrfs && -n "$ROOT_SUBVOL" ]] \
-            && ! grep -E '^[[:space:]]*(linux|linuxefi)[[:space:]]' "$config" \
-                | grep -Fq "subvol=$ROOT_SUBVOL" \
-            && ! grep -E '^[[:space:]]*(linux|linuxefi)[[:space:]]' "$config" \
-                | grep -Fq "subvol=/$ROOT_SUBVOL"; then
+        if [[ "$ROOT_FILESYSTEM" == btrfs && -n "$ROOT_SUBVOL" \
+            && "$kernel_lines" != *"subvol=$ROOT_SUBVOL"* \
+            && "$kernel_lines" != *"subvol=/$ROOT_SUBVOL"* ]]; then
             default_output=$(btrfs subvolume get-default "$MOUNT_POINT" 2>/dev/null || true)
             [[ "$default_output" == *" path $ROOT_SUBVOL" ]] \
                 || fail "The generated GRUB configuration does not reference the detected Btrfs root subvolume."
