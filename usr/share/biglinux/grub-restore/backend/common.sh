@@ -398,9 +398,9 @@ validate_boot_files() {
         grep -Fq "root=UUID=$ROOT_UUID" "$config" \
             || fail "The generated GRUB configuration does not reference the selected root UUID."
 
+        # The name ends at a delimiter: "@" is not "@home".
         if [[ "$ROOT_FILESYSTEM" == btrfs && -n "$ROOT_SUBVOL" \
-            && "$kernel_lines" != *"subvol=$ROOT_SUBVOL"* \
-            && "$kernel_lines" != *"subvol=/$ROOT_SUBVOL"* ]]; then
+            && ! "$kernel_lines" =~ subvol=/?"$ROOT_SUBVOL"([[:space:],\"\']|$) ]]; then
             default_output=$(btrfs subvolume get-default "$MOUNT_POINT" 2>/dev/null || true)
             [[ "$default_output" == *" path $ROOT_SUBVOL" ]] \
                 || fail "The generated GRUB configuration does not reference the detected Btrfs root subvolume."

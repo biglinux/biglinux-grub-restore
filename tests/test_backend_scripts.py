@@ -1,6 +1,7 @@
 import subprocess
 from pathlib import Path
 
+import pytest
 
 BACKEND = Path(__file__).parents[1] / "usr/share/biglinux/grub-restore/backend"
 
@@ -148,14 +149,12 @@ repair_root_fstab
     ) == original
 
 
-def test_subvolume_found_among_many_kernels(tmp_path):
-    boot = tmp_path / "boot"
-    (boot / "grub").mkdir(parents=True)
+def _validate_boot_files(root, grub_config, subvolume):
+    boot = root / "boot"
+    (boot / "grub").mkdir(parents=True, exist_ok=True)
     (boot / "vmlinuz-linux").touch()
     (boot / "initramfs-linux.img").touch()
-    # More text than a pipe holds, so a reader that stops early breaks the writer.
-    entry = "linux /@/boot/vmlinuz-linux root=UUID=ROOT-UUID rootflags=subvol=@ rw\n"
-    (boot / "grub/grub.cfg").write_text(entry * 2000, encoding="utf-8")
+    (boot / "grub/grub.cfg").write_text(grub_config, encoding="utf-8")
     script = """
 source "$1"
 MOUNT_POINT=$2
@@ -167,18 +166,42 @@ ROOT_SUBVOL=$3
 btrfs() { printf 'ID 5 (FS_TREE)\\n'; }
 validate_boot_files
 """
+    return subprocess.run(
+        ["bash", "-c", script, "bash", BACKEND / "common.sh", root, subvolume],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
 
-    def validate(subvolume):
-        return subprocess.run(
-            ["bash", "-c", script, "bash", BACKEND / "common.sh", tmp_path, subvolume],
-            text=True,
-            capture_output=True,
-            check=False,
-        )
 
-    found = validate("@")
+def test_subvolume_found_among_many_kernels(tmp_path):
+    # More text than a pipe holds, so a reader that stops early breaks the writer.
+    entry = "linux /@/boot/vmlinuz-linux root=UUID=ROOT-UUID rootflags=subvol=@ rw\n"
+
+    found = _validate_boot_files(tmp_path, entry * 2000, "@")
+
     assert found.returncode == 0, found.stderr
-    assert validate("@other").returncode != 0
+    assert _validate_boot_files(tmp_path, entry * 2000, "@other").returncode != 0
+
+
+@pytest.mark.parametrize(
+    ("rootflags", "accepted"),
+    [
+        ("rootflags=subvol=@ rw", True),
+        ("rootflags=subvol=/@", True),
+        ("rootflags=subvol=@,compress=zstd rw", True),
+        ("'rootflags=subvol=@' rw", True),
+        ("rootflags=subvol=@home rw", False),
+        ("rootflags=subvol=@/.snapshots/1/snapshot rw", False),
+        ("rw", False),
+    ],
+)
+def test_root_subvolume_name_matched_whole(tmp_path, rootflags, accepted):
+    entry = f"linux /@/boot/vmlinuz-linux root=UUID=ROOT-UUID {rootflags}\n"
+
+    result = _validate_boot_files(tmp_path, entry, "@")
+
+    assert (result.returncode == 0) is accepted, result.stderr
 
 
 def test_initramfs_regeneration_is_mandatory():
