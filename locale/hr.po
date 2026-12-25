@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 15:15-0300\n"
+"POT-Creation-Date: 2026-12-25 19:36-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: hr\n"
 "Language: hr\n"
@@ -226,7 +226,6 @@ msgstr "U instaliranom sustavu nije pronađen podržani generator za initramfs."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:784
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Nije pronađen predložak za mkinitcpio; initramfs se ne može sigurno ponovno "
@@ -1393,6 +1392,14 @@ msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "UUID odabrane korijenske particije promijenio se nakon otkrivanja. Ponovno "
 "pokrenite otkrivanje."
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
+msgid ""
+"No mkinitcpio preset names an installed kernel; no initramfs can be "
+"regenerated safely."
+msgstr ""
+"Nijedan predložak za mkinitcpio ne navodi instaliranu jezgru; initramfs se "
+"ne može sigurno ponovno stvoriti."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125

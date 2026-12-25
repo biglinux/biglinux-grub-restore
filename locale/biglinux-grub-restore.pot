@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore 4.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 15:15-0300\n"
+"POT-Creation-Date: 2026-12-25 19:36-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -139,7 +139,6 @@ msgid "No supported initramfs generator was found in the installed system."
 msgstr ""
 
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:784
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 
@@ -913,6 +912,12 @@ msgstr ""
 
 #: usr/share/biglinux/grub-restore/gui/window.py:1342
 msgid "The selected root UUID changed after detection. Run detection again."
+msgstr ""
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
+msgid ""
+"No mkinitcpio preset names an installed kernel; no initramfs can be "
+"regenerated safely."
 msgstr ""
 
 #: usr/share/biglinux/grub-restore/gui/window.py:1351

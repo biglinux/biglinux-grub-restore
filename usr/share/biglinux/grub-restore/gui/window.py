@@ -1344,8 +1344,8 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "No supported initramfs generator was found in the installed system.": _(
                 "No supported initramfs generator was found in the installed system."
             ),
-            "No mkinitcpio preset was found; no initramfs can be regenerated safely.": _(
-                "No mkinitcpio preset was found; no initramfs can be regenerated safely."
+            "No mkinitcpio preset names an installed kernel; no initramfs can be regenerated safely.": _(
+                "No mkinitcpio preset names an installed kernel; no initramfs can be regenerated safely."
             ),
             "The generated GRUB configuration is missing or empty.": _(
                 "The generated GRUB configuration is missing or empty."

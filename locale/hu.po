@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 15:15-0300\n"
+"POT-Creation-Date: 2026-12-25 19:36-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: hu\n"
 "Language: hu\n"
@@ -228,7 +228,6 @@ msgstr "A telepített rendszerben nem található támogatott initramfs-generát
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:784
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Nem található mkinitcpio-előbeállítás; az initramfs nem hozható létre újra "
@@ -1400,6 +1399,14 @@ msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "A kiválasztott gyökér UUID-je megváltozott az észlelés óta. Futtassa újra az "
 "észlelést."
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
+msgid ""
+"No mkinitcpio preset names an installed kernel; no initramfs can be "
+"regenerated safely."
+msgstr ""
+"Egyetlen mkinitcpio-előbeállítás sem nevez meg telepített kernelt; az "
+"initramfs nem hozható létre újra biztonságosan."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125

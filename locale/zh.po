@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 15:15-0300\n"
+"POT-Creation-Date: 2026-12-25 19:36-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: zh\n"
 "Language: zh\n"
@@ -218,7 +218,6 @@ msgstr "在已安装的系统中未找到受支持的 initramfs 生成工具。"
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:784
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr "未找到 mkinitcpio 预设；无法安全地重新生成 initramfs。"
 
@@ -1356,6 +1355,12 @@ msgstr ""
 #: usr/share/biglinux/grub-restore/gui/window.py:1342
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr "所选根文件系统的 UUID 在检测后发生了变化。请重新运行检测。"
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
+msgid ""
+"No mkinitcpio preset names an installed kernel; no initramfs can be "
+"regenerated safely."
+msgstr "没有 mkinitcpio 预设指定已安装的内核；无法安全地重新生成 initramfs。"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125

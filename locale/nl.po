@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 15:15-0300\n"
+"POT-Creation-Date: 2026-12-25 19:36-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: nl\n"
 "Language: nl\n"
@@ -232,7 +232,6 @@ msgstr ""
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
 #: usr/share/biglinux/grub-restore/backend/system_interface.py:784
-#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Er is geen mkinitcpio-preset gevonden; er kan geen initramfs veilig opnieuw "
@@ -1410,6 +1409,14 @@ msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "De UUID van de geselecteerde root is na de detectie gewijzigd. Voer de "
 "detectie opnieuw uit."
+
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
+msgid ""
+"No mkinitcpio preset names an installed kernel; no initramfs can be "
+"regenerated safely."
+msgstr ""
+"Geen enkele mkinitcpio-preset noemt een geïnstalleerde kernel; er kan geen "
+"initramfs veilig opnieuw worden aangemaakt."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
