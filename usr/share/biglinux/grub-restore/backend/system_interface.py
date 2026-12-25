@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import os
 import platform
+import pwd
 import re
 import shlex
 import signal
@@ -32,6 +33,12 @@ LINUX_ROOT_FILESYSTEMS = {
     "reiserfs",
     "xfs",
 }
+PAMAC = Path("/usr/bin/pamac-manager")
+
+
+def session_uid():
+    """The user who opened this program from the desktop, or 0 when root did."""
+    return int(os.environ.get("GRUB_RESTORE_USER_UID", "0"))
 
 
 class SystemInterface:
@@ -1038,6 +1045,17 @@ class SystemInterface:
             "--mount-point",
             str(self.mount_point),
         ]
+        try:
+            return self._run_command(args, timeout=30)
+        except (OSError, subprocess.SubprocessError) as error:
+            return subprocess.CompletedProcess(args, 127, "", str(error))
+
+    def open_pamac(self):
+        """Open the live system's Pamac as the desktop's user: it needs the
+        session's services, which the installed system's chroot has not."""
+        user = pwd.getpwuid(session_uid()).pw_name
+        args = ["systemd-run", "--user", f"--machine={user}@.host", "--collect", "--quiet"]
+        args.append(str(PAMAC))
         try:
             return self._run_command(args, timeout=30)
         except (OSError, subprocess.SubprocessError) as error:

@@ -1,5 +1,11 @@
+import os
+import pwd
+import subprocess
 import sys
+import threading
 from pathlib import Path
+
+import pytest
 
 
 PROJECT_APP = Path(__file__).parents[1] / "usr/share/biglinux/grub-restore"
@@ -7,7 +13,8 @@ sys.path.insert(0, str(PROJECT_APP))
 
 from gui.window import GrubRestoreWindow  # noqa: E402
 from gui.application import GrubRestoreApplication  # noqa: E402
-from gi.repository import Gio  # noqa: E402
+from backend.system_interface import SystemInterface  # noqa: E402
+from gi.repository import Gio, GLib  # noqa: E402
 from utils.translation import _  # noqa: E402
 
 
@@ -67,3 +74,38 @@ def test_terminal_log_colors_highlight_status_without_changing_plain_lines():
         "Installation finished. No error reported.\n"
     )
     assert GrubRestoreWindow._colorize_terminal_line("ordinary output\n") == "ordinary output\n"
+
+
+@pytest.mark.parametrize("stderr", ["", "Failed to connect to bus"])
+def test_package_manager_opens_live_pamac(tmp_path, monkeypatch, stderr):
+    """Boot findings of the installed system hold back the repairs, not Pamac,
+    which runs as the user who opened this program and outside the chroot."""
+    commands, errors = [], []
+
+    def runner(args, **_options):
+        commands.append(args)
+        return subprocess.CompletedProcess(args, 1 if stderr else 0, "", stderr)
+
+    monkeypatch.setenv("GRUB_RESTORE_USER_UID", str(os.getuid()))
+    monkeypatch.setattr(GLib, "idle_add", lambda callback, *args: callback(*args))
+    window = GrubRestoreWindow.__new__(GrubRestoreWindow)
+    window.system_interface = SystemInterface(command_runner=runner, runtime_dir=tmp_path)
+    window.boot_diagnostics = {"blocking": True, "issues": []}
+    window._show_error = lambda *error: errors.append(error)
+
+    window._on_execute_restore(None, 6)
+    for worker in set(threading.enumerate()) - {threading.current_thread()}:
+        worker.join(5)
+
+    user = pwd.getpwuid(os.getuid()).pw_name
+    assert commands == [
+        [
+            "systemd-run",
+            "--user",
+            f"--machine={user}@.host",
+            "--collect",
+            "--quiet",
+            "/usr/bin/pamac-manager",
+        ]
+    ]
+    assert errors == ([(_("Could Not Open Pamac"), stderr)] if stderr else [])

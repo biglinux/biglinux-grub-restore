@@ -15,3 +15,8 @@ gettext.textdomain(DOMAIN)
 
 # Export _ directly as the translation function
 _ = gettext.gettext
+
+
+def pamac_text(message):
+    """MESSAGE as the installed Pamac shows it, in English where its catalog has no translation."""
+    return gettext.dgettext("pamac", message)
