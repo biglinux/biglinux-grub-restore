@@ -851,7 +851,8 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
         if result.returncode != 0:
             error_msg = (
-                f"{_('Failed to mount the selected system for verification:')}\n{result.stderr}"
+                f"{_('Failed to mount the selected system for verification:')}\n"
+                f"{self._preparation_error(result.stderr)}"
             )
             cleanup_result = self.system_interface.cleanup_chroot()
             if cleanup_result.returncode != 0 and cleanup_result.stderr:
@@ -1364,8 +1365,19 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "GRUB was restored, but a filesystem could not be unmounted.": _(
                 "GRUB was restored, but a filesystem could not be unmounted."
             ),
+            "Pamac is managing the selected system. Open Pamac, choose 'Back to this computer' and try again.": _(
+                "Pamac is managing the selected system. Open Pamac, choose '%s' and try again."
+            )
+            % pamac_text("Back to this computer"),
         }
         return translations.get(error, error)
+
+    def _preparation_error(self, stderr):
+        """The error prepare-chroot.sh named, or all it printed when it named none."""
+        for line in stderr.splitlines():
+            if line.startswith("EVENT:ERROR:"):
+                return self._translate_backend_error(line.removeprefix("EVENT:ERROR:"))
+        return stderr
 
     def _run_interactive_session(self, mode):
         if not self.terminal:
@@ -1378,7 +1390,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
         if result.returncode != 0:
             cleanup_result = self.system_interface.cleanup_chroot()
-            details = result.stderr
+            details = self._preparation_error(result.stderr)
             if cleanup_result.returncode != 0 and cleanup_result.stderr:
                 details = f"{details}\n{cleanup_result.stderr}"
             GLib.idle_add(

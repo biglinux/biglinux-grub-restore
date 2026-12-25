@@ -4,6 +4,7 @@ import subprocess
 import sys
 import threading
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -109,3 +110,40 @@ def test_package_manager_opens_live_pamac(tmp_path, monkeypatch, stderr):
         ]
     ]
     assert errors == ([(_("Could Not Open Pamac"), stderr)] if stderr else [])
+
+
+def test_pamac_refusal_names_its_button(tmp_path, monkeypatch):
+    """The verification and the terminal show the sentence, not the backend's log."""
+    script = """
+source "$1"
+MOUNT_POINT=$2
+require_block_device() { :; }
+findmnt() { echo "ROOT-UUID"; }
+blkid() { echo "ROOT-UUID"; }
+mount_filesystems
+"""
+    refusal = subprocess.run(
+        ["bash", "-c", script, "bash", PROJECT_APP / "backend/common.sh", tmp_path / "mnt"],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    shown = []
+    monkeypatch.setattr("gui.window.pamac_text", str.upper)
+    monkeypatch.setattr(GLib, "idle_add", lambda callback, *args: callback(*args))
+    window = GrubRestoreWindow.__new__(GrubRestoreWindow)
+    window.terminal = True
+    window.system_interface = SimpleNamespace(
+        prepare_chroot=lambda **_options: refusal,
+        cleanup_chroot=lambda: subprocess.CompletedProcess([], 0, "", ""),
+    )
+    window._finish_selection_prepare = lambda _success, message, *_rest: shown.append(message)
+    window._on_restore_finished = lambda _success, message: shown.append(message)
+
+    window._prepare_selection_thread()
+    window._run_interactive_session(4)
+
+    sentence = _("Pamac is managing the selected system. Open Pamac, choose '%s' and try again.")
+    assert [message.splitlines()[1:] for message in shown] == [
+        [sentence % "BACK TO THIS COMPUTER"]
+    ] * 2

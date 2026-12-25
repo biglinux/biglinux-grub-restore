@@ -5,6 +5,7 @@ GTK4/Libadwaita recovery utility for reinstalling GRUB from a Linux live system.
 ## Safety model
 
 - Detects Linux installations without unmounting user volumes.
+- Refuses to open or repair a system that Pamac is managing, so two programs never change its packages at once.
 - Accepts only validated EFI System Partitions, not arbitrary FAT partitions.
 - Ranks EFI targets using the installed system's `fstab` and physical disk.
 - Excludes the active live medium and de-duplicates device-mapper paths.

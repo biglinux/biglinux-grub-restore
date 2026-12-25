@@ -114,10 +114,20 @@ cleanup_mount_tree() {
 }
 
 mount_filesystems() {
-    local root_options=defaults
+    local root_options=defaults managed_uuid root_uuid
     require_block_device "$ROOT_PARTITION"
     [[ -n "$BOOT_PARTITION" ]] && require_block_device "$BOOT_PARTITION"
     [[ -n "$EFI_PARTITION" ]] && require_block_device "$EFI_PARTITION"
+
+    # Pamac keeps the installed system it manages mounted there after its
+    # window closes. A filesystem has one UUID whatever the subvolume or the
+    # name of its device.
+    if managed_uuid=$(findmnt -no UUID --mountpoint /run/pamac/installation); then
+        root_uuid=$(blkid -s UUID -o value "$ROOT_PARTITION" || true)
+        if [[ -z "$managed_uuid" || "$managed_uuid" == "$root_uuid" ]]; then
+            fail "Pamac is managing the selected system. Open Pamac, choose 'Back to this computer' and try again."
+        fi
+    fi
 
     mkdir -p "$MOUNT_POINT"
     if mountpoint -q "$MOUNT_POINT"; then

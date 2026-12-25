@@ -116,6 +116,42 @@ cleanup_mount_tree
     ]
 
 
+@pytest.mark.parametrize(
+    ("managed", "refused"),
+    [
+        ('echo "ROOT-UUID"', True),
+        # Something is mounted and its filesystem cannot be named.
+        ("echo", True),
+        ('echo "OTHER-UUID"', False),
+        ("return 1", False),
+    ],
+)
+def test_system_managed_by_pamac_refused(tmp_path, managed, refused):
+    """Guards: data loss: two package managers never write the same system."""
+    script = f"""
+source "$1"
+MOUNT_POINT=$2
+ROOT_PARTITION=/dev/mapper/root
+require_block_device() {{ :; }}
+findmnt() {{ [[ "${{!#}}" == /run/pamac/installation ]] || return 1; {managed}; }}
+blkid() {{ echo "ROOT-UUID"; }}
+mount() {{ echo "mounted"; }}
+trap 'echo "trapped"' ERR
+mount_filesystems
+"""
+
+    result = subprocess.run(
+        ["bash", "-c", script, "bash", BACKEND / "common.sh", tmp_path / "mnt"],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+
+    assert (result.returncode != 0) is refused, result.stderr
+    assert result.stdout == ("" if refused else "mounted\n")
+    assert ("EVENT:ERROR:Pamac" in result.stderr) is refused
+
+
 def test_fstab_root_repair_creates_backup(tmp_path):
     mount_point = tmp_path / "mnt"
     fstab = mount_point / "etc/fstab"
