@@ -632,7 +632,7 @@ msgstr "Csomagkezelő"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Megnyitja a Pamacot ezen az élő rendszeren. A telepített rendszer "
 "kezeléséhez válassza a Pamac Beállításaiban a „%s” lehetőséget."

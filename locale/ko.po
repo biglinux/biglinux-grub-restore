@@ -618,7 +618,7 @@ msgstr "패키지 관리자"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "이 라이브 시스템에서 Pamac을 엽니다. 설치된 시스템을 관리하려면 Pamac의 기본 "
 "설정에서 '%s'을(를) 선택하십시오."

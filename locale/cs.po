@@ -611,10 +611,10 @@ msgstr "Správce balíčků"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Otevře Pamac v tomto živém systému. Chcete-li spravovat nainstalovaný "
-"systém, zvolte v jeho Nastavení „%s“."
+"systém, zvolte v Nastavení programu Pamac „%s“."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #

@@ -354,7 +354,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             PAMAC_MODE: (
                 _("Package Manager"),
                 _(
-                    "Opens Pamac on this live system. To manage the installed one, choose '%s' in its Preferences."
+                    "Opens Pamac on this live system. To manage the installed one, choose '%s' in Pamac's Preferences."
                 )
                 % pamac_text("Manage another installed system"),
                 "system-software-install-symbolic",

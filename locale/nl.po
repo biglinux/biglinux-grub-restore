@@ -636,7 +636,7 @@ msgstr "Pakketbeheerder"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Opent Pamac op dit livesysteem. Kies \"%s\" in de Voorkeuren van Pamac om "
 "het geïnstalleerde systeem te beheren."

@@ -629,10 +629,10 @@ msgstr "Upravitelj paketa"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Otvara Pamac u ovom sustavu uživo. Za upravljanje instaliranim sustavom "
-"odaberite „%s“ u njegovim Postavkama."
+"odaberite „%s“ u Postavkama programa Pamac."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #

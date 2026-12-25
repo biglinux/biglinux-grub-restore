@@ -629,7 +629,7 @@ msgstr "Paketihaldur"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Avab Pamaci selles live-süsteemis. Installitud süsteemi haldamiseks valige "
 "Pamaci Eelistustes „%s“."

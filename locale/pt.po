@@ -635,10 +635,10 @@ msgstr "Gerenciador de pacotes"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Abre o Pamac neste sistema live. Para gerenciar o sistema instalado, escolha "
-"'%s' nas Preferências dele."
+"'%s' nas Preferências do Pamac."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #

@@ -610,10 +610,10 @@ msgstr "מנהל חבילות"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "פותח את Pamac במערכת החיה הזו. כדי לנהל את המערכת המותקנת, בחר '%s' בהעדפות "
-"שלו."
+"של Pamac."
 
 # #-#-#-#-#  biglinux-grub-restore.pot (biglinux-grub-restore)  #-#-#-#-#
 #

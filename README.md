@@ -25,7 +25,7 @@ Boot repair uses the GRUB and initramfs tools already installed in the selected 
 - **Diagnose and Repair Boot:** verifies the root UUID and subvolume, repairs confirmed configuration mismatches, regenerates initramfs, reinstalls GRUB, and validates the result.
 - **Intermediate:** reinstalls the GRUB package, then performs the validated boot repair.
 - **Complete:** updates the installed Arch-based system, preserves its installed kernel packages, and restores GRUB.
-- **Interactive tools:** opens a terminal or the BigLinux Control Center inside the selected system, or Pamac on the live system. Pamac needs the services of a running desktop, which the selected system does not have here; its Preferences choose an installed system to manage.
+- **Interactive tools:** opens a terminal or the BigLinux Control Center inside the selected system, or Pamac on the live system. Pamac needs the services of a running desktop, which the selected system does not have here; an installed system to manage is chosen in Pamac's Preferences.
 
 ## Usage
 

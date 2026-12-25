@@ -633,7 +633,7 @@ msgstr "パッケージマネージャー"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "このライブシステムでPamacを開きます。インストール済みのシステムを管理するに"
 "は、Pamacの設定で「%s」を選択してください。"

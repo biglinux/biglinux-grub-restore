@@ -629,7 +629,7 @@ msgstr "Paket Yöneticisi"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Pamac'ı bu canlı sistemde açar. Kurulu sistemi yönetmek için Pamac "
 "Tercihleri'nde '%s' seçeneğini belirleyin."

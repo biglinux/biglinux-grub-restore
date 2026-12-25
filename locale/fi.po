@@ -636,7 +636,7 @@ msgstr "Pakettienhallinta"
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
-"its Preferences."
+"Pamac's Preferences."
 msgstr ""
 "Avaa Pamacin tässä live-järjestelmässä. Jos haluat hallita asennettua "
 "järjestelmää, valitse Pamacin Asetuksista ”%s”."
