@@ -20,24 +20,46 @@ from utils.translation import _  # noqa: E402
 
 
 def test_failed_process_never_uses_success_copy():
-    result = GrubRestoreWindow._get_result_messages(None, 1, "backend failed")
+    result = GrubRestoreWindow._get_result_messages(None, 1, False, "backend failed")
 
     assert result["title"] == _("Operation Failed!")
     assert result["description"] == "backend failed"
 
 
+@pytest.mark.parametrize(
+    ("mode", "exit_status", "cleanup_status", "succeeds"),
+    [(4, 256, 0, True), (4, 0, 1, False), (5, 0, 0, True), (5, 256, 0, False), (5, 0, 1, False)],
+)
+def test_session_result(monkeypatch, mode, exit_status, cleanup_status, succeeds):
+    finished = []
+    monkeypatch.setattr(GLib, "idle_add", lambda callback, *args: callback(*args))
+    window = GrubRestoreWindow.__new__(GrubRestoreWindow)
+    window.current_mode = mode
+    window.system_interface = SimpleNamespace(
+        cleanup_chroot=lambda: subprocess.CompletedProcess([], cleanup_status, "", "")
+    )
+    window._finish_interactive_cleanup = lambda *result: finished.append(result)
+
+    window._run_cleanup_thread(exit_status)
+
+    [(success, error)] = finished
+    assert success is succeeds
+    title = window._get_result_messages(mode, success, error)["title"]
+    assert (title == _("Operation Failed!")) is not succeeds
+
+
 def test_recovery_with_warnings_never_claims_full_success():
     warning = "Plasma Login could not be installed; SDDM stays the login screen."
-    result = GrubRestoreWindow._get_result_messages(None, 7, None, [warning])
+    result = GrubRestoreWindow._get_result_messages(None, 7, True, None, [warning])
 
     assert result["title"] == _("Recovery Completed with Warnings")
     assert warning in result["description"]
-    assert GrubRestoreWindow._get_result_messages(None, 7)["title"] == _("System Recovered")
+    assert GrubRestoreWindow._get_result_messages(None, 7, True)["title"] == _("System Recovered")
 
 
 def test_failure_keeps_earlier_step_warnings():
     warning = "The video driver could not be changed; the one installed stays."
-    result = GrubRestoreWindow._get_result_messages(None, 7, "backend failed", [warning])
+    result = GrubRestoreWindow._get_result_messages(None, 7, False, "backend failed", [warning])
 
     assert result["title"] == _("Operation Failed!")
     assert result["description"].startswith("backend failed")

@@ -7,7 +7,7 @@ arch=('x86_64')
 license=('GPL-2.0-or-later')
 url="https://github.com/biglinux/biglinux-grub-restore"
 pkgdesc="Restore your installed system"
-depends=('btrfs-progs' 'grub' 'gtk4' 'libadwaita' 'manjaro-tools-base' 'mkinitcpio' 'os-prober' 'pacman' 'pamac-cli' 'polkit' 'python' 'python-gobject' 'util-linux' 'vte4')
+depends=('btrfs-progs' 'grub' 'gtk4' 'libadwaita' 'manjaro-tools-base' 'mkinitcpio' 'os-prober' 'pacman' 'pamac-cli' 'polkit' 'python' 'python-gobject' 'util-linux' 'vte4' 'xorg-xhost')
 source=("git+https://github.com/biglinux/biglinux-grub-restore.git")
 md5sums=(SKIP)
 

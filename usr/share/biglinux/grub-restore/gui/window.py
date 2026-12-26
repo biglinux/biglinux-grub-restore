@@ -24,6 +24,7 @@ from utils.translation import _, pamac_text  # noqa: E402  # gi.require_version 
 
 # The modes run by the restore backend; 4 and 5 open a session in the system.
 RESTORE_MODES = (1, 2, 3, 7)
+CONTROL_CENTER_MODE = 5
 PAMAC_MODE = 6
 
 
@@ -344,7 +345,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 interactive_group,
                 True,
             ),
-            5: (
+            CONTROL_CENTER_MODE: (
                 _("Control Center"),
                 _("Opens the control center inside the selected system."),
                 "preferences-system-symbolic",
@@ -472,13 +473,13 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         return progress_box
 
-    def _get_result_messages(self, mode, error_msg=None, warnings=()):
+    def _get_result_messages(self, mode, success, error_msg=None, warnings=()):
         steps = [f"• {warning}" for warning in warnings]
-        if error_msg:
-            description = error_msg
+        if not success:
+            description = error_msg or ""
             if steps:
                 description = "\n".join(
-                    [error_msg, "", _("Steps that could not be done before the error:"), *steps]
+                    [description, "", _("Steps that could not be done before the error:"), *steps]
                 )
             return {"title": _("Operation Failed!"), "description": description}
         if steps:
@@ -952,7 +953,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             row.set_activatable(False)
             self.summary_group.add(row)
 
-        self.restore_rows[5].set_visible(show_control_center)
+        self.restore_rows[CONTROL_CENTER_MODE].set_visible(show_control_center)
 
         package_repair_supported = bool(self.selected_system.get("supported"))
         restore_allowed = not (diagnostics and diagnostics.get("blocking"))
@@ -1407,7 +1408,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         cmd_map = {
             4: ["bash"],
-            5: ["bash", "-c", "bigcontrolcenter --no-sandbox"],
+            CONTROL_CENTER_MODE: ["bash", "-c", "bigcontrolcenter --no-sandbox"],
         }
         cmd = cmd_map.get(mode)
         if not cmd:
@@ -1416,7 +1417,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         full_cmd = ["manjaro-chroot", str(self.system_interface.mount_point)] + cmd
 
         # Set a more descriptive title or hide it completely
-        if mode == 5:
+        if mode == CONTROL_CENTER_MODE:
             self.progress_title_label.set_text(_("Interactive Session: Control Center"))
             self.progress_title_label.set_visible(True)
         elif mode == 4:
@@ -1462,8 +1463,12 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
     def _run_cleanup_thread(self, exit_status):
         try:
             result = self.system_interface.cleanup_chroot()
-            success = exit_status == 0 and result.returncode == 0
-            error_msg = result.stderr if result.returncode != 0 else None
+            success = result.returncode == 0
+            error_msg = None if success else result.stderr
+            # A shell ends with the status of the person's last command.
+            if success and exit_status != 0 and self.current_mode == CONTROL_CENTER_MODE:
+                success = False
+                error_msg = _("The Control Center closed with an error. Its messages are above.")
         except Exception as error:
             success = False
             error_msg = str(error)
@@ -1487,12 +1492,14 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             error_msg = _("The operation was cancelled. Review the log for cleanup details.")
 
         # Interactive sessions still go back to the options page on success
-        if self.current_mode in [4, 5] and success:
+        if self.current_mode not in RESTORE_MODES and success:
             self._on_result_go_back(None)
             return
 
         # For non-interactive restores, update the current page instead of switching
-        messages = self._get_result_messages(self.current_mode, error_msg, self.restore_warnings)
+        messages = self._get_result_messages(
+            self.current_mode, success, error_msg, self.restore_warnings
+        )
         self.progress_title_label.set_text(messages["title"])
         self.progress_title_label.set_visible(True)
         self.completion_status_label.set_text(messages["description"])
