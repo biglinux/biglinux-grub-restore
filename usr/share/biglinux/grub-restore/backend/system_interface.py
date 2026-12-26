@@ -34,6 +34,8 @@ LINUX_ROOT_FILESYSTEMS = {
     "xfs",
 }
 PAMAC = Path("/usr/bin/pamac-manager")
+# Where Pamac keeps the installed system it manages mounted.
+PAMAC_INSTALLATION = "/run/pamac/installation"
 
 
 def session_uid():
@@ -308,15 +310,15 @@ class SystemInterface:
         device = system["partition"]
         filesystem = system["filesystem"]
         candidates = [""]
-        mount_options = "ro"
+        mount = ["mount", "-o", "ro", device]
         if filesystem == "btrfs":
-            mount_options = "ro,subvolid=5"
+            mount = ["mount", "-o", "ro,subvolid=5", device]
+        elif PAMAC_INSTALLATION in self._mountpoints(self._device(device) or {}):
+            # The kernel refuses a read-only mount of what is mounted read-write.
+            mount = ["mount", "--bind", PAMAC_INSTALLATION]
 
         try:
-            result = self._run_command(
-                ["mount", "-o", mount_options, device, str(self.probe_point)],
-                timeout=15,
-            )
+            result = self._run_command([*mount, str(self.probe_point)], timeout=15)
             if result.returncode != 0:
                 return False
             if filesystem == "btrfs":
@@ -1054,8 +1056,14 @@ class SystemInterface:
         """Open the live system's Pamac as the desktop's user: it needs the
         session's services, which the installed system's chroot has not."""
         user = pwd.getpwuid(session_uid()).pw_name
-        args = ["systemd-run", "--user", f"--machine={user}@.host", "--collect", "--quiet"]
-        args.append(str(PAMAC))
+        args = [
+            "systemd-run",
+            "--user",
+            f"--machine={user}@.host",
+            "--collect",
+            "--quiet",
+            str(PAMAC),
+        ]
         try:
             return self._run_command(args, timeout=30)
         except (OSError, subprocess.SubprocessError) as error:

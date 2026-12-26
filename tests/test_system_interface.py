@@ -182,6 +182,28 @@ def test_detection_inspects_filesystems_when_os_prober_returns_nothing(tmp_path)
     assert interface.detected_systems[0]["root_subvol"] == "@"
 
 
+def test_ext4_system_held_by_pamac_is_listed(tmp_path):
+    """The kernel refuses a read-only mount of what Pamac mounted read-write."""
+    block_inventory = inventory()
+    block_inventory["blockdevices"][1]["children"].append(
+        device("/dev/mapper/root", "crypt", fstype="ext4", mountpoints=["/run/pamac/installation"])
+    )
+    runner = FakeRunner(block_inventory)
+    runner.os_prober_output = ""
+
+    def bind_only(args, **options):
+        runner.mount_returncode = 0 if "--bind" in args else 32
+        return runner(args, **options)
+
+    interface = SystemInterface(command_runner=bind_only, runtime_dir=tmp_path / "session")
+    (interface.probe_point / "etc").mkdir()
+    (interface.probe_point / "etc/os-release").write_text("ID=biglinux\n", encoding="utf-8")
+
+    interface.detect_systems()
+
+    assert [item["partition"] for item in interface.detected_systems] == ["/dev/mapper/root"]
+
+
 def test_filesystem_fallback_excludes_every_partition_on_live_disk(tmp_path):
     block_inventory = inventory()
     block_inventory["blockdevices"][0]["children"].append(

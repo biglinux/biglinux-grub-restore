@@ -127,7 +127,7 @@ cleanup_mount_tree
     ],
 )
 def test_system_managed_by_pamac_refused(tmp_path, managed, refused):
-    """Guards: data loss: two package managers never write the same system."""
+    """Two package managers writing one system would lose its data."""
     script = f"""
 source "$1"
 MOUNT_POINT=$2
@@ -150,6 +150,27 @@ mount_filesystems
     assert (result.returncode != 0) is refused, result.stderr
     assert result.stdout == ("" if refused else "mounted\n")
     assert ("EVENT:ERROR:Pamac" in result.stderr) is refused
+
+
+def test_repair_stops_when_pamac_opened_the_system(tmp_path):
+    script = """
+source "$1"
+ROOT_PARTITION=/dev/mapper/root
+findmnt() { echo "ROOT-UUID"; }
+blkid() { echo "ROOT-UUID"; }
+chroot_run() { echo "ran $*"; }
+repair_arch_packages 0
+"""
+
+    result = subprocess.run(
+        ["bash", "-c", script, "bash", BACKEND / "common.sh"],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+
+    assert result.returncode != 0
+    assert result.stdout == ""
 
 
 def test_fstab_root_repair_creates_backup(tmp_path):

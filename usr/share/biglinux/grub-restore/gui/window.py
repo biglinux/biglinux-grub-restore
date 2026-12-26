@@ -22,7 +22,8 @@ from backend.system_interface import PAMAC, SystemInterface, session_uid  # noqa
 from utils.translation import _, pamac_text  # noqa: E402  # gi.require_version runs first
 
 
-# The modes run by the restore backend; 4 and 5 open a session in the system.
+# The modes run by the restore backend; these two open a session in the system.
+TERMINAL_MODE = 4
 RESTORE_MODES = (1, 2, 3, 7)
 CONTROL_CENTER_MODE = 5
 PAMAC_MODE = 6
@@ -1078,7 +1079,13 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
     def _open_pamac(self):
         result = self.system_interface.open_pamac()
         if result.returncode != 0:
-            GLib.idle_add(self._show_error, _("Could Not Open Pamac"), result.stderr)
+            GLib.idle_add(self._show_pamac_error, result.stderr)
+
+    def _show_pamac_error(self, details):
+        dialog = Adw.MessageDialog(parent=self, heading=_("Could Not Open Pamac"), body=details)
+        dialog.add_response("ok", _("OK"))
+        dialog.present()
+        return GLib.SOURCE_REMOVE
 
     def _confirm_package_repair_or_start(self, mode, repair_fstab, repair_mkinitcpio):
         if mode in [2, 3, 7]:
@@ -1421,14 +1428,14 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         if mode == CONTROL_CENTER_MODE:
             self.progress_title_label.set_text(_("Interactive Session: Control Center"))
             self.progress_title_label.set_visible(True)
-        elif mode == 4:
+        elif mode == TERMINAL_MODE:
             # For the terminal, hide the title to maximize vertical space
             self.progress_title_label.set_visible(False)
 
         self.progress_spinner.stop()
 
         # Only show the "Close Terminal" button for the actual terminal session
-        if mode == 4:
+        if mode == TERMINAL_MODE:
             self.interactive_finish_box.set_visible(True)
 
         try:
@@ -1544,7 +1551,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
         if self.interactive_pid is not None:
             self._quit_after_interactive_exit = True
-            if self.current_mode == 4:
+            if self.current_mode == TERMINAL_MODE:
                 self.terminal.feed_child(b"exit\n")
             else:
                 try:

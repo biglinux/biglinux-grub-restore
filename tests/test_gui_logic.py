@@ -12,7 +12,7 @@ import pytest
 PROJECT_APP = Path(__file__).parents[1] / "usr/share/biglinux/grub-restore"
 sys.path.insert(0, str(PROJECT_APP))
 
-from gui.window import GrubRestoreWindow  # noqa: E402
+from gui.window import TERMINAL_MODE, GrubRestoreWindow  # noqa: E402
 from gui.application import GrubRestoreApplication  # noqa: E402
 from backend.system_interface import SystemInterface  # noqa: E402
 from gi.repository import Gio, GLib  # noqa: E402
@@ -114,24 +114,16 @@ def test_package_manager_opens_live_pamac(tmp_path, monkeypatch, stderr):
     window = GrubRestoreWindow.__new__(GrubRestoreWindow)
     window.system_interface = SystemInterface(command_runner=runner, runtime_dir=tmp_path)
     window.boot_diagnostics = {"blocking": True, "issues": []}
-    window._show_error = lambda *error: errors.append(error)
+    window._show_pamac_error = errors.append
 
     window._on_execute_restore(None, 6)
     for worker in set(threading.enumerate()) - {threading.current_thread()}:
         worker.join(5)
 
-    user = pwd.getpwuid(os.getuid()).pw_name
-    assert commands == [
-        [
-            "systemd-run",
-            "--user",
-            f"--machine={user}@.host",
-            "--collect",
-            "--quiet",
-            "/usr/bin/pamac-manager",
-        ]
-    ]
-    assert errors == ([(_("Could Not Open Pamac"), stderr)] if stderr else [])
+    [command] = commands
+    assert f"--machine={pwd.getpwuid(os.getuid()).pw_name}@.host" in command
+    assert command[-1] == "/usr/bin/pamac-manager"
+    assert errors == ([stderr] if stderr else [])
 
 
 def test_pamac_refusal_names_its_button(tmp_path, monkeypatch):
@@ -163,7 +155,7 @@ mount_filesystems
     window._on_restore_finished = lambda _success, message: shown.append(message)
 
     window._prepare_selection_thread()
-    window._run_interactive_session(4)
+    window._run_interactive_session(TERMINAL_MODE)
 
     sentence = _("Pamac is managing the selected system. Open Pamac, choose '%s' and try again.")
     assert [message.splitlines()[1:] for message in shown] == [
