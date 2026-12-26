@@ -1517,7 +1517,7 @@ msgstr "Limpando a sessão..."
 
 #: usr/share/biglinux/grub-restore/gui/window.py:1471
 msgid "The Control Center closed with an error. Its messages are above."
-msgstr ""
+msgstr "A Central de Controle fechou com um erro. As mensagens dela estão acima."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
