@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 08:35-0300\n"
+"POT-Creation-Date: 2026-12-26 14:17-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: ko\n"
 "Language: ko\n"
@@ -54,20 +54,20 @@ msgstr "애플리케이션 오류"
 # restore/backend/system_interface.py, line: 165
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 200
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:173
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:208
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:175
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:210
 msgid "Linux system"
 msgstr "Linux 시스템"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 352
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:360
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:362
 msgid "Could not unmount the temporary system inspection point."
 msgstr "시스템 검사용 임시 마운트 지점을 마운트 해제할 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 417
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:425
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:427
 msgid "Could not unmount the temporary EFI inspection point."
 msgstr "EFI 검사용 임시 마운트 지점을 마운트 해제할 수 없습니다."
 
@@ -77,49 +77,49 @@ msgstr "EFI 검사용 임시 마운트 지점을 마운트 해제할 수 없습�
 # line: 614
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:448
-#: usr/share/biglinux/grub-restore/gui/window.py:727
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:450
+#: usr/share/biglinux/grub-restore/gui/window.py:729
 msgid "Unknown disk"
 msgstr "알 수 없는 디스크"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 43
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:506
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:508
 #, python-format
 msgid "System detection failed: %s"
 msgstr "시스템 감지 실패: %s"
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:539
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:541
 #, python-format
 msgid "The encrypted partition %s has no UUID."
 msgstr "암호화된 파티션 %s에 UUID가 없습니다."
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:550
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:552
 #, python-format
 msgid "The encrypted partition %(device)s could not be unlocked: %(reason)s"
 msgstr "암호화된 파티션 %(device)s의 잠금을 해제할 수 없습니다: %(reason)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 497
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:577
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:579
 msgid "Configured as /boot/efi in the selected system"
 msgstr "선택한 시스템에서 /boot/efi로 구성됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 500
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:580
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:582
 msgid "Same physical disk as the selected system"
 msgstr "선택한 시스템과 같은 물리 디스크"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 503
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:583
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:585
 msgid "Contains an existing EFI boot directory"
 msgstr "기존 EFI 부트 디렉터리 포함"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 505
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:585
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:587
 msgid "Valid EFI System Partition"
 msgstr "유효한 EFI 시스템 파티션"
 
@@ -127,8 +127,8 @@ msgstr "유효한 EFI 시스템 파티션"
 # restore/backend/system_interface.py, line: 520
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 526
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:600
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:606
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:602
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:608
 msgid "Unknown size"
 msgstr "알 수 없는 크기"
 
@@ -136,8 +136,8 @@ msgstr "알 수 없는 크기"
 # restore/backend/system_interface.py, line: 581
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 832
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:661
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:933
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:663
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:935
 msgid "No system was selected."
 msgstr "선택한 시스템이 없습니다."
 
@@ -147,8 +147,8 @@ msgstr "선택한 시스템이 없습니다."
 # line: 1110
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:685
-#: usr/share/biglinux/grub-restore/gui/window.py:1337
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:687
+#: usr/share/biglinux/grub-restore/gui/window.py:1345
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr "선택한 루트 파일 시스템에 인식할 수 있는 Linux 설치가 없습니다."
 
@@ -158,27 +158,27 @@ msgstr "선택한 루트 파일 시스템에 인식할 수 있는 Linux 설치�
 # line: 1113
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:691
-#: usr/share/biglinux/grub-restore/gui/window.py:1340
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:693
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "The selected root filesystem has no UUID."
 msgstr "선택한 루트 파일 시스템에 UUID가 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 619
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:699
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:701
 msgid "No root filesystem entry was found in /etc/fstab."
 msgstr "/etc/fstab에서 루트 파일 시스템 항목을 찾을 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 627
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:707
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:709
 msgid "The root entry in /etc/fstab points to a different or missing device."
 msgstr ""
 "/etc/fstab의 루트 항목이 다른 장치 또는 존재하지 않는 장치를 가리킵니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 635
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:715
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:717
 msgid ""
 "The root filesystem type in /etc/fstab does not match the detected system."
 msgstr ""
@@ -186,19 +186,19 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 647
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:727
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:729
 msgid "The root subvolume in /etc/fstab does not match the detected system."
 msgstr "/etc/fstab의 루트 하위 볼륨이 감지된 시스템과 일치하지 않습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 671
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:751
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:753
 msgid "No bootable kernel image was found in /boot."
 msgstr "/boot에서 부팅 가능한 커널 이미지를 찾을 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 677
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:757
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:759
 msgid "No initramfs image was found; the repair must regenerate it."
 msgstr ""
 "initramfs 이미지를 찾을 수 없습니다. 복구 과정에서 다시 생성해야 합니다."
@@ -209,8 +209,8 @@ msgstr ""
 # line: 1119
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:769
-#: usr/share/biglinux/grub-restore/gui/window.py:1346
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:771
+#: usr/share/biglinux/grub-restore/gui/window.py:1354
 msgid "No supported initramfs generator was found in the installed system."
 msgstr "설치된 시스템에서 지원되는 initramfs 생성 도구를 찾을 수 없습니다."
 
@@ -220,7 +220,7 @@ msgstr "설치된 시스템에서 지원되는 initramfs 생성 도구를 찾을
 # line: 1122
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:784
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:786
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "mkinitcpio 프리셋을 찾을 수 없습니다. initramfs를 안전하게 다시 생성할 수 없"
@@ -228,13 +228,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 710
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:790
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:792
 msgid "The HOOKS array in /etc/mkinitcpio.conf could not be read."
 msgstr "/etc/mkinitcpio.conf의 HOOKS 배열을 읽을 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 721
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:801
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:803
 msgid ""
 "The initramfs configuration is missing hooks required to find and mount the "
 "root filesystem."
@@ -243,30 +243,30 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 747
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:827
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:829
 msgid "The current GRUB configuration references a different root UUID."
 msgstr "현재 GRUB 구성이 다른 루트 UUID를 참조합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 753
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:833
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:835
 msgid "The current GRUB configuration references a different Btrfs subvolume."
 msgstr "현재 GRUB 구성이 다른 Btrfs 하위 볼륨을 참조합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 759
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:839
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:841
 msgid "No GRUB configuration file was found; the repair must create it."
 msgstr "GRUB 구성 파일을 찾을 수 없습니다. 복구 과정에서 생성해야 합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 773
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:853
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:855
 msgid "Btrfs reports device errors. Back up important data before writing."
 msgstr ""
 "Btrfs에서 장치 오류를 보고했습니다. 쓰기 전에 중요한 데이터를 백업하십시오."
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:871
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:873
 #, python-format
 msgid ""
 "GRUB is also installed on %s. The computer starts from only one disk: if it "
@@ -279,27 +279,27 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 813
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:914
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:916
 #, python-format
 msgid "Invalid block device selected: %s"
 msgstr "잘못된 블록 장치가 선택되었습니다: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 815
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:916
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:918
 #, python-format
 msgid "Selected block device no longer exists: %s"
 msgstr "선택한 블록 장치가 더 이상 존재하지 않습니다: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 861
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:962
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:964
 msgid "The selected partition is not a validated EFI System Partition."
 msgstr "선택한 파티션이 검증된 EFI 시스템 파티션이 아닙니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 868
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:969
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:971
 msgid "The selected GPT disk has no BIOS boot partition."
 msgstr "선택한 GPT 디스크에 BIOS 부트 파티션이 없습니다."
 
@@ -309,20 +309,20 @@ msgstr "선택한 GPT 디스크에 BIOS 부트 파티션이 없습니다."
 # line: 1183
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:975
-#: usr/share/biglinux/grub-restore/gui/window.py:1415
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:977
+#: usr/share/biglinux/grub-restore/gui/window.py:1423
 msgid "Invalid restore mode."
 msgstr "잘못된 복원 모드입니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 876
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:977
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:979
 msgid "This GRUB restore backend currently supports x86-64 only."
 msgstr "이 GRUB 복원 백엔드는 현재 x86-64만 지원합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 879
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:980
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:982
 msgid ""
 "Package repair is supported only for BigLinux, Arch Linux, and Manjaro "
 "systems."
@@ -330,7 +330,7 @@ msgstr "패키지 복구는 BigLinux, Arch Linux 및 Manjaro 시스템에서만 
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 138
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:1003
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:1005
 #, python-format
 msgid "Failed to execute restore: %s"
 msgstr "복원 실행 실패: %s"
@@ -353,31 +353,31 @@ msgstr "GRUB 부트로더를 복원하는 도구."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 28
-#: usr/share/biglinux/grub-restore/gui/window.py:37
+#: usr/share/biglinux/grub-restore/gui/window.py:38
 msgid "Restore the installed system"
 msgstr "설치된 시스템 복원"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 53
-#: usr/share/biglinux/grub-restore/gui/window.py:98
+#: usr/share/biglinux/grub-restore/gui/window.py:99
 msgid "About"
 msgstr "정보"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 54
-#: usr/share/biglinux/grub-restore/gui/window.py:99
+#: usr/share/biglinux/grub-restore/gui/window.py:100
 msgid "Quit"
 msgstr "종료"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 130
-#: usr/share/biglinux/grub-restore/gui/window.py:137
+#: usr/share/biglinux/grub-restore/gui/window.py:138
 msgid "LIVE MODE"
 msgstr "라이브 모드"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 135
-#: usr/share/biglinux/grub-restore/gui/window.py:142
+#: usr/share/biglinux/grub-restore/gui/window.py:143
 msgid ""
 "Use this tool from a live system to restore the bootloader of an installed "
 "Linux system."
@@ -387,7 +387,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 145
-#: usr/share/biglinux/grub-restore/gui/window.py:152
+#: usr/share/biglinux/grub-restore/gui/window.py:153
 msgid ""
 "If the installed system starts correctly, do not continue: no boot repair is "
 "necessary."
@@ -397,13 +397,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 155
-#: usr/share/biglinux/grub-restore/gui/window.py:162
+#: usr/share/biglinux/grub-restore/gui/window.py:163
 msgid "Boot repair can also work with other Linux distributions."
 msgstr "부팅 복구는 다른 Linux 배포판에서도 사용할 수 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 98
-#: usr/share/biglinux/grub-restore/gui/window.py:170
+#: usr/share/biglinux/grub-restore/gui/window.py:171
 msgid "Start Detection"
 msgstr "감지 시작"
 
@@ -411,40 +411,40 @@ msgstr "감지 시작"
 # line: 109
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
-#: usr/share/biglinux/grub-restore/gui/window.py:183
-#: usr/share/biglinux/grub-restore/gui/window.py:558
+#: usr/share/biglinux/grub-restore/gui/window.py:184
+#: usr/share/biglinux/grub-restore/gui/window.py:560
 msgid "Detecting Systems"
 msgstr "시스템 감지 중"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
-#: usr/share/biglinux/grub-restore/gui/window.py:184
-#: usr/share/biglinux/grub-restore/gui/window.py:559
+#: usr/share/biglinux/grub-restore/gui/window.py:185
+#: usr/share/biglinux/grub-restore/gui/window.py:561
 msgid "Scanning your drives for Linux installations..."
 msgstr "드라이브에서 Linux 설치를 스캔하는 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 126
-#: usr/share/biglinux/grub-restore/gui/window.py:209
+#: usr/share/biglinux/grub-restore/gui/window.py:210
 msgid "1. Select Linux System to Restore"
 msgstr "1. 복원할 Linux 시스템 선택"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 362
-#: usr/share/biglinux/grub-restore/gui/window.py:212
+#: usr/share/biglinux/grub-restore/gui/window.py:213
 msgid "2. Select Target EFI Partition"
 msgstr "2. 대상 EFI 파티션 선택"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 137
-#: usr/share/biglinux/grub-restore/gui/window.py:213
+#: usr/share/biglinux/grub-restore/gui/window.py:214
 msgid "2. Select Target Disk (MBR)"
 msgstr "2. 대상 디스크 선택 (MBR)"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
-#: usr/share/biglinux/grub-restore/gui/window.py:219
-#: usr/share/biglinux/grub-restore/gui/window.py:1111
+#: usr/share/biglinux/grub-restore/gui/window.py:220
+#: usr/share/biglinux/grub-restore/gui/window.py:1119
 msgid "Continue"
 msgstr "계속"
 
@@ -452,13 +452,13 @@ msgstr "계속"
 # line: 247
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 537
-#: usr/share/biglinux/grub-restore/gui/window.py:236
-#: usr/share/biglinux/grub-restore/gui/window.py:445
-#: usr/share/biglinux/grub-restore/gui/window.py:1567
+#: usr/share/biglinux/grub-restore/gui/window.py:237
+#: usr/share/biglinux/grub-restore/gui/window.py:447
+#: usr/share/biglinux/grub-restore/gui/window.py:1574
 msgid "Go Back"
 msgstr "뒤로"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:278
+#: usr/share/biglinux/grub-restore/gui/window.py:279
 msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
@@ -472,48 +472,50 @@ msgstr ""
 # line: 415
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 77
-#: usr/share/biglinux/grub-restore/gui/window.py:285
+#: usr/share/biglinux/grub-restore/gui/window.py:286
 msgid "Restore Methods"
 msgstr "복원 방법"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 175
-#: usr/share/biglinux/grub-restore/gui/window.py:286
+#: usr/share/biglinux/grub-restore/gui/window.py:287
 msgid "Interactive Tools"
 msgstr "대화형 도구"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 181
-#: usr/share/biglinux/grub-restore/gui/window.py:288
+#: usr/share/biglinux/grub-restore/gui/window.py:289
 msgid "Configuration Summary"
 msgstr "구성 요약"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 288
-#: usr/share/biglinux/grub-restore/gui/window.py:296
+#: usr/share/biglinux/grub-restore/gui/window.py:297
 msgid "Change Selection"
 msgstr "선택 변경"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:308
+#: usr/share/biglinux/grub-restore/gui/window.py:309
 msgid "Recover After an Update"
 msgstr "업데이트 후 복구"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:310
-#: usr/share/biglinux/grub-restore/gui/window.py:971
+#: usr/share/biglinux/grub-restore/gui/window.py:311
+#: usr/share/biglinux/grub-restore/gui/window.py:973
 msgid ""
 "Requires internet. Updates the system, moves the login screen to Plasma "
 "Login, picks a video driver that works, and restores GRUB."
 msgstr ""
+"인터넷이 필요합니다. 시스템을 업데이트하고, 로그인 화면을 Plasma Login으로 전"
+"환하고, 작동하는 비디오 드라이버를 선택한 다음 GRUB을 복원합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 300
-#: usr/share/biglinux/grub-restore/gui/window.py:317
+#: usr/share/biglinux/grub-restore/gui/window.py:318
 msgid "Diagnose and Repair Boot"
 msgstr "부팅 진단 및 복구"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 302
-#: usr/share/biglinux/grub-restore/gui/window.py:319
+#: usr/share/biglinux/grub-restore/gui/window.py:320
 msgid ""
 "Checks the root filesystem, rebuilds initramfs, reinstalls GRUB, and "
 "validates the result."
@@ -527,7 +529,7 @@ msgstr ""
 # line: 433
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 132
-#: usr/share/biglinux/grub-restore/gui/window.py:326
+#: usr/share/biglinux/grub-restore/gui/window.py:327
 msgid "Intermediate Restore"
 msgstr "중간 복원"
 
@@ -535,8 +537,8 @@ msgstr "중간 복원"
 # line: 310
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
-#: usr/share/biglinux/grub-restore/gui/window.py:327
-#: usr/share/biglinux/grub-restore/gui/window.py:962
+#: usr/share/biglinux/grub-restore/gui/window.py:328
+#: usr/share/biglinux/grub-restore/gui/window.py:964
 msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
 msgstr "인터넷이 필요합니다. GRUB 패키지를 재설치하고 구성을 다시 생성합니다."
 
@@ -546,7 +548,7 @@ msgstr "인터넷이 필요합니다. GRUB 패키지를 재설치하고 구성�
 # line: 448
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 151
-#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:334
 msgid "Complete Restore"
 msgstr "완전 복원"
 
@@ -554,8 +556,8 @@ msgstr "완전 복원"
 # line: 318
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
-#: usr/share/biglinux/grub-restore/gui/window.py:335
-#: usr/share/biglinux/grub-restore/gui/window.py:966
+#: usr/share/biglinux/grub-restore/gui/window.py:336
+#: usr/share/biglinux/grub-restore/gui/window.py:968
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
@@ -569,7 +571,7 @@ msgstr ""
 # line: 469
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 173
-#: usr/share/biglinux/grub-restore/gui/window.py:342
+#: usr/share/biglinux/grub-restore/gui/window.py:343
 msgid "Interactive Terminal"
 msgstr "대화형 터미널"
 
@@ -579,7 +581,7 @@ msgstr "대화형 터미널"
 # line: 470
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 174
-#: usr/share/biglinux/grub-restore/gui/window.py:343
+#: usr/share/biglinux/grub-restore/gui/window.py:344
 msgid "Opens a terminal inside the selected system."
 msgstr "선택한 시스템 내에서 터미널을 엽니다."
 
@@ -589,7 +591,7 @@ msgstr "선택한 시스템 내에서 터미널을 엽니다."
 # line: 483
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 187
-#: usr/share/biglinux/grub-restore/gui/window.py:349
+#: usr/share/biglinux/grub-restore/gui/window.py:350
 msgid "Control Center"
 msgstr "제어 센터"
 
@@ -599,7 +601,7 @@ msgstr "제어 센터"
 # line: 484
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 188
-#: usr/share/biglinux/grub-restore/gui/window.py:350
+#: usr/share/biglinux/grub-restore/gui/window.py:351
 msgid "Opens the control center inside the selected system."
 msgstr "선택한 시스템 내에서 제어 센터를 엽니다."
 
@@ -609,11 +611,11 @@ msgstr "선택한 시스템 내에서 제어 센터를 엽니다."
 # line: 497
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 201
-#: usr/share/biglinux/grub-restore/gui/window.py:356
+#: usr/share/biglinux/grub-restore/gui/window.py:357
 msgid "Package Manager"
 msgstr "패키지 관리자"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:358
+#: usr/share/biglinux/grub-restore/gui/window.py:359
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
@@ -638,19 +640,19 @@ msgstr ""
 # restore/gui/widgets/restore_options.py, line: 159
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 353
-#: usr/share/biglinux/grub-restore/gui/window.py:372
+#: usr/share/biglinux/grub-restore/gui/window.py:373
 msgid "Execute"
 msgstr "실행"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 223
-#: usr/share/biglinux/grub-restore/gui/window.py:415
+#: usr/share/biglinux/grub-restore/gui/window.py:417
 msgid "VTE terminal widget not available."
 msgstr "VTE 터미널 위젯을 사용할 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:426
+#: usr/share/biglinux/grub-restore/gui/window.py:428
 msgid "Close Terminal"
 msgstr "터미널 닫기"
 
@@ -664,19 +666,19 @@ msgstr "터미널 닫기"
 # restore/gui/widgets/restore_options.py, line: 462
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 474
-#: usr/share/biglinux/grub-restore/gui/window.py:447
+#: usr/share/biglinux/grub-restore/gui/window.py:449
 msgid "Close"
 msgstr "닫기"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 440
-#: usr/share/biglinux/grub-restore/gui/window.py:461
+#: usr/share/biglinux/grub-restore/gui/window.py:463
 msgid "Copy Log"
 msgstr "로그 복사"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 442
-#: usr/share/biglinux/grub-restore/gui/window.py:463
+#: usr/share/biglinux/grub-restore/gui/window.py:465
 msgid "Save Log"
 msgstr "로그 저장"
 
@@ -686,55 +688,55 @@ msgstr "로그 저장"
 # line: 926
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
-#: usr/share/biglinux/grub-restore/gui/window.py:466
-#: usr/share/biglinux/grub-restore/gui/window.py:1057
-#: usr/share/biglinux/grub-restore/gui/window.py:1110
+#: usr/share/biglinux/grub-restore/gui/window.py:468
+#: usr/share/biglinux/grub-restore/gui/window.py:1059
+#: usr/share/biglinux/grub-restore/gui/window.py:1118
 msgid "Cancel"
 msgstr "취소"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:482
+#: usr/share/biglinux/grub-restore/gui/window.py:484
 msgid "Steps that could not be done before the error:"
-msgstr ""
+msgstr "오류가 발생하기 전에 수행하지 못한 단계:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:484
+#: usr/share/biglinux/grub-restore/gui/window.py:486
 msgid "Operation Failed!"
 msgstr "작업 실패!"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:487
-msgid "Recovery Completed with Warnings"
-msgstr ""
-
 #: usr/share/biglinux/grub-restore/gui/window.py:489
+msgid "Recovery Completed with Warnings"
+msgstr "복구가 완료되었지만 경고가 있음"
+
+#: usr/share/biglinux/grub-restore/gui/window.py:491
 msgid "GRUB was restored, but some steps could not be done:"
-msgstr ""
+msgstr "GRUB은 복원되었지만 일부 단계를 수행할 수 없었습니다:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:493
+#: usr/share/biglinux/grub-restore/gui/window.py:495
 msgid "Boot Repair Completed"
 msgstr "부팅 복구 완료"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:494
+#: usr/share/biglinux/grub-restore/gui/window.py:496
 msgid "Intermediate Restore Completed"
 msgstr "중간 복원 완료"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:495
+#: usr/share/biglinux/grub-restore/gui/window.py:497
 msgid "Complete Restore Completed"
 msgstr "완전 복원 완료"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:496
+#: usr/share/biglinux/grub-restore/gui/window.py:498
 msgid "System Recovered"
-msgstr ""
+msgstr "시스템 복구됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:500
+#: usr/share/biglinux/grub-restore/gui/window.py:502
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
@@ -744,53 +746,55 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:502
+#: usr/share/biglinux/grub-restore/gui/window.py:504
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr "GRUB 패키지를 재설치하고 구성을 다시 생성했습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:503
+#: usr/share/biglinux/grub-restore/gui/window.py:505
 msgid "The system was updated and GRUB was restored."
 msgstr "시스템을 업데이트하고 GRUB을 복원했습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:505
+#: usr/share/biglinux/grub-restore/gui/window.py:507
 msgid ""
 "The system was updated, its login screen and video driver were checked, and "
 "GRUB was restored. You can now restart your computer."
 msgstr ""
+"시스템을 업데이트하고, 로그인 화면과 비디오 드라이버를 확인하고, GRUB을 복원"
+"했습니다. 이제 컴퓨터를 재시작할 수 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:509
+#: usr/share/biglinux/grub-restore/gui/window.py:511
 msgid "Operation Completed Successfully!"
 msgstr "작업이 성공적으로 완료되었습니다!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:511
+#: usr/share/biglinux/grub-restore/gui/window.py:513
 msgid "You can now close this tool and restart your computer."
 msgstr "이 도구를 닫고 컴퓨터를 재시작할 수 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:519
+#: usr/share/biglinux/grub-restore/gui/window.py:521
 msgid "Copy"
 msgstr "복사"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:520
+#: usr/share/biglinux/grub-restore/gui/window.py:522
 msgid "Paste"
 msgstr "붙여넣기"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:568
+#: usr/share/biglinux/grub-restore/gui/window.py:570
 msgid "Detection Failed"
 msgstr "감지 실패"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:583
+#: usr/share/biglinux/grub-restore/gui/window.py:585
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
@@ -799,31 +803,31 @@ msgstr ""
 "%(device)s (%(size)s)은(는) 암호화되어 있습니다. 여기에 설치된 시스템을 찾아 "
 "복구할 수 있도록 암호를 입력하십시오."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:591
+#: usr/share/biglinux/grub-restore/gui/window.py:593
 msgid "Unlock the Encrypted Partition"
 msgstr "암호화된 파티션 잠금 해제"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:592
+#: usr/share/biglinux/grub-restore/gui/window.py:594
 msgid "Passphrase"
 msgstr "암호"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:598
+#: usr/share/biglinux/grub-restore/gui/window.py:600
 msgid "Skip"
 msgstr "건너뛰기"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:599
+#: usr/share/biglinux/grub-restore/gui/window.py:601
 msgid "Unlock"
 msgstr "잠금 해제"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:620
+#: usr/share/biglinux/grub-restore/gui/window.py:622
 msgid "Unlocking the Encrypted Partition"
 msgstr "암호화된 파티션 잠금 해제 중"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:630
+#: usr/share/biglinux/grub-restore/gui/window.py:632
 msgid "Unlock Failed"
 msgstr "잠금 해제 실패"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:636
+#: usr/share/biglinux/grub-restore/gui/window.py:638
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
 msgstr ""
@@ -831,38 +835,38 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:662
+#: usr/share/biglinux/grub-restore/gui/window.py:664
 msgid "No Systems Found"
 msgstr "시스템을 찾을 수 없음"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:662
+#: usr/share/biglinux/grub-restore/gui/window.py:664
 msgid "No Linux installations could be detected on your drives."
 msgstr "드라이브에서 감지된 Linux 설치가 없습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "Partition:"
 msgstr "파티션:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "FS:"
 msgstr "파일 시스템:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:671
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:673
+#: usr/share/biglinux/grub-restore/gui/window.py:730
 msgid "N/A"
 msgstr "없음"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:710
+#: usr/share/biglinux/grub-restore/gui/window.py:712
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
@@ -872,7 +876,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:721
+#: usr/share/biglinux/grub-restore/gui/window.py:723
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
@@ -883,21 +887,21 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:725
+#: usr/share/biglinux/grub-restore/gui/window.py:727
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • 디스크 %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:733
-#: usr/share/biglinux/grub-restore/gui/window.py:776
+#: usr/share/biglinux/grub-restore/gui/window.py:735
+#: usr/share/biglinux/grub-restore/gui/window.py:778
 msgid "Recommended"
 msgstr "권장"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:756
+#: usr/share/biglinux/grub-restore/gui/window.py:758
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
@@ -905,117 +909,117 @@ msgstr ""
 "레거시 모드는 GRUB을 디스크 전체에 기록합니다. 계속하기 전에 모델과 크기를 확"
 "인하십시오."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:765
+#: usr/share/biglinux/grub-restore/gui/window.py:767
 msgid "Model:"
 msgstr "모델:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:765
+#: usr/share/biglinux/grub-restore/gui/window.py:767
 msgid "Partition Table:"
 msgstr "파티션 테이블:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:771
+#: usr/share/biglinux/grub-restore/gui/window.py:773
 msgid "Has GRUB"
 msgstr "GRUB 있음"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:772
+#: usr/share/biglinux/grub-restore/gui/window.py:774
 msgid "GRUB is already installed on this disk."
 msgstr "이 디스크에는 이미 GRUB이 설치되어 있습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:778
+#: usr/share/biglinux/grub-restore/gui/window.py:780
 msgid "This disk holds the system's /boot."
 msgstr "이 디스크에 시스템의 /boot가 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:840
+#: usr/share/biglinux/grub-restore/gui/window.py:842
 msgid "Verifying Selection"
 msgstr "선택 항목 확인 중"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:842
+#: usr/share/biglinux/grub-restore/gui/window.py:844
 msgid "Mounting the selected system safely for verification..."
 msgstr "확인을 위해 선택한 시스템을 안전하게 마운트하는 중..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:855
+#: usr/share/biglinux/grub-restore/gui/window.py:857
 msgid "Failed to mount the selected system for verification:"
 msgstr "확인을 위해 선택한 시스템을 마운트하지 못했습니다:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:896
+#: usr/share/biglinux/grub-restore/gui/window.py:898
 msgid "Mount Failed"
 msgstr "마운트 실패"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:916
+#: usr/share/biglinux/grub-restore/gui/window.py:918
 msgid "Live Boot Mode"
 msgstr "라이브 시스템 부팅 모드"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Secure Boot"
 msgstr "보안 부팅"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Enabled"
 msgstr "사용"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Disabled"
 msgstr "사용 안 함"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:918
+#: usr/share/biglinux/grub-restore/gui/window.py:920
 msgid "Selected System"
 msgstr "선택한 시스템"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:920
+#: usr/share/biglinux/grub-restore/gui/window.py:922
 msgid "Selected Partition"
 msgstr "선택한 파티션"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:923
+#: usr/share/biglinux/grub-restore/gui/window.py:925
 msgid "Partition UUID"
 msgstr "파티션 UUID"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:928
+#: usr/share/biglinux/grub-restore/gui/window.py:930
 msgid "Ready for repair"
 msgstr "복구 준비 완료"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:929
+#: usr/share/biglinux/grub-restore/gui/window.py:931
 msgid "Boot issues detected; repair is recommended"
 msgstr "부팅 문제가 감지되어 복구를 권장합니다"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:930
+#: usr/share/biglinux/grub-restore/gui/window.py:932
 msgid "Root configuration repair requires confirmation"
 msgstr "루트 구성 복구에는 확인이 필요합니다"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:931
+#: usr/share/biglinux/grub-restore/gui/window.py:933
 msgid "Repair blocked; review the detected errors"
 msgstr "복구가 차단되었으니 감지된 오류를 검토하십시오"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:932
+#: usr/share/biglinux/grub-restore/gui/window.py:934
 msgid "Unknown status"
 msgstr "알 수 없는 상태"
 
@@ -1023,64 +1027,64 @@ msgstr "알 수 없는 상태"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:933
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
+#: usr/share/biglinux/grub-restore/gui/window.py:935
+#: usr/share/biglinux/grub-restore/gui/window.py:1010
 msgid "Boot Check"
 msgstr "부팅 검사"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:935
+#: usr/share/biglinux/grub-restore/gui/window.py:937
 msgid "Detected Root Subvolume"
 msgstr "감지된 루트 하위 볼륨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:937
+#: usr/share/biglinux/grub-restore/gui/window.py:939
 msgid "Configured Root"
 msgstr "구성된 루트"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:940
+#: usr/share/biglinux/grub-restore/gui/window.py:942
 msgid "Target (EFI Restore)"
 msgstr "대상 (EFI 복원)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:943
+#: usr/share/biglinux/grub-restore/gui/window.py:945
 msgid "Target (Legacy Restore)"
 msgstr "대상 (레거시 복원)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:946
+#: usr/share/biglinux/grub-restore/gui/window.py:948
 msgid "Disk Details"
 msgstr "디스크 세부정보"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:980
+#: usr/share/biglinux/grub-restore/gui/window.py:982
 msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr ""
 "패키지 복구는 BigLinux, Arch Linux 및 Manjaro에서만 사용할 수 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:983
-#: usr/share/biglinux/grub-restore/gui/window.py:986
+#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:988
 msgid "Complete system update is unavailable for this distribution."
 msgstr "이 배포판에서는 전체 시스템 업데이트를 사용할 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:991
+#: usr/share/biglinux/grub-restore/gui/window.py:993
 msgid "Secure Boot Is Enabled"
 msgstr "보안 부팅이 활성화됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:993
+#: usr/share/biglinux/grub-restore/gui/window.py:995
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
@@ -1090,39 +1094,40 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:996
-#: usr/share/biglinux/grub-restore/gui/window.py:1011
-#: usr/share/biglinux/grub-restore/gui/window.py:1027
+#: usr/share/biglinux/grub-restore/gui/window.py:998
+#: usr/share/biglinux/grub-restore/gui/window.py:1013
+#: usr/share/biglinux/grub-restore/gui/window.py:1029
+#: usr/share/biglinux/grub-restore/gui/window.py:1086
 msgid "OK"
 msgstr "확인"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:1001
+#: usr/share/biglinux/grub-restore/gui/window.py:1003
 msgid "Boot Repair Is Blocked"
 msgstr "부팅 복구가 차단됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:1002
+#: usr/share/biglinux/grub-restore/gui/window.py:1004
 msgid "Root Configuration Problem Detected"
 msgstr "루트 구성 문제 감지됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:1003
+#: usr/share/biglinux/grub-restore/gui/window.py:1005
 msgid "Boot Problems Detected"
 msgstr "부팅 문제 감지됨"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:1022
+#: usr/share/biglinux/grub-restore/gui/window.py:1024
 msgid "No Internet Connection Detected"
 msgstr "인터넷 연결이 감지되지 않음"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:1024
+#: usr/share/biglinux/grub-restore/gui/window.py:1026
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
@@ -1132,7 +1137,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1048
+#: usr/share/biglinux/grub-restore/gui/window.py:1050
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1140,23 +1145,23 @@ msgstr "루트 또는 initramfs 구성을 수정하기 전에 백업을 생성�
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1054
+#: usr/share/biglinux/grub-restore/gui/window.py:1056
 msgid "Confirm Boot Configuration Repair"
 msgstr "부팅 구성 복구 확인"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1058
+#: usr/share/biglinux/grub-restore/gui/window.py:1060
 msgid "Repair and Continue"
 msgstr "복구 후 계속"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1080
+#: usr/share/biglinux/grub-restore/gui/window.py:1085
 msgid "Could Not Open Pamac"
 msgstr "Pamac을 열 수 없음"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1085
+#: usr/share/biglinux/grub-restore/gui/window.py:1093
 msgid ""
 "This operation changes packages in the installed system. Keep the computer "
 "connected to power and do not close the application."
@@ -1164,33 +1169,36 @@ msgstr ""
 "이 작업은 설치된 시스템의 패키지를 변경합니다. 컴퓨터를 전원에 연결된 상태로 "
 "두고 애플리케이션을 닫지 마십시오."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1089
+#: usr/share/biglinux/grub-restore/gui/window.py:1097
 msgid "This will:"
-msgstr ""
+msgstr "다음 작업을 수행합니다:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1091
+#: usr/share/biglinux/grub-restore/gui/window.py:1099
 msgid "update every package of the installed system;"
-msgstr ""
+msgstr "설치된 시스템의 모든 패키지를 업데이트합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1094
+#: usr/share/biglinux/grub-restore/gui/window.py:1102
 msgid ""
 "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
 "screen;"
 msgstr ""
+"로그인 화면이 SDDM이면 BigLinux 테마를 적용한 Plasma Login으로 교체합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1098
+#: usr/share/biglinux/grub-restore/gui/window.py:1106
 msgid ""
 "install the video driver this hardware can use, such as nouveau for NVIDIA "
 "cards too old for the current driver;"
 msgstr ""
+"이 하드웨어에서 사용할 수 있는 비디오 드라이버를 설치합니다. 예를 들어 현재 "
+"드라이버를 쓰기에는 너무 오래된 NVIDIA 카드에는 nouveau를 설치합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1101
+#: usr/share/biglinux/grub-restore/gui/window.py:1109
 msgid "reinstall GRUB in the boot partition and in the system."
-msgstr ""
+msgstr "부트 파티션과 시스템에 GRUB을 재설치합니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1107
+#: usr/share/biglinux/grub-restore/gui/window.py:1115
 msgid "Confirm Package Repair"
 msgstr "패키지 복구 확인"
 
@@ -1199,25 +1207,25 @@ msgstr "패키지 복구 확인"
 #
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1149
+#: usr/share/biglinux/grub-restore/gui/window.py:1157
 msgid "Restore in Progress..."
 msgstr "복원 진행 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1157
+#: usr/share/biglinux/grub-restore/gui/window.py:1165
 msgid "Preparing Interactive Session..."
 msgstr "대화형 세션 준비 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1170
+#: usr/share/biglinux/grub-restore/gui/window.py:1178
 msgid "Cancelling and cleaning up..."
 msgstr "취소하고 정리하는 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1181
+#: usr/share/biglinux/grub-restore/gui/window.py:1189
 msgid "Save Restore Log"
 msgstr "복원 로그 저장"
 
@@ -1225,45 +1233,45 @@ msgstr "복원 로그 저장"
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1203
-#: usr/share/biglinux/grub-restore/gui/window.py:1205
+#: usr/share/biglinux/grub-restore/gui/window.py:1211
+#: usr/share/biglinux/grub-restore/gui/window.py:1213
 msgid "Could Not Save Log"
 msgstr "로그를 저장할 수 없음"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1240
+#: usr/share/biglinux/grub-restore/gui/window.py:1248
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "복원 프로세스가 코드 %d(으)로 종료되었습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1278
+#: usr/share/biglinux/grub-restore/gui/window.py:1286
 msgid "Preparing mount points..."
 msgstr "마운트 지점 준비 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1279
+#: usr/share/biglinux/grub-restore/gui/window.py:1287
 msgid "Preparing the package database..."
 msgstr "패키지 데이터베이스 준비 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1280
+#: usr/share/biglinux/grub-restore/gui/window.py:1288
 msgid "Refreshing package signing keys..."
 msgstr "패키지 서명 키 새로 고치는 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1281
+#: usr/share/biglinux/grub-restore/gui/window.py:1289
 msgid "Updating the installed system..."
 msgstr "설치된 시스템 업데이트 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1282
+#: usr/share/biglinux/grub-restore/gui/window.py:1290
 msgid "Reinstalling the GRUB package..."
 msgstr "GRUB 패키지 재설치 중..."
 
@@ -1272,37 +1280,37 @@ msgstr "GRUB 패키지 재설치 중..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1283
+#: usr/share/biglinux/grub-restore/gui/window.py:1291
 msgid "Installing GRUB for EFI..."
 msgstr "EFI용 GRUB 설치 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1284
+#: usr/share/biglinux/grub-restore/gui/window.py:1292
 msgid "Installing GRUB in Legacy mode..."
 msgstr "레거시 모드로 GRUB 설치 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1285
+#: usr/share/biglinux/grub-restore/gui/window.py:1293
 msgid "Regenerating initramfs..."
 msgstr "initramfs 다시 생성 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1286
+#: usr/share/biglinux/grub-restore/gui/window.py:1294
 msgid "Generating the GRUB configuration..."
 msgstr "GRUB 구성 생성 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1288
+#: usr/share/biglinux/grub-restore/gui/window.py:1296
 msgid "Repairing the root filesystem configuration..."
 msgstr "루트 파일 시스템 구성 복구 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1290
+#: usr/share/biglinux/grub-restore/gui/window.py:1298
 msgid "Repairing the initramfs configuration..."
 msgstr "initramfs 구성 복구 중..."
 
@@ -1311,76 +1319,87 @@ msgstr "initramfs 구성 복구 중..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1291
+#: usr/share/biglinux/grub-restore/gui/window.py:1299
 msgid "Validating the repaired boot files..."
 msgstr "복구된 부트 파일 검증 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1292
+#: usr/share/biglinux/grub-restore/gui/window.py:1300
 msgid "Checking the GRUB configuration..."
 msgstr "GRUB 구성 확인 중..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1293
+#: usr/share/biglinux/grub-restore/gui/window.py:1301
 msgid "Finishing the restore..."
 msgstr "복원 마무리 중..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1295
+#: usr/share/biglinux/grub-restore/gui/window.py:1303
 msgid "Choosing a video driver for this hardware..."
-msgstr ""
+msgstr "이 하드웨어에 맞는 비디오 드라이버를 선택하는 중..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1298
+#: usr/share/biglinux/grub-restore/gui/window.py:1306
 msgid "Switching the login screen to Plasma Login..."
-msgstr ""
+msgstr "로그인 화면을 Plasma Login으로 전환하는 중..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1307
+#: usr/share/biglinux/grub-restore/gui/window.py:1315
 msgid "The video driver could not be changed; the one installed stays."
 msgstr ""
+"비디오 드라이버를 변경할 수 없습니다. 설치된 드라이버를 그대로 사용합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1310
+#: usr/share/biglinux/grub-restore/gui/window.py:1318
 msgid ""
 "The driver manager is not installed, so the video driver was not checked."
 msgstr ""
+"드라이버 관리자가 설치되어 있지 않아 비디오 드라이버를 확인하지 않았습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1313
+#: usr/share/biglinux/grub-restore/gui/window.py:1321
 msgid ""
 "The driver manager is too old to change the driver from a live system; the "
 "one installed stays."
 msgstr ""
+"드라이버 관리자가 너무 오래되어 라이브 시스템에서 드라이버를 변경할 수 없습니"
+"다. 설치된 드라이버를 그대로 사용합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1316
+#: usr/share/biglinux/grub-restore/gui/window.py:1324
 msgid ""
 "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
 msgstr ""
+"NVIDIA 470xx 드라이버를 그대로 사용합니다. 이 드라이버는 Wayland를 지원하지 "
+"않으므로 SDDM을 유지했습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1319
+#: usr/share/biglinux/grub-restore/gui/window.py:1327
 msgid "Plasma Login could not be installed; SDDM stays the login screen."
 msgstr ""
+"Plasma Login을 설치할 수 없습니다. SDDM을 로그인 화면으로 계속 사용합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1322
+#: usr/share/biglinux/grub-restore/gui/window.py:1330
 msgid ""
 "Plasma Login's automatic login could not be set; SDDM stays the login screen."
 msgstr ""
+"Plasma Login의 자동 로그인을 설정할 수 없습니다. SDDM을 로그인 화면으로 계속 "
+"사용합니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1325
+#: usr/share/biglinux/grub-restore/gui/window.py:1333
 msgid "Plasma Login was installed but could not be made the login screen."
-msgstr ""
+msgstr "Plasma Login을 설치했지만 로그인 화면으로 설정할 수 없습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1328
+#: usr/share/biglinux/grub-restore/gui/window.py:1336
 msgid ""
 "An SDDM setting is a link, so its automatic login could not be read; SDDM "
 "was kept."
 msgstr ""
+"SDDM 설정 중 하나가 링크여서 자동 로그인 설정을 읽을 수 없습니다. SDDM을 유지"
+"했습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1343
+#: usr/share/biglinux/grub-restore/gui/window.py:1351
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr "감지 후 선택한 루트 UUID가 변경되었습니다. 감지를 다시 실행하십시오."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1349
+#: usr/share/biglinux/grub-restore/gui/window.py:1357
 msgid ""
 "No mkinitcpio preset names an installed kernel; no initramfs can be "
 "regenerated safely."
@@ -1390,32 +1409,32 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1352
+#: usr/share/biglinux/grub-restore/gui/window.py:1360
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "생성된 GRUB 구성이 없거나 비어 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1355
+#: usr/share/biglinux/grub-restore/gui/window.py:1363
 msgid "No bootable kernel image was found after the repair."
 msgstr "복구 후 부팅 가능한 커널 이미지를 찾을 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1358
+#: usr/share/biglinux/grub-restore/gui/window.py:1366
 msgid "No initramfs image was found after regeneration."
 msgstr "다시 생성한 후 initramfs 이미지를 찾을 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1361
+#: usr/share/biglinux/grub-restore/gui/window.py:1369
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr "생성된 GRUB 구성이 선택한 루트 UUID를 참조하지 않습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1364
+#: usr/share/biglinux/grub-restore/gui/window.py:1372
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1423,11 +1442,11 @@ msgstr "생성된 GRUB 구성이 감지된 Btrfs 루트 하위 볼륨을 참조�
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1367
+#: usr/share/biglinux/grub-restore/gui/window.py:1375
 msgid "GRUB was restored, but a filesystem could not be unmounted."
 msgstr "GRUB은 복원되었지만 파일 시스템을 마운트 해제할 수 없었습니다."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1370
+#: usr/share/biglinux/grub-restore/gui/window.py:1378
 #, python-format
 msgid ""
 "Pamac is managing the selected system. Open Pamac, choose '%s' and try again."
@@ -1437,14 +1456,14 @@ msgstr ""
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1385
-#: usr/share/biglinux/grub-restore/gui/window.py:1406
+#: usr/share/biglinux/grub-restore/gui/window.py:1393
+#: usr/share/biglinux/grub-restore/gui/window.py:1414
 msgid "VTE Terminal not available."
 msgstr "VTE 터미널을 사용할 수 없습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1398
+#: usr/share/biglinux/grub-restore/gui/window.py:1406
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1455,46 +1474,46 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1421
+#: usr/share/biglinux/grub-restore/gui/window.py:1429
 msgid "Interactive Session: Control Center"
 msgstr "대화형 세션: 제어 센터"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1460
+#: usr/share/biglinux/grub-restore/gui/window.py:1467
 msgid "Cleaning up session..."
 msgstr "세션 정리 중..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1471
+#: usr/share/biglinux/grub-restore/gui/window.py:1478
 msgid "The Control Center closed with an error. Its messages are above."
-msgstr ""
+msgstr "제어 센터가 오류로 종료되었습니다. 메시지는 위에 있습니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1492
+#: usr/share/biglinux/grub-restore/gui/window.py:1499
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr "작업이 취소되었습니다. 정리 세부 정보는 로그를 확인하십시오."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1529
+#: usr/share/biglinux/grub-restore/gui/window.py:1536
 msgid "A restore operation is still running"
 msgstr "복원 작업이 아직 실행 중입니다"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1530
+#: usr/share/biglinux/grub-restore/gui/window.py:1537
 msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr "지금 닫으면 작업이 취소되고 마운트된 파일 시스템이 정리됩니다."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1532
+#: usr/share/biglinux/grub-restore/gui/window.py:1539
 msgid "Keep Running"
 msgstr "계속 실행"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1533
+#: usr/share/biglinux/grub-restore/gui/window.py:1540
 msgid "Cancel and Close"
 msgstr "취소하고 닫기"

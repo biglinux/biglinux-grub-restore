@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-grub-restore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 08:35-0300\n"
+"POT-Creation-Date: 2026-12-26 14:17-0300\n"
 "Last-Translator: BigLinux Translation Team <translations@biglinux.com.br>\n"
 "Language-Team: el\n"
 "Language: el\n"
@@ -54,14 +54,14 @@ msgstr "Σφάλμα εφαρμογής"
 # restore/backend/system_interface.py, line: 165
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 200
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:173
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:208
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:175
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:210
 msgid "Linux system"
 msgstr "Σύστημα Linux"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 352
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:360
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:362
 msgid "Could not unmount the temporary system inspection point."
 msgstr ""
 "Δεν ήταν δυνατή η αποπροσάρτηση του προσωρινού σημείου επιθεώρησης του "
@@ -69,7 +69,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 417
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:425
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:427
 msgid "Could not unmount the temporary EFI inspection point."
 msgstr ""
 "Δεν ήταν δυνατή η αποπροσάρτηση του προσωρινού σημείου επιθεώρησης του EFI."
@@ -80,24 +80,24 @@ msgstr ""
 # line: 614
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 437
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:448
-#: usr/share/biglinux/grub-restore/gui/window.py:727
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:450
+#: usr/share/biglinux/grub-restore/gui/window.py:729
 msgid "Unknown disk"
 msgstr "Άγνωστος δίσκος"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 43
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:506
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:508
 #, python-format
 msgid "System detection failed: %s"
 msgstr "Η ανίχνευση συστήματος απέτυχε: %s"
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:539
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:541
 #, python-format
 msgid "The encrypted partition %s has no UUID."
 msgstr "Το κρυπτογραφημένο διαμέρισμα %s δεν έχει UUID."
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:550
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:552
 #, python-format
 msgid "The encrypted partition %(device)s could not be unlocked: %(reason)s"
 msgstr ""
@@ -106,25 +106,25 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 497
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:577
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:579
 msgid "Configured as /boot/efi in the selected system"
 msgstr "Ρυθμισμένο ως /boot/efi στο επιλεγμένο σύστημα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 500
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:580
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:582
 msgid "Same physical disk as the selected system"
 msgstr "Ίδιος φυσικός δίσκος με το επιλεγμένο σύστημα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 503
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:583
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:585
 msgid "Contains an existing EFI boot directory"
 msgstr "Περιέχει ήδη κατάλογο εκκίνησης EFI"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 505
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:585
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:587
 msgid "Valid EFI System Partition"
 msgstr "Έγκυρο διαμέρισμα συστήματος EFI"
 
@@ -132,8 +132,8 @@ msgstr "Έγκυρο διαμέρισμα συστήματος EFI"
 # restore/backend/system_interface.py, line: 520
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 526
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:600
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:606
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:602
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:608
 msgid "Unknown size"
 msgstr "Άγνωστο μέγεθος"
 
@@ -141,8 +141,8 @@ msgstr "Άγνωστο μέγεθος"
 # restore/backend/system_interface.py, line: 581
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 832
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:661
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:933
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:663
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:935
 msgid "No system was selected."
 msgstr "Δεν επιλέχθηκε σύστημα."
 
@@ -152,8 +152,8 @@ msgstr "Δεν επιλέχθηκε σύστημα."
 # line: 1110
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 605
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:685
-#: usr/share/biglinux/grub-restore/gui/window.py:1337
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:687
+#: usr/share/biglinux/grub-restore/gui/window.py:1345
 msgid "The selected root does not contain a recognizable Linux installation."
 msgstr ""
 "Το επιλεγμένο ριζικό διαμέρισμα δεν περιέχει αναγνωρίσιμη εγκατάσταση Linux."
@@ -164,20 +164,20 @@ msgstr ""
 # line: 1113
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 611
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:691
-#: usr/share/biglinux/grub-restore/gui/window.py:1340
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:693
+#: usr/share/biglinux/grub-restore/gui/window.py:1348
 msgid "The selected root filesystem has no UUID."
 msgstr "Το επιλεγμένο ριζικό σύστημα αρχείων δεν έχει UUID."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 619
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:699
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:701
 msgid "No root filesystem entry was found in /etc/fstab."
 msgstr "Δεν βρέθηκε καταχώριση ριζικού συστήματος αρχείων στο /etc/fstab."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 627
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:707
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:709
 msgid "The root entry in /etc/fstab points to a different or missing device."
 msgstr ""
 "Η καταχώριση της ρίζας στο /etc/fstab παραπέμπει σε διαφορετική συσκευή ή σε "
@@ -185,7 +185,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 635
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:715
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:717
 msgid ""
 "The root filesystem type in /etc/fstab does not match the detected system."
 msgstr ""
@@ -194,7 +194,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 647
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:727
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:729
 msgid "The root subvolume in /etc/fstab does not match the detected system."
 msgstr ""
 "Ο ριζικός υποτόμος στο /etc/fstab δεν αντιστοιχεί στο σύστημα που "
@@ -202,13 +202,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 671
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:751
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:753
 msgid "No bootable kernel image was found in /boot."
 msgstr "Δεν βρέθηκε εκκινήσιμη εικόνα πυρήνα στο /boot."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 677
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:757
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:759
 msgid "No initramfs image was found; the repair must regenerate it."
 msgstr ""
 "Δεν βρέθηκε εικόνα initramfs· η επισκευή πρέπει να τη δημιουργήσει ξανά."
@@ -219,8 +219,8 @@ msgstr ""
 # line: 1119
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 689
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:769
-#: usr/share/biglinux/grub-restore/gui/window.py:1346
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:771
+#: usr/share/biglinux/grub-restore/gui/window.py:1354
 msgid "No supported initramfs generator was found in the installed system."
 msgstr ""
 "Δεν βρέθηκε υποστηριζόμενο εργαλείο δημιουργίας initramfs στο εγκατεστημένο "
@@ -232,7 +232,7 @@ msgstr ""
 # line: 1122
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 704
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:784
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:786
 msgid "No mkinitcpio preset was found; no initramfs can be regenerated safely."
 msgstr ""
 "Δεν βρέθηκε προρρύθμιση mkinitcpio· δεν είναι δυνατή η ασφαλής αναδημιουργία "
@@ -240,13 +240,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 710
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:790
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:792
 msgid "The HOOKS array in /etc/mkinitcpio.conf could not be read."
 msgstr "Δεν ήταν δυνατή η ανάγνωση του πίνακα HOOKS στο /etc/mkinitcpio.conf."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 721
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:801
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:803
 msgid ""
 "The initramfs configuration is missing hooks required to find and mount the "
 "root filesystem."
@@ -256,20 +256,20 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 747
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:827
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:829
 msgid "The current GRUB configuration references a different root UUID."
 msgstr "Η τρέχουσα διαμόρφωση του GRUB παραπέμπει σε διαφορετικό UUID ρίζας."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 753
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:833
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:835
 msgid "The current GRUB configuration references a different Btrfs subvolume."
 msgstr ""
 "Η τρέχουσα διαμόρφωση του GRUB παραπέμπει σε διαφορετικό υποτόμο Btrfs."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 759
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:839
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:841
 msgid "No GRUB configuration file was found; the repair must create it."
 msgstr ""
 "Δεν βρέθηκε αρχείο διαμόρφωσης του GRUB· η επισκευή πρέπει να το "
@@ -277,13 +277,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 773
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:853
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:855
 msgid "Btrfs reports device errors. Back up important data before writing."
 msgstr ""
 "Το Btrfs αναφέρει σφάλματα συσκευής. Δημιουργήστε αντίγραφα ασφαλείας των "
 "σημαντικών δεδομένων πριν από την εγγραφή."
 
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:871
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:873
 #, python-format
 msgid ""
 "GRUB is also installed on %s. The computer starts from only one disk: if it "
@@ -296,28 +296,28 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 813
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:914
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:916
 #, python-format
 msgid "Invalid block device selected: %s"
 msgstr "Επιλέχθηκε μη έγκυρη συσκευή μπλοκ: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 815
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:916
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:918
 #, python-format
 msgid "Selected block device no longer exists: %s"
 msgstr "Η επιλεγμένη συσκευή μπλοκ δεν υπάρχει πλέον: %s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 861
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:962
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:964
 msgid "The selected partition is not a validated EFI System Partition."
 msgstr ""
 "Το επιλεγμένο διαμέρισμα δεν είναι επικυρωμένο διαμέρισμα συστήματος EFI."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 868
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:969
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:971
 msgid "The selected GPT disk has no BIOS boot partition."
 msgstr "Ο επιλεγμένος δίσκος GPT δεν έχει διαμέρισμα εκκίνησης BIOS."
 
@@ -327,20 +327,20 @@ msgstr "Ο επιλεγμένος δίσκος GPT δεν έχει διαμέρ�
 # line: 1183
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 874
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:975
-#: usr/share/biglinux/grub-restore/gui/window.py:1415
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:977
+#: usr/share/biglinux/grub-restore/gui/window.py:1423
 msgid "Invalid restore mode."
 msgstr "Μη έγκυρη λειτουργία επαναφοράς."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 876
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:977
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:979
 msgid "This GRUB restore backend currently supports x86-64 only."
 msgstr "Η υποδομή επαναφοράς του GRUB υποστηρίζει προς το παρόν μόνο x86-64."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 879
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:980
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:982
 msgid ""
 "Package repair is supported only for BigLinux, Arch Linux, and Manjaro "
 "systems."
@@ -350,7 +350,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/backend/system_interface.py, line: 138
-#: usr/share/biglinux/grub-restore/backend/system_interface.py:1003
+#: usr/share/biglinux/grub-restore/backend/system_interface.py:1005
 #, python-format
 msgid "Failed to execute restore: %s"
 msgstr "Αποτυχία εκτέλεσης επαναφοράς: %s"
@@ -373,31 +373,31 @@ msgstr "Ένα εργαλείο για την επαναφορά του φορτ
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 28
-#: usr/share/biglinux/grub-restore/gui/window.py:37
+#: usr/share/biglinux/grub-restore/gui/window.py:38
 msgid "Restore the installed system"
 msgstr "Επαναφορά του εγκατεστημένου συστήματος"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 53
-#: usr/share/biglinux/grub-restore/gui/window.py:98
+#: usr/share/biglinux/grub-restore/gui/window.py:99
 msgid "About"
 msgstr "Σχετικά"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 54
-#: usr/share/biglinux/grub-restore/gui/window.py:99
+#: usr/share/biglinux/grub-restore/gui/window.py:100
 msgid "Quit"
 msgstr "Έξοδος"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 130
-#: usr/share/biglinux/grub-restore/gui/window.py:137
+#: usr/share/biglinux/grub-restore/gui/window.py:138
 msgid "LIVE MODE"
 msgstr "ΖΩΝΤΑΝΗ ΛΕΙΤΟΥΡΓΙΑ"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 135
-#: usr/share/biglinux/grub-restore/gui/window.py:142
+#: usr/share/biglinux/grub-restore/gui/window.py:143
 msgid ""
 "Use this tool from a live system to restore the bootloader of an installed "
 "Linux system."
@@ -407,7 +407,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 145
-#: usr/share/biglinux/grub-restore/gui/window.py:152
+#: usr/share/biglinux/grub-restore/gui/window.py:153
 msgid ""
 "If the installed system starts correctly, do not continue: no boot repair is "
 "necessary."
@@ -417,14 +417,14 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 155
-#: usr/share/biglinux/grub-restore/gui/window.py:162
+#: usr/share/biglinux/grub-restore/gui/window.py:163
 msgid "Boot repair can also work with other Linux distributions."
 msgstr ""
 "Η επισκευή εκκίνησης μπορεί να λειτουργήσει και με άλλες διανομές Linux."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 98
-#: usr/share/biglinux/grub-restore/gui/window.py:170
+#: usr/share/biglinux/grub-restore/gui/window.py:171
 msgid "Start Detection"
 msgstr "Έναρξη ανίχνευσης"
 
@@ -432,40 +432,40 @@ msgstr "Έναρξη ανίχνευσης"
 # line: 109
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 139
-#: usr/share/biglinux/grub-restore/gui/window.py:183
-#: usr/share/biglinux/grub-restore/gui/window.py:558
+#: usr/share/biglinux/grub-restore/gui/window.py:184
+#: usr/share/biglinux/grub-restore/gui/window.py:560
 msgid "Detecting Systems"
 msgstr "Ανίχνευση συστημάτων"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 108
-#: usr/share/biglinux/grub-restore/gui/window.py:184
-#: usr/share/biglinux/grub-restore/gui/window.py:559
+#: usr/share/biglinux/grub-restore/gui/window.py:185
+#: usr/share/biglinux/grub-restore/gui/window.py:561
 msgid "Scanning your drives for Linux installations..."
 msgstr "Σάρωση των δίσκων σας για εγκαταστάσεις Linux..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 126
-#: usr/share/biglinux/grub-restore/gui/window.py:209
+#: usr/share/biglinux/grub-restore/gui/window.py:210
 msgid "1. Select Linux System to Restore"
 msgstr "1. Επιλέξτε το σύστημα Linux για επαναφορά"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 362
-#: usr/share/biglinux/grub-restore/gui/window.py:212
+#: usr/share/biglinux/grub-restore/gui/window.py:213
 msgid "2. Select Target EFI Partition"
 msgstr "2. Επιλέξτε διαμέρισμα EFI προορισμού"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 137
-#: usr/share/biglinux/grub-restore/gui/window.py:213
+#: usr/share/biglinux/grub-restore/gui/window.py:214
 msgid "2. Select Target Disk (MBR)"
 msgstr "2. Επιλέξτε δίσκο προορισμού (MBR)"
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 300
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 356
-#: usr/share/biglinux/grub-restore/gui/window.py:219
-#: usr/share/biglinux/grub-restore/gui/window.py:1111
+#: usr/share/biglinux/grub-restore/gui/window.py:220
+#: usr/share/biglinux/grub-restore/gui/window.py:1119
 msgid "Continue"
 msgstr "Συνέχεια"
 
@@ -473,13 +473,13 @@ msgstr "Συνέχεια"
 # line: 247
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 537
-#: usr/share/biglinux/grub-restore/gui/window.py:236
-#: usr/share/biglinux/grub-restore/gui/window.py:445
-#: usr/share/biglinux/grub-restore/gui/window.py:1567
+#: usr/share/biglinux/grub-restore/gui/window.py:237
+#: usr/share/biglinux/grub-restore/gui/window.py:447
+#: usr/share/biglinux/grub-restore/gui/window.py:1574
 msgid "Go Back"
 msgstr "Πίσω"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:278
+#: usr/share/biglinux/grub-restore/gui/window.py:279
 msgid ""
 "After an update that left the system without starting, use 'Recover After an "
 "Update'. Otherwise start with 'Diagnose and Repair Boot'."
@@ -494,48 +494,51 @@ msgstr ""
 # line: 415
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 77
-#: usr/share/biglinux/grub-restore/gui/window.py:285
+#: usr/share/biglinux/grub-restore/gui/window.py:286
 msgid "Restore Methods"
 msgstr "Μέθοδοι επαναφοράς"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 175
-#: usr/share/biglinux/grub-restore/gui/window.py:286
+#: usr/share/biglinux/grub-restore/gui/window.py:287
 msgid "Interactive Tools"
 msgstr "Διαδραστικά εργαλεία"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 181
-#: usr/share/biglinux/grub-restore/gui/window.py:288
+#: usr/share/biglinux/grub-restore/gui/window.py:289
 msgid "Configuration Summary"
 msgstr "Περίληψη ρυθμίσεων"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 288
-#: usr/share/biglinux/grub-restore/gui/window.py:296
+#: usr/share/biglinux/grub-restore/gui/window.py:297
 msgid "Change Selection"
 msgstr "Αλλαγή επιλογής"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:308
+#: usr/share/biglinux/grub-restore/gui/window.py:309
 msgid "Recover After an Update"
 msgstr "Ανάκτηση μετά από ενημέρωση"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:310
-#: usr/share/biglinux/grub-restore/gui/window.py:971
+#: usr/share/biglinux/grub-restore/gui/window.py:311
+#: usr/share/biglinux/grub-restore/gui/window.py:973
 msgid ""
 "Requires internet. Updates the system, moves the login screen to Plasma "
 "Login, picks a video driver that works, and restores GRUB."
 msgstr ""
+"Απαιτεί διαδίκτυο. Ενημερώνει το σύστημα, αλλάζει την οθόνη σύνδεσης σε "
+"Plasma Login, επιλέγει πρόγραμμα οδήγησης βίντεο που λειτουργεί και "
+"επαναφέρει το GRUB."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 300
-#: usr/share/biglinux/grub-restore/gui/window.py:317
+#: usr/share/biglinux/grub-restore/gui/window.py:318
 msgid "Diagnose and Repair Boot"
 msgstr "Διάγνωση και επισκευή εκκίνησης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 302
-#: usr/share/biglinux/grub-restore/gui/window.py:319
+#: usr/share/biglinux/grub-restore/gui/window.py:320
 msgid ""
 "Checks the root filesystem, rebuilds initramfs, reinstalls GRUB, and "
 "validates the result."
@@ -549,7 +552,7 @@ msgstr ""
 # line: 433
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 132
-#: usr/share/biglinux/grub-restore/gui/window.py:326
+#: usr/share/biglinux/grub-restore/gui/window.py:327
 msgid "Intermediate Restore"
 msgstr "Ενδιάμεση επαναφορά"
 
@@ -557,8 +560,8 @@ msgstr "Ενδιάμεση επαναφορά"
 # line: 310
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 842
-#: usr/share/biglinux/grub-restore/gui/window.py:327
-#: usr/share/biglinux/grub-restore/gui/window.py:962
+#: usr/share/biglinux/grub-restore/gui/window.py:328
+#: usr/share/biglinux/grub-restore/gui/window.py:964
 msgid "Requires internet. Reinstalls the GRUB package and regenerates configs."
 msgstr ""
 "Απαιτεί σύνδεση στο διαδίκτυο. Επανεγκαθιστά το πακέτο GRUB και "
@@ -570,7 +573,7 @@ msgstr ""
 # line: 448
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 151
-#: usr/share/biglinux/grub-restore/gui/window.py:333
+#: usr/share/biglinux/grub-restore/gui/window.py:334
 msgid "Complete Restore"
 msgstr "Πλήρης επαναφορά"
 
@@ -578,8 +581,8 @@ msgstr "Πλήρης επαναφορά"
 # line: 318
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 846
-#: usr/share/biglinux/grub-restore/gui/window.py:335
-#: usr/share/biglinux/grub-restore/gui/window.py:966
+#: usr/share/biglinux/grub-restore/gui/window.py:336
+#: usr/share/biglinux/grub-restore/gui/window.py:968
 msgid ""
 "Requires internet. Updates the system and restores GRUB without replacing "
 "the installed kernel."
@@ -593,7 +596,7 @@ msgstr ""
 # line: 469
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 173
-#: usr/share/biglinux/grub-restore/gui/window.py:342
+#: usr/share/biglinux/grub-restore/gui/window.py:343
 msgid "Interactive Terminal"
 msgstr "Διαδραστικό τερματικό"
 
@@ -603,7 +606,7 @@ msgstr "Διαδραστικό τερματικό"
 # line: 470
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 174
-#: usr/share/biglinux/grub-restore/gui/window.py:343
+#: usr/share/biglinux/grub-restore/gui/window.py:344
 msgid "Opens a terminal inside the selected system."
 msgstr "Ανοίγει ένα τερματικό μέσα στο επιλεγμένο σύστημα."
 
@@ -613,7 +616,7 @@ msgstr "Ανοίγει ένα τερματικό μέσα στο επιλεγμ�
 # line: 483
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 187
-#: usr/share/biglinux/grub-restore/gui/window.py:349
+#: usr/share/biglinux/grub-restore/gui/window.py:350
 msgid "Control Center"
 msgstr "Κέντρο ελέγχου"
 
@@ -623,7 +626,7 @@ msgstr "Κέντρο ελέγχου"
 # line: 484
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 188
-#: usr/share/biglinux/grub-restore/gui/window.py:350
+#: usr/share/biglinux/grub-restore/gui/window.py:351
 msgid "Opens the control center inside the selected system."
 msgstr "Ανοίγει το κέντρο ελέγχου μέσα στο επιλεγμένο σύστημα."
 
@@ -633,11 +636,11 @@ msgstr "Ανοίγει το κέντρο ελέγχου μέσα στο επιλ
 # line: 497
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 201
-#: usr/share/biglinux/grub-restore/gui/window.py:356
+#: usr/share/biglinux/grub-restore/gui/window.py:357
 msgid "Package Manager"
 msgstr "Διαχειριστής πακέτων"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:358
+#: usr/share/biglinux/grub-restore/gui/window.py:359
 #, python-format
 msgid ""
 "Opens Pamac on this live system. To manage the installed one, choose '%s' in "
@@ -662,19 +665,19 @@ msgstr ""
 # restore/gui/widgets/restore_options.py, line: 159
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 353
-#: usr/share/biglinux/grub-restore/gui/window.py:372
+#: usr/share/biglinux/grub-restore/gui/window.py:373
 msgid "Execute"
 msgstr "Εκτέλεση"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 223
-#: usr/share/biglinux/grub-restore/gui/window.py:415
+#: usr/share/biglinux/grub-restore/gui/window.py:417
 msgid "VTE terminal widget not available."
 msgstr "Το γραφικό στοιχείο τερματικού VTE δεν είναι διαθέσιμο."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:426
+#: usr/share/biglinux/grub-restore/gui/window.py:428
 msgid "Close Terminal"
 msgstr "Κλείσιμο τερματικού"
 
@@ -688,19 +691,19 @@ msgstr "Κλείσιμο τερματικού"
 # restore/gui/widgets/restore_options.py, line: 462
 # File: biglinux-grub-restore/usr/share/biglinux/grub-
 # restore/gui/widgets/restore_options.py, line: 474
-#: usr/share/biglinux/grub-restore/gui/window.py:447
+#: usr/share/biglinux/grub-restore/gui/window.py:449
 msgid "Close"
 msgstr "Κλείσιμο"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 440
-#: usr/share/biglinux/grub-restore/gui/window.py:461
+#: usr/share/biglinux/grub-restore/gui/window.py:463
 msgid "Copy Log"
 msgstr "Αντιγραφή αρχείου καταγραφής"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 442
-#: usr/share/biglinux/grub-restore/gui/window.py:463
+#: usr/share/biglinux/grub-restore/gui/window.py:465
 msgid "Save Log"
 msgstr "Αποθήκευση αρχείου καταγραφής"
 
@@ -710,55 +713,55 @@ msgstr "Αποθήκευση αρχείου καταγραφής"
 # line: 926
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 955
-#: usr/share/biglinux/grub-restore/gui/window.py:466
-#: usr/share/biglinux/grub-restore/gui/window.py:1057
-#: usr/share/biglinux/grub-restore/gui/window.py:1110
+#: usr/share/biglinux/grub-restore/gui/window.py:468
+#: usr/share/biglinux/grub-restore/gui/window.py:1059
+#: usr/share/biglinux/grub-restore/gui/window.py:1118
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:482
+#: usr/share/biglinux/grub-restore/gui/window.py:484
 msgid "Steps that could not be done before the error:"
-msgstr ""
+msgstr "Βήματα που δεν ήταν δυνατό να γίνουν πριν από το σφάλμα:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 235
-#: usr/share/biglinux/grub-restore/gui/window.py:484
+#: usr/share/biglinux/grub-restore/gui/window.py:486
 msgid "Operation Failed!"
 msgstr "Η ενέργεια απέτυχε!"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:487
-msgid "Recovery Completed with Warnings"
-msgstr ""
-
 #: usr/share/biglinux/grub-restore/gui/window.py:489
+msgid "Recovery Completed with Warnings"
+msgstr "Η ανάκτηση ολοκληρώθηκε με προειδοποιήσεις"
+
+#: usr/share/biglinux/grub-restore/gui/window.py:491
 msgid "GRUB was restored, but some steps could not be done:"
-msgstr ""
+msgstr "Το GRUB επαναφέρθηκε, αλλά ορισμένα βήματα δεν ήταν δυνατό να γίνουν:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 459
-#: usr/share/biglinux/grub-restore/gui/window.py:493
+#: usr/share/biglinux/grub-restore/gui/window.py:495
 msgid "Boot Repair Completed"
 msgstr "Η επισκευή εκκίνησης ολοκληρώθηκε"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:494
+#: usr/share/biglinux/grub-restore/gui/window.py:496
 msgid "Intermediate Restore Completed"
 msgstr "Η ενδιάμεση επαναφορά ολοκληρώθηκε"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 236
-#: usr/share/biglinux/grub-restore/gui/window.py:495
+#: usr/share/biglinux/grub-restore/gui/window.py:497
 msgid "Complete Restore Completed"
 msgstr "Η πλήρης επαναφορά ολοκληρώθηκε"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:496
+#: usr/share/biglinux/grub-restore/gui/window.py:498
 msgid "System Recovered"
-msgstr ""
+msgstr "Το σύστημα ανακτήθηκε"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 465
-#: usr/share/biglinux/grub-restore/gui/window.py:500
+#: usr/share/biglinux/grub-restore/gui/window.py:502
 msgid ""
 "The root configuration, initramfs, and GRUB boot files were validated. You "
 "can now restart your computer."
@@ -768,31 +771,34 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 239
-#: usr/share/biglinux/grub-restore/gui/window.py:502
+#: usr/share/biglinux/grub-restore/gui/window.py:504
 msgid "The GRUB package was reinstalled and configurations were regenerated."
 msgstr "Το πακέτο GRUB επανεγκαταστάθηκε και οι ρυθμίσεις αναδημιουργήθηκαν."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 468
-#: usr/share/biglinux/grub-restore/gui/window.py:503
+#: usr/share/biglinux/grub-restore/gui/window.py:505
 msgid "The system was updated and GRUB was restored."
 msgstr "Το σύστημα ενημερώθηκε και το GRUB επαναφέρθηκε."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:505
+#: usr/share/biglinux/grub-restore/gui/window.py:507
 msgid ""
 "The system was updated, its login screen and video driver were checked, and "
 "GRUB was restored. You can now restart your computer."
 msgstr ""
+"Το σύστημα ενημερώθηκε, η οθόνη σύνδεσης και το πρόγραμμα οδήγησης βίντεο "
+"ελέγχθηκαν και το GRUB επαναφέρθηκε. Μπορείτε τώρα να επανεκκινήσετε τον "
+"υπολογιστή σας."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:509
+#: usr/share/biglinux/grub-restore/gui/window.py:511
 msgid "Operation Completed Successfully!"
 msgstr "Η ενέργεια ολοκληρώθηκε με επιτυχία!"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 242
-#: usr/share/biglinux/grub-restore/gui/window.py:511
+#: usr/share/biglinux/grub-restore/gui/window.py:513
 msgid "You can now close this tool and restart your computer."
 msgstr ""
 "Μπορείτε τώρα να κλείσετε αυτό το εργαλείο και να επανεκκινήσετε τον "
@@ -800,23 +806,23 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 259
-#: usr/share/biglinux/grub-restore/gui/window.py:519
+#: usr/share/biglinux/grub-restore/gui/window.py:521
 msgid "Copy"
 msgstr "Αντιγραφή"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 260
-#: usr/share/biglinux/grub-restore/gui/window.py:520
+#: usr/share/biglinux/grub-restore/gui/window.py:522
 msgid "Paste"
 msgstr "Επικόλληση"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 208
-#: usr/share/biglinux/grub-restore/gui/window.py:568
+#: usr/share/biglinux/grub-restore/gui/window.py:570
 msgid "Detection Failed"
 msgstr "Αποτυχία ανίχνευσης"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:583
+#: usr/share/biglinux/grub-restore/gui/window.py:585
 #, python-format
 msgid ""
 "%(device)s (%(size)s) is encrypted. Enter its passphrase so the system "
@@ -826,31 +832,31 @@ msgstr ""
 "πρόσβασής του, ώστε να εντοπιστεί και να επισκευαστεί το σύστημα που είναι "
 "εγκατεστημένο σε αυτό."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:591
+#: usr/share/biglinux/grub-restore/gui/window.py:593
 msgid "Unlock the Encrypted Partition"
 msgstr "Ξεκλείδωμα του κρυπτογραφημένου διαμερίσματος"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:592
+#: usr/share/biglinux/grub-restore/gui/window.py:594
 msgid "Passphrase"
 msgstr "Φράση πρόσβασης"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:598
+#: usr/share/biglinux/grub-restore/gui/window.py:600
 msgid "Skip"
 msgstr "Παράλειψη"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:599
+#: usr/share/biglinux/grub-restore/gui/window.py:601
 msgid "Unlock"
 msgstr "Ξεκλείδωμα"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:620
+#: usr/share/biglinux/grub-restore/gui/window.py:622
 msgid "Unlocking the Encrypted Partition"
 msgstr "Γίνεται ξεκλείδωμα του κρυπτογραφημένου διαμερίσματος"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:630
+#: usr/share/biglinux/grub-restore/gui/window.py:632
 msgid "Unlock Failed"
 msgstr "Αποτυχία ξεκλειδώματος"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:636
+#: usr/share/biglinux/grub-restore/gui/window.py:638
 msgid ""
 "The passphrase was not accepted. Check the keyboard layout and try again."
 msgstr ""
@@ -859,38 +865,38 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 226
-#: usr/share/biglinux/grub-restore/gui/window.py:662
+#: usr/share/biglinux/grub-restore/gui/window.py:664
 msgid "No Systems Found"
 msgstr "Δεν βρέθηκαν συστήματα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 303
-#: usr/share/biglinux/grub-restore/gui/window.py:662
+#: usr/share/biglinux/grub-restore/gui/window.py:664
 msgid "No Linux installations could be detected on your drives."
 msgstr "Δεν ανιχνεύθηκαν εγκαταστάσεις Linux στους δίσκους σας."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "Partition:"
 msgstr "Διαμέρισμα:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "FS:"
 msgstr "Σύστημα αρχείων:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 615
-#: usr/share/biglinux/grub-restore/gui/window.py:671
-#: usr/share/biglinux/grub-restore/gui/window.py:728
+#: usr/share/biglinux/grub-restore/gui/window.py:673
+#: usr/share/biglinux/grub-restore/gui/window.py:730
 msgid "N/A"
 msgstr "Μ/Δ"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:671
+#: usr/share/biglinux/grub-restore/gui/window.py:673
 msgid "UUID:"
 msgstr "UUID:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 597
-#: usr/share/biglinux/grub-restore/gui/window.py:710
+#: usr/share/biglinux/grub-restore/gui/window.py:712
 msgid ""
 "Only validated EFI System Partitions are shown. The best match is selected "
 "automatically when confidence is high."
@@ -900,7 +906,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 608
-#: usr/share/biglinux/grub-restore/gui/window.py:721
+#: usr/share/biglinux/grub-restore/gui/window.py:723
 msgid ""
 "No validated EFI System Partition was found. Reboot the live system in the "
 "firmware mode used by the installed system, or verify the disk partition "
@@ -912,21 +918,21 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 612
-#: usr/share/biglinux/grub-restore/gui/window.py:725
+#: usr/share/biglinux/grub-restore/gui/window.py:727
 #, python-format
 msgid "%(size)s • %(model)s • disk %(disk)s"
 msgstr "%(size)s • %(model)s • δίσκος %(disk)s"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 620
-#: usr/share/biglinux/grub-restore/gui/window.py:733
-#: usr/share/biglinux/grub-restore/gui/window.py:776
+#: usr/share/biglinux/grub-restore/gui/window.py:735
+#: usr/share/biglinux/grub-restore/gui/window.py:778
 msgid "Recommended"
 msgstr "Προτεινόμενο"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 643
-#: usr/share/biglinux/grub-restore/gui/window.py:756
+#: usr/share/biglinux/grub-restore/gui/window.py:758
 msgid ""
 "Legacy mode writes GRUB to a whole disk. Verify the model and size before "
 "continuing."
@@ -934,117 +940,117 @@ msgstr ""
 "Η λειτουργία Legacy εγγράφει το GRUB σε ολόκληρο δίσκο. Ελέγξτε το μοντέλο "
 "και το μέγεθος πριν συνεχίσετε."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:765
+#: usr/share/biglinux/grub-restore/gui/window.py:767
 msgid "Model:"
 msgstr "Μοντέλο:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:765
+#: usr/share/biglinux/grub-restore/gui/window.py:767
 msgid "Partition Table:"
 msgstr "Πίνακας διαμερισμάτων:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:771
+#: usr/share/biglinux/grub-restore/gui/window.py:773
 msgid "Has GRUB"
 msgstr "Έχει GRUB"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:772
+#: usr/share/biglinux/grub-restore/gui/window.py:774
 msgid "GRUB is already installed on this disk."
 msgstr "Το GRUB είναι ήδη εγκατεστημένο σε αυτόν τον δίσκο."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:778
+#: usr/share/biglinux/grub-restore/gui/window.py:780
 msgid "This disk holds the system's /boot."
 msgstr "Αυτός ο δίσκος περιέχει το /boot του συστήματος."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 712
-#: usr/share/biglinux/grub-restore/gui/window.py:840
+#: usr/share/biglinux/grub-restore/gui/window.py:842
 msgid "Verifying Selection"
 msgstr "Επαλήθευση επιλογής"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 714
-#: usr/share/biglinux/grub-restore/gui/window.py:842
+#: usr/share/biglinux/grub-restore/gui/window.py:844
 msgid "Mounting the selected system safely for verification..."
 msgstr "Ασφαλής προσάρτηση του επιλεγμένου συστήματος για επαλήθευση..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:855
+#: usr/share/biglinux/grub-restore/gui/window.py:857
 msgid "Failed to mount the selected system for verification:"
 msgstr "Αποτυχία προσάρτησης του επιλεγμένου συστήματος για επαλήθευση:"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:896
+#: usr/share/biglinux/grub-restore/gui/window.py:898
 msgid "Mount Failed"
 msgstr "Αποτυχία προσάρτησης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 490
-#: usr/share/biglinux/grub-restore/gui/window.py:916
+#: usr/share/biglinux/grub-restore/gui/window.py:918
 msgid "Live Boot Mode"
 msgstr "Λειτουργία εκκίνησης ζωντανού συστήματος"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Secure Boot"
 msgstr "Secure Boot"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Enabled"
 msgstr "Ενεργό"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 793
-#: usr/share/biglinux/grub-restore/gui/window.py:917
+#: usr/share/biglinux/grub-restore/gui/window.py:919
 msgid "Disabled"
 msgstr "Ανενεργό"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 451
-#: usr/share/biglinux/grub-restore/gui/window.py:918
+#: usr/share/biglinux/grub-restore/gui/window.py:920
 msgid "Selected System"
 msgstr "Επιλεγμένο σύστημα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:920
+#: usr/share/biglinux/grub-restore/gui/window.py:922
 msgid "Selected Partition"
 msgstr "Επιλεγμένο διαμέρισμα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 453
-#: usr/share/biglinux/grub-restore/gui/window.py:923
+#: usr/share/biglinux/grub-restore/gui/window.py:925
 msgid "Partition UUID"
 msgstr "UUID διαμερίσματος"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 804
-#: usr/share/biglinux/grub-restore/gui/window.py:928
+#: usr/share/biglinux/grub-restore/gui/window.py:930
 msgid "Ready for repair"
 msgstr "Έτοιμο για επισκευή"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 805
-#: usr/share/biglinux/grub-restore/gui/window.py:929
+#: usr/share/biglinux/grub-restore/gui/window.py:931
 msgid "Boot issues detected; repair is recommended"
 msgstr "Εντοπίστηκαν προβλήματα εκκίνησης· συνιστάται επισκευή"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 806
-#: usr/share/biglinux/grub-restore/gui/window.py:930
+#: usr/share/biglinux/grub-restore/gui/window.py:932
 msgid "Root configuration repair requires confirmation"
 msgstr "Η επισκευή της διαμόρφωσης της ρίζας απαιτεί επιβεβαίωση"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 807
-#: usr/share/biglinux/grub-restore/gui/window.py:931
+#: usr/share/biglinux/grub-restore/gui/window.py:933
 msgid "Repair blocked; review the detected errors"
 msgstr "Η επισκευή αποκλείστηκε· ελέγξτε τα σφάλματα που εντοπίστηκαν"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 808
-#: usr/share/biglinux/grub-restore/gui/window.py:932
+#: usr/share/biglinux/grub-restore/gui/window.py:934
 msgid "Unknown status"
 msgstr "Άγνωστη κατάσταση"
 
@@ -1052,64 +1058,64 @@ msgstr "Άγνωστη κατάσταση"
 # line: 809
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 880
-#: usr/share/biglinux/grub-restore/gui/window.py:933
-#: usr/share/biglinux/grub-restore/gui/window.py:1008
+#: usr/share/biglinux/grub-restore/gui/window.py:935
+#: usr/share/biglinux/grub-restore/gui/window.py:1010
 msgid "Boot Check"
 msgstr "Έλεγχος εκκίνησης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 811
-#: usr/share/biglinux/grub-restore/gui/window.py:935
+#: usr/share/biglinux/grub-restore/gui/window.py:937
 msgid "Detected Root Subvolume"
 msgstr "Ριζικός υποτόμος που ανιχνεύθηκε"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 813
-#: usr/share/biglinux/grub-restore/gui/window.py:937
+#: usr/share/biglinux/grub-restore/gui/window.py:939
 msgid "Configured Root"
 msgstr "Ρυθμισμένη ρίζα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 457
-#: usr/share/biglinux/grub-restore/gui/window.py:940
+#: usr/share/biglinux/grub-restore/gui/window.py:942
 msgid "Target (EFI Restore)"
 msgstr "Προορισμός (επαναφορά EFI)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 460
-#: usr/share/biglinux/grub-restore/gui/window.py:943
+#: usr/share/biglinux/grub-restore/gui/window.py:945
 msgid "Target (Legacy Restore)"
 msgstr "Προορισμός (επαναφορά Legacy)"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 461
-#: usr/share/biglinux/grub-restore/gui/window.py:946
+#: usr/share/biglinux/grub-restore/gui/window.py:948
 msgid "Disk Details"
 msgstr "Λεπτομέρειες δίσκου"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 855
-#: usr/share/biglinux/grub-restore/gui/window.py:980
+#: usr/share/biglinux/grub-restore/gui/window.py:982
 msgid "Package repair is available only for BigLinux, Arch Linux, and Manjaro."
 msgstr ""
 "Η επισκευή πακέτων είναι διαθέσιμη μόνο για BigLinux, Arch Linux και Manjaro."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 858
-#: usr/share/biglinux/grub-restore/gui/window.py:983
-#: usr/share/biglinux/grub-restore/gui/window.py:986
+#: usr/share/biglinux/grub-restore/gui/window.py:985
+#: usr/share/biglinux/grub-restore/gui/window.py:988
 msgid "Complete system update is unavailable for this distribution."
 msgstr "Η πλήρης ενημέρωση συστήματος δεν είναι διαθέσιμη για αυτή τη διανομή."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 863
-#: usr/share/biglinux/grub-restore/gui/window.py:991
+#: usr/share/biglinux/grub-restore/gui/window.py:993
 msgid "Secure Boot Is Enabled"
 msgstr "Το Secure Boot είναι ενεργό"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 865
-#: usr/share/biglinux/grub-restore/gui/window.py:993
+#: usr/share/biglinux/grub-restore/gui/window.py:995
 msgid ""
 "GRUB files can be restored, but the firmware may reject an unsigned "
 "bootloader. Verify the distribution's Secure Boot support before restarting."
@@ -1119,39 +1125,40 @@ msgstr ""
 "Secure Boot της διανομής πριν από την επανεκκίνηση."
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 475
-#: usr/share/biglinux/grub-restore/gui/window.py:996
-#: usr/share/biglinux/grub-restore/gui/window.py:1011
-#: usr/share/biglinux/grub-restore/gui/window.py:1027
+#: usr/share/biglinux/grub-restore/gui/window.py:998
+#: usr/share/biglinux/grub-restore/gui/window.py:1013
+#: usr/share/biglinux/grub-restore/gui/window.py:1029
+#: usr/share/biglinux/grub-restore/gui/window.py:1086
 msgid "OK"
 msgstr "Εντάξει"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 873
-#: usr/share/biglinux/grub-restore/gui/window.py:1001
+#: usr/share/biglinux/grub-restore/gui/window.py:1003
 msgid "Boot Repair Is Blocked"
 msgstr "Η επισκευή εκκίνησης έχει αποκλειστεί"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 874
-#: usr/share/biglinux/grub-restore/gui/window.py:1002
+#: usr/share/biglinux/grub-restore/gui/window.py:1004
 msgid "Root Configuration Problem Detected"
 msgstr "Εντοπίστηκε πρόβλημα στη διαμόρφωση της ρίζας"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 875
-#: usr/share/biglinux/grub-restore/gui/window.py:1003
+#: usr/share/biglinux/grub-restore/gui/window.py:1005
 msgid "Boot Problems Detected"
 msgstr "Εντοπίστηκαν προβλήματα εκκίνησης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 472
-#: usr/share/biglinux/grub-restore/gui/window.py:1022
+#: usr/share/biglinux/grub-restore/gui/window.py:1024
 msgid "No Internet Connection Detected"
 msgstr "Δεν ανιχνεύθηκε σύνδεση στο διαδίκτυο"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 473
-#: usr/share/biglinux/grub-restore/gui/window.py:1024
+#: usr/share/biglinux/grub-restore/gui/window.py:1026
 msgid ""
 "Intermediate and Complete restore options require an internet connection to "
 "download packages. These options may fail if your computer is offline."
@@ -1162,7 +1169,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 917
-#: usr/share/biglinux/grub-restore/gui/window.py:1048
+#: usr/share/biglinux/grub-restore/gui/window.py:1050
 msgid ""
 "Backups will be created before correcting the root or initramfs "
 "configuration."
@@ -1172,23 +1179,23 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 923
-#: usr/share/biglinux/grub-restore/gui/window.py:1054
+#: usr/share/biglinux/grub-restore/gui/window.py:1056
 msgid "Confirm Boot Configuration Repair"
 msgstr "Επιβεβαίωση επισκευής της διαμόρφωσης εκκίνησης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 927
-#: usr/share/biglinux/grub-restore/gui/window.py:1058
+#: usr/share/biglinux/grub-restore/gui/window.py:1060
 msgid "Repair and Continue"
 msgstr "Επισκευή και συνέχεια"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1080
+#: usr/share/biglinux/grub-restore/gui/window.py:1085
 msgid "Could Not Open Pamac"
 msgstr "Δεν ήταν δυνατό το άνοιγμα του Pamac"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 952
-#: usr/share/biglinux/grub-restore/gui/window.py:1085
+#: usr/share/biglinux/grub-restore/gui/window.py:1093
 msgid ""
 "This operation changes packages in the installed system. Keep the computer "
 "connected to power and do not close the application."
@@ -1196,33 +1203,38 @@ msgstr ""
 "Αυτή η ενέργεια αλλάζει πακέτα στο εγκατεστημένο σύστημα. Κρατήστε τον "
 "υπολογιστή συνδεδεμένο στο ρεύμα και μην κλείσετε την εφαρμογή."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1089
+#: usr/share/biglinux/grub-restore/gui/window.py:1097
 msgid "This will:"
-msgstr ""
+msgstr "Αυτή η ενέργεια θα:"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1091
+#: usr/share/biglinux/grub-restore/gui/window.py:1099
 msgid "update every package of the installed system;"
-msgstr ""
+msgstr "ενημερώσει όλα τα πακέτα του εγκατεστημένου συστήματος·"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1094
+#: usr/share/biglinux/grub-restore/gui/window.py:1102
 msgid ""
 "replace SDDM with Plasma Login and the BigLinux theme, if SDDM is the login "
 "screen;"
 msgstr ""
+"αντικαταστήσει το SDDM με το Plasma Login και το θέμα του BigLinux, αν το "
+"SDDM είναι η οθόνη σύνδεσης·"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1098
+#: usr/share/biglinux/grub-restore/gui/window.py:1106
 msgid ""
 "install the video driver this hardware can use, such as nouveau for NVIDIA "
 "cards too old for the current driver;"
 msgstr ""
+"εγκαταστήσει το πρόγραμμα οδήγησης βίντεο που μπορεί να χρησιμοποιήσει αυτό "
+"το υλικό, όπως το nouveau για κάρτες NVIDIA πολύ παλιές για το τρέχον "
+"πρόγραμμα οδήγησης·"
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1101
+#: usr/share/biglinux/grub-restore/gui/window.py:1109
 msgid "reinstall GRUB in the boot partition and in the system."
-msgstr ""
+msgstr "επανεγκαταστήσει το GRUB στο διαμέρισμα εκκίνησης και στο σύστημα."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 950
-#: usr/share/biglinux/grub-restore/gui/window.py:1107
+#: usr/share/biglinux/grub-restore/gui/window.py:1115
 msgid "Confirm Package Repair"
 msgstr "Επιβεβαίωση επισκευής πακέτων"
 
@@ -1234,25 +1246,25 @@ msgstr "Επιβεβαίωση επισκευής πακέτων"
 #
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 452
-#: usr/share/biglinux/grub-restore/gui/window.py:1149
+#: usr/share/biglinux/grub-restore/gui/window.py:1157
 msgid "Restore in Progress..."
 msgstr "Επαναφορά σε εξέλιξη..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 455
-#: usr/share/biglinux/grub-restore/gui/window.py:1157
+#: usr/share/biglinux/grub-restore/gui/window.py:1165
 msgid "Preparing Interactive Session..."
 msgstr "Προετοιμασία διαδραστικής συνεδρίας..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1014
-#: usr/share/biglinux/grub-restore/gui/window.py:1170
+#: usr/share/biglinux/grub-restore/gui/window.py:1178
 msgid "Cancelling and cleaning up..."
 msgstr "Ακύρωση και εκκαθάριση..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1025
-#: usr/share/biglinux/grub-restore/gui/window.py:1181
+#: usr/share/biglinux/grub-restore/gui/window.py:1189
 msgid "Save Restore Log"
 msgstr "Αποθήκευση αρχείου καταγραφής επαναφοράς"
 
@@ -1260,45 +1272,45 @@ msgstr "Αποθήκευση αρχείου καταγραφής επαναφο�
 # line: 1048
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1050
-#: usr/share/biglinux/grub-restore/gui/window.py:1203
-#: usr/share/biglinux/grub-restore/gui/window.py:1205
+#: usr/share/biglinux/grub-restore/gui/window.py:1211
+#: usr/share/biglinux/grub-restore/gui/window.py:1213
 msgid "Could Not Save Log"
 msgstr "Δεν ήταν δυνατή η αποθήκευση του αρχείου καταγραφής"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1078
-#: usr/share/biglinux/grub-restore/gui/window.py:1240
+#: usr/share/biglinux/grub-restore/gui/window.py:1248
 #, python-format
 msgid "Restore process exited with code %d."
 msgstr "Η διεργασία επαναφοράς τερματίστηκε με κωδικό %d."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1087
-#: usr/share/biglinux/grub-restore/gui/window.py:1278
+#: usr/share/biglinux/grub-restore/gui/window.py:1286
 msgid "Preparing mount points..."
 msgstr "Προετοιμασία σημείων προσάρτησης..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1088
-#: usr/share/biglinux/grub-restore/gui/window.py:1279
+#: usr/share/biglinux/grub-restore/gui/window.py:1287
 msgid "Preparing the package database..."
 msgstr "Προετοιμασία της βάσης δεδομένων πακέτων..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1089
-#: usr/share/biglinux/grub-restore/gui/window.py:1280
+#: usr/share/biglinux/grub-restore/gui/window.py:1288
 msgid "Refreshing package signing keys..."
 msgstr "Ανανέωση κλειδιών υπογραφής πακέτων..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1090
-#: usr/share/biglinux/grub-restore/gui/window.py:1281
+#: usr/share/biglinux/grub-restore/gui/window.py:1289
 msgid "Updating the installed system..."
 msgstr "Ενημέρωση του εγκατεστημένου συστήματος..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1091
-#: usr/share/biglinux/grub-restore/gui/window.py:1282
+#: usr/share/biglinux/grub-restore/gui/window.py:1290
 msgid "Reinstalling the GRUB package..."
 msgstr "Επανεγκατάσταση του πακέτου GRUB..."
 
@@ -1307,37 +1319,37 @@ msgstr "Επανεγκατάσταση του πακέτου GRUB..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1092
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 23
-#: usr/share/biglinux/grub-restore/gui/window.py:1283
+#: usr/share/biglinux/grub-restore/gui/window.py:1291
 msgid "Installing GRUB for EFI..."
 msgstr "Εγκατάσταση του GRUB για EFI..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1093
-#: usr/share/biglinux/grub-restore/gui/window.py:1284
+#: usr/share/biglinux/grub-restore/gui/window.py:1292
 msgid "Installing GRUB in Legacy mode..."
 msgstr "Εγκατάσταση του GRUB σε λειτουργία Legacy..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1094
-#: usr/share/biglinux/grub-restore/gui/window.py:1285
+#: usr/share/biglinux/grub-restore/gui/window.py:1293
 msgid "Regenerating initramfs..."
 msgstr "Αναδημιουργία του initramfs..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1095
-#: usr/share/biglinux/grub-restore/gui/window.py:1286
+#: usr/share/biglinux/grub-restore/gui/window.py:1294
 msgid "Generating the GRUB configuration..."
 msgstr "Δημιουργία της διαμόρφωσης του GRUB..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1097
-#: usr/share/biglinux/grub-restore/gui/window.py:1288
+#: usr/share/biglinux/grub-restore/gui/window.py:1296
 msgid "Repairing the root filesystem configuration..."
 msgstr "Επισκευή της διαμόρφωσης του ριζικού συστήματος αρχείων..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1099
-#: usr/share/biglinux/grub-restore/gui/window.py:1290
+#: usr/share/biglinux/grub-restore/gui/window.py:1298
 msgid "Repairing the initramfs configuration..."
 msgstr "Επισκευή της διαμόρφωσης του initramfs..."
 
@@ -1346,78 +1358,94 @@ msgstr "Επισκευή της διαμόρφωσης του initramfs..."
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1100
 # File: biglinux-grub-restore/tests/test_gui_logic.py, line: 26
-#: usr/share/biglinux/grub-restore/gui/window.py:1291
+#: usr/share/biglinux/grub-restore/gui/window.py:1299
 msgid "Validating the repaired boot files..."
 msgstr "Επικύρωση των επισκευασμένων αρχείων εκκίνησης..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1101
-#: usr/share/biglinux/grub-restore/gui/window.py:1292
+#: usr/share/biglinux/grub-restore/gui/window.py:1300
 msgid "Checking the GRUB configuration..."
 msgstr "Έλεγχος της διαμόρφωσης του GRUB..."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1102
-#: usr/share/biglinux/grub-restore/gui/window.py:1293
+#: usr/share/biglinux/grub-restore/gui/window.py:1301
 msgid "Finishing the restore..."
 msgstr "Ολοκλήρωση της επαναφοράς..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1295
+#: usr/share/biglinux/grub-restore/gui/window.py:1303
 msgid "Choosing a video driver for this hardware..."
-msgstr ""
+msgstr "Επιλογή προγράμματος οδήγησης βίντεο για αυτό το υλικό..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1298
+#: usr/share/biglinux/grub-restore/gui/window.py:1306
 msgid "Switching the login screen to Plasma Login..."
-msgstr ""
+msgstr "Αλλαγή της οθόνης σύνδεσης σε Plasma Login..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1307
+#: usr/share/biglinux/grub-restore/gui/window.py:1315
 msgid "The video driver could not be changed; the one installed stays."
 msgstr ""
+"Δεν ήταν δυνατή η αλλαγή του προγράμματος οδήγησης βίντεο· παραμένει το "
+"εγκατεστημένο."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1310
+#: usr/share/biglinux/grub-restore/gui/window.py:1318
 msgid ""
 "The driver manager is not installed, so the video driver was not checked."
 msgstr ""
+"Ο διαχειριστής προγραμμάτων οδήγησης δεν είναι εγκατεστημένος, οπότε το "
+"πρόγραμμα οδήγησης βίντεο δεν ελέγχθηκε."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1313
+#: usr/share/biglinux/grub-restore/gui/window.py:1321
 msgid ""
 "The driver manager is too old to change the driver from a live system; the "
 "one installed stays."
 msgstr ""
+"Ο διαχειριστής προγραμμάτων οδήγησης είναι πολύ παλιός για να αλλάξει το "
+"πρόγραμμα οδήγησης από ζωντανό σύστημα· παραμένει το εγκατεστημένο."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1316
+#: usr/share/biglinux/grub-restore/gui/window.py:1324
 msgid ""
 "The NVIDIA 470xx driver stays and has no Wayland support, so SDDM was kept."
 msgstr ""
+"Το πρόγραμμα οδήγησης NVIDIA 470xx παραμένει και δεν υποστηρίζει Wayland, "
+"οπότε διατηρήθηκε το SDDM."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1319
+#: usr/share/biglinux/grub-restore/gui/window.py:1327
 msgid "Plasma Login could not be installed; SDDM stays the login screen."
 msgstr ""
+"Δεν ήταν δυνατή η εγκατάσταση του Plasma Login· το SDDM παραμένει η οθόνη "
+"σύνδεσης."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1322
+#: usr/share/biglinux/grub-restore/gui/window.py:1330
 msgid ""
 "Plasma Login's automatic login could not be set; SDDM stays the login screen."
 msgstr ""
+"Δεν ήταν δυνατή η ρύθμιση της αυτόματης σύνδεσης του Plasma Login· το SDDM "
+"παραμένει η οθόνη σύνδεσης."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1325
+#: usr/share/biglinux/grub-restore/gui/window.py:1333
 msgid "Plasma Login was installed but could not be made the login screen."
 msgstr ""
+"Το Plasma Login εγκαταστάθηκε, αλλά δεν ήταν δυνατό να οριστεί ως οθόνη "
+"σύνδεσης."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1328
+#: usr/share/biglinux/grub-restore/gui/window.py:1336
 msgid ""
 "An SDDM setting is a link, so its automatic login could not be read; SDDM "
 "was kept."
 msgstr ""
+"Μια ρύθμιση του SDDM είναι σύνδεσμος, οπότε δεν ήταν δυνατή η ανάγνωση της "
+"αυτόματης σύνδεσής του· το SDDM διατηρήθηκε."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1116
-#: usr/share/biglinux/grub-restore/gui/window.py:1343
+#: usr/share/biglinux/grub-restore/gui/window.py:1351
 msgid "The selected root UUID changed after detection. Run detection again."
 msgstr ""
 "Το UUID της επιλεγμένης ρίζας άλλαξε μετά την ανίχνευση. Εκτελέστε ξανά την "
 "ανίχνευση."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1349
+#: usr/share/biglinux/grub-restore/gui/window.py:1357
 msgid ""
 "No mkinitcpio preset names an installed kernel; no initramfs can be "
 "regenerated safely."
@@ -1427,25 +1455,25 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1125
-#: usr/share/biglinux/grub-restore/gui/window.py:1352
+#: usr/share/biglinux/grub-restore/gui/window.py:1360
 msgid "The generated GRUB configuration is missing or empty."
 msgstr "Η διαμόρφωση του GRUB που δημιουργήθηκε λείπει ή είναι κενή."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1128
-#: usr/share/biglinux/grub-restore/gui/window.py:1355
+#: usr/share/biglinux/grub-restore/gui/window.py:1363
 msgid "No bootable kernel image was found after the repair."
 msgstr "Δεν βρέθηκε εκκινήσιμη εικόνα πυρήνα μετά την επισκευή."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1131
-#: usr/share/biglinux/grub-restore/gui/window.py:1358
+#: usr/share/biglinux/grub-restore/gui/window.py:1366
 msgid "No initramfs image was found after regeneration."
 msgstr "Δεν βρέθηκε εικόνα initramfs μετά την αναδημιουργία."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1134
-#: usr/share/biglinux/grub-restore/gui/window.py:1361
+#: usr/share/biglinux/grub-restore/gui/window.py:1369
 msgid ""
 "The generated GRUB configuration does not reference the selected root UUID."
 msgstr ""
@@ -1454,7 +1482,7 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1137
-#: usr/share/biglinux/grub-restore/gui/window.py:1364
+#: usr/share/biglinux/grub-restore/gui/window.py:1372
 msgid ""
 "The generated GRUB configuration does not reference the detected Btrfs root "
 "subvolume."
@@ -1464,13 +1492,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 571
-#: usr/share/biglinux/grub-restore/gui/window.py:1367
+#: usr/share/biglinux/grub-restore/gui/window.py:1375
 msgid "GRUB was restored, but a filesystem could not be unmounted."
 msgstr ""
 "Το GRUB επαναφέρθηκε, αλλά δεν ήταν δυνατή η αποπροσάρτηση ενός συστήματος "
 "αρχείων."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1370
+#: usr/share/biglinux/grub-restore/gui/window.py:1378
 #, python-format
 msgid ""
 "Pamac is managing the selected system. Open Pamac, choose '%s' and try again."
@@ -1480,14 +1508,14 @@ msgstr ""
 
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1181
 # File: usr/share/biglinux/grub-restore/gui/window.py, line: 1210
-#: usr/share/biglinux/grub-restore/gui/window.py:1385
-#: usr/share/biglinux/grub-restore/gui/window.py:1406
+#: usr/share/biglinux/grub-restore/gui/window.py:1393
+#: usr/share/biglinux/grub-restore/gui/window.py:1414
 msgid "VTE Terminal not available."
 msgstr "Το τερματικό VTE δεν είναι διαθέσιμο."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 557
-#: usr/share/biglinux/grub-restore/gui/window.py:1398
+#: usr/share/biglinux/grub-restore/gui/window.py:1406
 #, python-format
 msgid ""
 "Failed to prepare chroot:\n"
@@ -1498,23 +1526,24 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 550
-#: usr/share/biglinux/grub-restore/gui/window.py:1421
+#: usr/share/biglinux/grub-restore/gui/window.py:1429
 msgid "Interactive Session: Control Center"
 msgstr "Διαδραστική συνεδρία: Κέντρο ελέγχου"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 508
-#: usr/share/biglinux/grub-restore/gui/window.py:1460
+#: usr/share/biglinux/grub-restore/gui/window.py:1467
 msgid "Cleaning up session..."
 msgstr "Καθαρισμός συνεδρίας..."
 
-#: usr/share/biglinux/grub-restore/gui/window.py:1471
+#: usr/share/biglinux/grub-restore/gui/window.py:1478
 msgid "The Control Center closed with an error. Its messages are above."
 msgstr ""
+"Το Κέντρο ελέγχου έκλεισε με σφάλμα. Τα μηνύματά του βρίσκονται παραπάνω."
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1261
-#: usr/share/biglinux/grub-restore/gui/window.py:1492
+#: usr/share/biglinux/grub-restore/gui/window.py:1499
 msgid "The operation was cancelled. Review the log for cleanup details."
 msgstr ""
 "Η ενέργεια ακυρώθηκε. Δείτε το αρχείο καταγραφής για λεπτομέρειες σχετικά με "
@@ -1522,13 +1551,13 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1296
-#: usr/share/biglinux/grub-restore/gui/window.py:1529
+#: usr/share/biglinux/grub-restore/gui/window.py:1536
 msgid "A restore operation is still running"
 msgstr "Μια διαδικασία επαναφοράς εκτελείται ακόμα"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1297
-#: usr/share/biglinux/grub-restore/gui/window.py:1530
+#: usr/share/biglinux/grub-restore/gui/window.py:1537
 msgid "Closing now will cancel the operation and clean up mounted filesystems."
 msgstr ""
 "Αν κλείσετε τώρα, η ενέργεια θα ακυρωθεί και τα προσαρτημένα συστήματα "
@@ -1536,12 +1565,12 @@ msgstr ""
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1299
-#: usr/share/biglinux/grub-restore/gui/window.py:1532
+#: usr/share/biglinux/grub-restore/gui/window.py:1539
 msgid "Keep Running"
 msgstr "Συνέχιση εκτέλεσης"
 
 # File: biglinux-grub-restore/usr/share/biglinux/grub-restore/gui/window.py,
 # line: 1300
-#: usr/share/biglinux/grub-restore/gui/window.py:1533
+#: usr/share/biglinux/grub-restore/gui/window.py:1540
 msgid "Cancel and Close"
 msgstr "Ακύρωση και κλείσιμο"
