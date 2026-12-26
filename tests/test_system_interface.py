@@ -185,11 +185,16 @@ def test_detection_inspects_filesystems_when_os_prober_returns_nothing(tmp_path)
 
 
 @pytest.mark.parametrize(
-    ("mounted_uuid", "found"), [("HELD-UUID", ["/dev/mapper/root"]), ("OTHER-UUID", [])]
+    ("held", "mounted_uuid", "found"),
+    [
+        (True, "HELD-UUID", ["/dev/mapper/root"]),
+        (True, "OTHER-UUID", []),
+        (False, "OTHER-UUID", ["/dev/mapper/root"]),
+    ],
 )
-def test_ext4_system_held_by_pamac_is_listed(tmp_path, mounted_uuid, found):
-    """The kernel refuses a read-only mount of what Pamac mounted read-write, and
-    Pamac can change the system it holds while the disks are read."""
+def test_ext4_system_held_by_pamac_is_listed(tmp_path, held, mounted_uuid, found):
+    """The kernel refuses a read-only mount of what Pamac holds read-write, and
+    Pamac can move to another system while the disks are read."""
     block_inventory = inventory()
     block_inventory["blockdevices"][1]["children"].append(
         device(
@@ -203,13 +208,14 @@ def test_ext4_system_held_by_pamac_is_listed(tmp_path, mounted_uuid, found):
     runner = FakeRunner(block_inventory)
     runner.os_prober_output = ""
 
-    def bind_only(args, **options):
+    def mounts(args, **options):
         if args[:3] == ["findmnt", "-no", "UUID"]:
             return subprocess.CompletedProcess(args, 0, f"{mounted_uuid}\n", "")
-        runner.mount_returncode = 0 if "--bind" in args else 32
+        mountable = "--bind" in args or (not held and "/dev/mapper/root" in args)
+        runner.mount_returncode = 0 if mountable else 32
         return runner(args, **options)
 
-    interface = SystemInterface(command_runner=bind_only, runtime_dir=tmp_path / "session")
+    interface = SystemInterface(command_runner=mounts, runtime_dir=tmp_path / "session")
     (interface.probe_point / "etc").mkdir()
     (interface.probe_point / "etc/os-release").write_text("ID=biglinux\n", encoding="utf-8")
 

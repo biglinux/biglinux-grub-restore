@@ -311,24 +311,24 @@ class SystemInterface:
         filesystem = system["filesystem"]
         candidates = [""]
         listed = self._device(device) or {}
-        mount = ["mount", "-o", "ro", device]
-        if filesystem == "btrfs":
-            mount = ["mount", "-o", "ro,subvolid=5", device]
-        elif PAMAC_INSTALLATION in self._mountpoints(listed):
-            # The kernel refuses a read-only mount of what is mounted read-write.
-            mount = ["mount", "--bind", PAMAC_INSTALLATION]
+        probe = str(self.probe_point)
+        options = "ro,subvolid=5" if filesystem == "btrfs" else "ro"
 
         try:
-            result = self._run_command([*mount, str(self.probe_point)], timeout=15)
-            if result.returncode != 0:
-                return False
-            if "--bind" in mount:
+            result = self._run_command(["mount", "-o", options, device, probe], timeout=15)
+            if (
+                result.returncode != 0
+                and filesystem != "btrfs"
+                and PAMAC_INSTALLATION in self._mountpoints(listed)
+            ):
+                # The kernel refuses a read-only mount of what Pamac holds read-write.
+                result = self._run_command(["mount", "--bind", PAMAC_INSTALLATION, probe])
+                bound = self._run_command(["findmnt", "-no", "UUID", "--mountpoint", probe])
                 # Pamac may have opened another system since the devices were listed.
-                bound = self._run_command(
-                    ["findmnt", "-no", "UUID", "--mountpoint", str(self.probe_point)]
-                )
                 if bound.stdout.strip() != listed.get("uuid"):
                     return False
+            if result.returncode != 0:
+                return False
             if filesystem == "btrfs":
                 result = self._run_command(
                     ["btrfs", "subvolume", "list", str(self.probe_point)],
