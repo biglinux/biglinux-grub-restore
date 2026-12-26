@@ -5,6 +5,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 
 PROJECT_APP = Path(__file__).parents[1] / "usr/share/biglinux/grub-restore"
 sys.path.insert(0, str(PROJECT_APP))
@@ -182,16 +184,28 @@ def test_detection_inspects_filesystems_when_os_prober_returns_nothing(tmp_path)
     assert interface.detected_systems[0]["root_subvol"] == "@"
 
 
-def test_ext4_system_held_by_pamac_is_listed(tmp_path):
-    """The kernel refuses a read-only mount of what Pamac mounted read-write."""
+@pytest.mark.parametrize(
+    ("mounted_uuid", "found"), [("HELD-UUID", ["/dev/mapper/root"]), ("OTHER-UUID", [])]
+)
+def test_ext4_system_held_by_pamac_is_listed(tmp_path, mounted_uuid, found):
+    """The kernel refuses a read-only mount of what Pamac mounted read-write, and
+    Pamac can change the system it holds while the disks are read."""
     block_inventory = inventory()
     block_inventory["blockdevices"][1]["children"].append(
-        device("/dev/mapper/root", "crypt", fstype="ext4", mountpoints=["/run/pamac/installation"])
+        device(
+            "/dev/mapper/root",
+            "crypt",
+            fstype="ext4",
+            uuid="HELD-UUID",
+            mountpoints=["/run/pamac/installation"],
+        )
     )
     runner = FakeRunner(block_inventory)
     runner.os_prober_output = ""
 
     def bind_only(args, **options):
+        if args[:3] == ["findmnt", "-no", "UUID"]:
+            return subprocess.CompletedProcess(args, 0, f"{mounted_uuid}\n", "")
         runner.mount_returncode = 0 if "--bind" in args else 32
         return runner(args, **options)
 
@@ -201,7 +215,7 @@ def test_ext4_system_held_by_pamac_is_listed(tmp_path):
 
     interface.detect_systems()
 
-    assert [item["partition"] for item in interface.detected_systems] == ["/dev/mapper/root"]
+    assert [item["partition"] for item in interface.detected_systems] == found
 
 
 def test_filesystem_fallback_excludes_every_partition_on_live_disk(tmp_path):

@@ -310,10 +310,11 @@ class SystemInterface:
         device = system["partition"]
         filesystem = system["filesystem"]
         candidates = [""]
+        listed = self._device(device) or {}
         mount = ["mount", "-o", "ro", device]
         if filesystem == "btrfs":
             mount = ["mount", "-o", "ro,subvolid=5", device]
-        elif PAMAC_INSTALLATION in self._mountpoints(self._device(device) or {}):
+        elif PAMAC_INSTALLATION in self._mountpoints(listed):
             # The kernel refuses a read-only mount of what is mounted read-write.
             mount = ["mount", "--bind", PAMAC_INSTALLATION]
 
@@ -321,6 +322,13 @@ class SystemInterface:
             result = self._run_command([*mount, str(self.probe_point)], timeout=15)
             if result.returncode != 0:
                 return False
+            if "--bind" in mount:
+                # Pamac may have opened another system since the devices were listed.
+                bound = self._run_command(
+                    ["findmnt", "-no", "UUID", "--mountpoint", str(self.probe_point)]
+                )
+                if bound.stdout.strip() != listed.get("uuid"):
+                    return False
             if filesystem == "btrfs":
                 result = self._run_command(
                     ["btrfs", "subvolume", "list", str(self.probe_point)],
@@ -1062,6 +1070,8 @@ class SystemInterface:
             f"--machine={user}@.host",
             "--collect",
             "--quiet",
+            # Waits for the program to start, so one that cannot is an error here.
+            "--service-type=exec",
             str(PAMAC),
         ]
         try:

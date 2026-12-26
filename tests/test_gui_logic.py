@@ -123,6 +123,8 @@ def test_package_manager_opens_live_pamac(tmp_path, monkeypatch, stderr):
     [command] = commands
     assert f"--machine={pwd.getpwuid(os.getuid()).pw_name}@.host" in command
     assert command[-1] == "/usr/bin/pamac-manager"
+    # Without it systemd-run succeeds for a program that cannot start.
+    assert "--service-type=exec" in command
     assert errors == ([stderr] if stderr else [])
 
 
