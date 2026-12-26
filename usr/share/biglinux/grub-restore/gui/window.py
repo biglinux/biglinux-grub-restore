@@ -408,6 +408,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 vexpand=True,
             )
             self._setup_terminal_context_menu()
+            self.terminal.connect("child-exited", self._on_interactive_child_exited)
             scrolled_term = Gtk.ScrolledWindow(child=self.terminal, min_content_height=250)
             progress_box.append(scrolled_term)
         else:
@@ -1434,7 +1435,6 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             _spawned, self.interactive_pid = self.terminal.spawn_sync(
                 Vte.PtyFlags.DEFAULT, None, full_cmd, [], GLib.SpawnFlags.DEFAULT, None, None
             )
-            self.terminal.connect("child-exited", self._on_interactive_child_exited)
         except Exception as e:
             self._cleanup_interactive_failure(str(e))
 
