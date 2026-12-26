@@ -18,12 +18,15 @@ except (ImportError, ValueError):
     VTE_AVAILABLE = False
 
 from gi.repository import Gtk, Adw, Gio, Pango, Gdk, GLib  # noqa: E402
-from backend.system_interface import SystemInterface  # noqa: E402
-from utils.translation import _  # noqa: E402
+from backend.system_interface import PAMAC, SystemInterface, session_uid  # noqa: E402  # gi.require_version runs first
+from utils.translation import _, pamac_text  # noqa: E402  # gi.require_version runs first
 
 
-# The modes run by the restore backend; the others open a session in the system.
+# The modes run by the restore backend; these two open a session in the system.
+TERMINAL_MODE = 4
 RESTORE_MODES = (1, 2, 3, 7)
+CONTROL_CENTER_MODE = 5
+PAMAC_MODE = 6
 
 
 class GrubRestoreWindow(Adw.ApplicationWindow):
@@ -343,16 +346,19 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 interactive_group,
                 True,
             ),
-            5: (
+            CONTROL_CENTER_MODE: (
                 _("Control Center"),
                 _("Opens the control center inside the selected system."),
                 "preferences-system-symbolic",
                 interactive_group,
                 True,
             ),
-            6: (
+            PAMAC_MODE: (
                 _("Package Manager"),
-                _("Opens the package manager inside the selected system."),
+                _(
+                    "Opens Pamac on this live system. To manage the installed one, choose '%s' in Pamac's Preferences."
+                )
+                % pamac_text("Manage another installed system"),
                 "system-software-install-symbolic",
                 interactive_group,
                 True,
@@ -372,6 +378,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             group.add(row)
             self.restore_buttons[mode] = (button, net_independent)
             self.restore_rows[mode] = row
+        self.restore_rows[PAMAC_MODE].set_visible(session_uid() != 0 and PAMAC.exists())
 
         return scrolled_window
 
@@ -402,6 +409,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 vexpand=True,
             )
             self._setup_terminal_context_menu()
+            self.terminal.connect("child-exited", self._on_interactive_child_exited)
             scrolled_term = Gtk.ScrolledWindow(child=self.terminal, min_content_height=250)
             progress_box.append(scrolled_term)
         else:
@@ -467,13 +475,13 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         return progress_box
 
-    def _get_result_messages(self, mode, error_msg=None, warnings=()):
+    def _get_result_messages(self, mode, success, error_msg=None, warnings=()):
         steps = [f"• {warning}" for warning in warnings]
-        if error_msg:
-            description = error_msg
+        if not success:
+            description = error_msg or ""
             if steps:
                 description = "\n".join(
-                    [error_msg, "", _("Steps that could not be done before the error:"), *steps]
+                    [description, "", _("Steps that could not be done before the error:"), *steps]
                 )
             return {"title": _("Operation Failed!"), "description": description}
         if steps:
@@ -842,21 +850,21 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         try:
             result = self.system_interface.prepare_chroot(read_only=True, include_efi=False)
         except Exception as error:
-            GLib.idle_add(self._finish_selection_prepare, False, str(error), False, False, None)
+            GLib.idle_add(self._finish_selection_prepare, False, str(error), False, None)
             return
         if result.returncode != 0:
             error_msg = (
-                f"{_('Failed to mount the selected system for verification:')}\n{result.stderr}"
+                f"{_('Failed to mount the selected system for verification:')}\n"
+                f"{self._preparation_error(result.stderr)}"
             )
             cleanup_result = self.system_interface.cleanup_chroot()
             if cleanup_result.returncode != 0 and cleanup_result.stderr:
                 error_msg = f"{error_msg}\n{cleanup_result.stderr}"
-            GLib.idle_add(self._finish_selection_prepare, False, error_msg, False, False, None)
+            GLib.idle_add(self._finish_selection_prepare, False, error_msg, False, None)
             return
 
         mount_point = self.system_interface.mount_point
         show_control_center = (mount_point / "usr/bin/bigcontrolcenter").exists()
-        show_pamac = (mount_point / "usr/bin/pamac-manager").exists()
         try:
             diagnostics = self.system_interface.diagnose_mounted_system()
         except Exception as error:
@@ -864,7 +872,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             details = str(error)
             if cleanup_result.returncode != 0 and cleanup_result.stderr:
                 details = f"{details}\n{cleanup_result.stderr}"
-            GLib.idle_add(self._finish_selection_prepare, False, details, False, False, None)
+            GLib.idle_add(self._finish_selection_prepare, False, details, False, None)
             return
         cleanup_result = self.system_interface.cleanup_chroot()
         if cleanup_result.returncode != 0:
@@ -872,7 +880,6 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
                 self._finish_selection_prepare,
                 False,
                 cleanup_result.stderr,
-                False,
                 False,
                 None,
             )
@@ -882,26 +889,23 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             True,
             "",
             show_control_center,
-            show_pamac,
             diagnostics,
         )
 
-    def _finish_selection_prepare(
-        self, success, error_msg, show_control_center, show_pamac, diagnostics
-    ):
+    def _finish_selection_prepare(self, success, error_msg, show_control_center, diagnostics):
         self.continue_button.set_sensitive(True)
         if not success:
             self._show_error(_("Mount Failed"), error_msg)
             return GLib.SOURCE_REMOVE
         self.boot_diagnostics = diagnostics
-        self._prepare_restore_page(show_control_center, show_pamac, diagnostics)
+        self._prepare_restore_page(show_control_center, diagnostics)
         self.view_stack.set_visible_child_name("restore")
         if diagnostics and diagnostics.get("issues"):
             self._show_boot_diagnostics(diagnostics)
         threading.Thread(target=self._check_network_thread, daemon=True).start()
         return GLib.SOURCE_REMOVE
 
-    def _prepare_restore_page(self, show_control_center, show_pamac, diagnostics=None):
+    def _prepare_restore_page(self, show_control_center, diagnostics=None):
         children_to_remove = [child for child in Gtk.Widget.observe_children(self.summary_group)]
         for child in children_to_remove:
             self.summary_group.remove(child)
@@ -951,11 +955,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             row.set_activatable(False)
             self.summary_group.add(row)
 
-        # Set visibility of interactive tool rows based on file checks
-        if 5 in self.restore_rows:
-            self.restore_rows[5].set_visible(show_control_center)
-        if 6 in self.restore_rows:
-            self.restore_rows[6].set_visible(show_pamac)
+        self.restore_rows[CONTROL_CENTER_MODE].set_visible(show_control_center)
 
         package_repair_supported = bool(self.selected_system.get("supported"))
         restore_allowed = not (diagnostics and diagnostics.get("blocking"))
@@ -1031,6 +1031,9 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         return GLib.SOURCE_REMOVE
 
     def _on_execute_restore(self, button, mode):
+        if mode == PAMAC_MODE:
+            threading.Thread(target=self._open_pamac, daemon=True).start()
+            return
         diagnostics = self.boot_diagnostics or {}
         if diagnostics.get("blocking"):
             self._show_boot_diagnostics(diagnostics)
@@ -1072,6 +1075,17 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             dialog.present()
             return
         self._confirm_package_repair_or_start(mode, False, False)
+
+    def _open_pamac(self):
+        result = self.system_interface.open_pamac()
+        if result.returncode != 0:
+            GLib.idle_add(self._show_pamac_error, result.stderr)
+
+    def _show_pamac_error(self, details):
+        dialog = Adw.MessageDialog(parent=self, heading=_("Could Not Open Pamac"), body=details)
+        dialog.add_response("ok", _("OK"))
+        dialog.present()
+        return GLib.SOURCE_REMOVE
 
     def _confirm_package_repair_or_start(self, mode, repair_fstab, repair_mkinitcpio):
         if mode in [2, 3, 7]:
@@ -1188,9 +1202,8 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             )
             path = destination.get_path()
             if path:
-                uid = int(os.environ.get("GRUB_RESTORE_USER_UID", "0"))
                 gid = int(os.environ.get("GRUB_RESTORE_USER_GID", "0"))
-                os.chown(path, uid, gid)
+                os.chown(path, session_uid(), gid)
         except GLib.Error as error:
             dismissed = error.matches(Gtk.dialog_error_quark(), Gtk.DialogError.DISMISSED)
             cancelled = error.matches(Gtk.dialog_error_quark(), Gtk.DialogError.CANCELLED)
@@ -1340,8 +1353,8 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "No supported initramfs generator was found in the installed system.": _(
                 "No supported initramfs generator was found in the installed system."
             ),
-            "No mkinitcpio preset was found; no initramfs can be regenerated safely.": _(
-                "No mkinitcpio preset was found; no initramfs can be regenerated safely."
+            "No mkinitcpio preset names an installed kernel; no initramfs can be regenerated safely.": _(
+                "No mkinitcpio preset names an installed kernel; no initramfs can be regenerated safely."
             ),
             "The generated GRUB configuration is missing or empty.": _(
                 "The generated GRUB configuration is missing or empty."
@@ -1361,8 +1374,19 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             "GRUB was restored, but a filesystem could not be unmounted.": _(
                 "GRUB was restored, but a filesystem could not be unmounted."
             ),
+            "Pamac is managing the selected system. Open Pamac, choose 'Back to this computer' and try again.": _(
+                "Pamac is managing the selected system. Open Pamac, choose '%s' and try again."
+            )
+            % pamac_text("Back to this computer"),
         }
         return translations.get(error, error)
+
+    def _preparation_error(self, stderr):
+        """The error prepare-chroot.sh named, or all it printed when it named none."""
+        for line in stderr.splitlines():
+            if line.startswith("EVENT:ERROR:"):
+                return self._translate_backend_error(line.removeprefix("EVENT:ERROR:"))
+        return stderr
 
     def _run_interactive_session(self, mode):
         if not self.terminal:
@@ -1375,7 +1399,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
         if result.returncode != 0:
             cleanup_result = self.system_interface.cleanup_chroot()
-            details = result.stderr
+            details = self._preparation_error(result.stderr)
             if cleanup_result.returncode != 0 and cleanup_result.stderr:
                 details = f"{details}\n{cleanup_result.stderr}"
             GLib.idle_add(
@@ -1383,14 +1407,6 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             )
             return
 
-        if mode == 6:
-            try:
-                lock_file_path = self.system_interface.mount_point / "var/lib/pacman/db.lck"
-                if lock_file_path.exists():
-                    lock_file_path.unlink()
-            except OSError as e:
-                self._cleanup_interactive_failure(_("Failed to remove pacman lock: %s") % e)
-                return
         GLib.idle_add(self._spawn_interactive_in_vte, mode)
 
     def _spawn_interactive_in_vte(self, mode):
@@ -1400,8 +1416,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
 
         cmd_map = {
             4: ["bash"],
-            5: ["bash", "-c", "bigcontrolcenter --no-sandbox"],
-            6: ["bash", "-c", "pamac-manager --no-sandbox"],
+            CONTROL_CENTER_MODE: ["bash", "-c", "bigcontrolcenter --no-sandbox"],
         }
         cmd = cmd_map.get(mode)
         if not cmd:
@@ -1410,29 +1425,23 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
         full_cmd = ["manjaro-chroot", str(self.system_interface.mount_point)] + cmd
 
         # Set a more descriptive title or hide it completely
-        title_map = {
-            5: _("Interactive Session: Control Center"),
-            6: _("Interactive Session: Package Manager"),
-        }
-
-        if mode in title_map:
-            self.progress_title_label.set_text(title_map[mode])
+        if mode == CONTROL_CENTER_MODE:
+            self.progress_title_label.set_text(_("Interactive Session: Control Center"))
             self.progress_title_label.set_visible(True)
-        elif mode == 4:
+        elif mode == TERMINAL_MODE:
             # For the terminal, hide the title to maximize vertical space
             self.progress_title_label.set_visible(False)
 
         self.progress_spinner.stop()
 
         # Only show the "Close Terminal" button for the actual terminal session
-        if mode == 4:
+        if mode == TERMINAL_MODE:
             self.interactive_finish_box.set_visible(True)
 
         try:
             _spawned, self.interactive_pid = self.terminal.spawn_sync(
                 Vte.PtyFlags.DEFAULT, None, full_cmd, [], GLib.SpawnFlags.DEFAULT, None, None
             )
-            self.terminal.connect("child-exited", self._on_interactive_child_exited)
         except Exception as e:
             self._cleanup_interactive_failure(str(e))
 
@@ -1461,8 +1470,12 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
     def _run_cleanup_thread(self, exit_status):
         try:
             result = self.system_interface.cleanup_chroot()
-            success = exit_status == 0 and result.returncode == 0
-            error_msg = result.stderr if result.returncode != 0 else None
+            success = result.returncode == 0
+            error_msg = None if success else result.stderr
+            # A shell ends with the status of the person's last command.
+            if success and exit_status != 0 and self.current_mode == CONTROL_CENTER_MODE:
+                success = False
+                error_msg = _("The Control Center closed with an error. Its messages are above.")
         except Exception as error:
             success = False
             error_msg = str(error)
@@ -1486,12 +1499,14 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             error_msg = _("The operation was cancelled. Review the log for cleanup details.")
 
         # Interactive sessions still go back to the options page on success
-        if self.current_mode in [4, 5, 6] and success:
+        if self.current_mode not in RESTORE_MODES and success:
             self._on_result_go_back(None)
             return
 
         # For non-interactive restores, update the current page instead of switching
-        messages = self._get_result_messages(self.current_mode, error_msg, self.restore_warnings)
+        messages = self._get_result_messages(
+            self.current_mode, success, error_msg, self.restore_warnings
+        )
         self.progress_title_label.set_text(messages["title"])
         self.progress_title_label.set_visible(True)
         self.completion_status_label.set_text(messages["description"])
@@ -1536,7 +1551,7 @@ class GrubRestoreWindow(Adw.ApplicationWindow):
             return
         if self.interactive_pid is not None:
             self._quit_after_interactive_exit = True
-            if self.current_mode == 4:
+            if self.current_mode == TERMINAL_MODE:
                 self.terminal.feed_child(b"exit\n")
             else:
                 try:

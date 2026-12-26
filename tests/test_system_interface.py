@@ -5,6 +5,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 
 PROJECT_APP = Path(__file__).parents[1] / "usr/share/biglinux/grub-restore"
 sys.path.insert(0, str(PROJECT_APP))
@@ -180,6 +182,46 @@ def test_detection_inspects_filesystems_when_os_prober_returns_nothing(tmp_path)
     assert [item["partition"] for item in interface.detected_systems] == ["/dev/nvme0n1p2"]
     assert interface.detected_systems[0]["name"] == "BigLinux fallback"
     assert interface.detected_systems[0]["root_subvol"] == "@"
+
+
+@pytest.mark.parametrize(
+    ("held", "mounted_uuid", "found"),
+    [
+        (True, "HELD-UUID", ["/dev/mapper/root"]),
+        (True, "OTHER-UUID", []),
+        (False, "OTHER-UUID", ["/dev/mapper/root"]),
+    ],
+)
+def test_ext4_system_held_by_pamac_is_listed(tmp_path, held, mounted_uuid, found):
+    """The kernel refuses a read-only mount of what Pamac holds read-write, and
+    Pamac can move to another system while the disks are read."""
+    block_inventory = inventory()
+    block_inventory["blockdevices"][1]["children"].append(
+        device(
+            "/dev/mapper/root",
+            "crypt",
+            fstype="ext4",
+            uuid="HELD-UUID",
+            mountpoints=["/run/pamac/installation"],
+        )
+    )
+    runner = FakeRunner(block_inventory)
+    runner.os_prober_output = ""
+
+    def mounts(args, **options):
+        if args[:3] == ["findmnt", "-no", "UUID"]:
+            return subprocess.CompletedProcess(args, 0, f"{mounted_uuid}\n", "")
+        mountable = "--bind" in args or (not held and "/dev/mapper/root" in args)
+        runner.mount_returncode = 0 if mountable else 32
+        return runner(args, **options)
+
+    interface = SystemInterface(command_runner=mounts, runtime_dir=tmp_path / "session")
+    (interface.probe_point / "etc").mkdir()
+    (interface.probe_point / "etc/os-release").write_text("ID=biglinux\n", encoding="utf-8")
+
+    interface.detect_systems()
+
+    assert [item["partition"] for item in interface.detected_systems] == found
 
 
 def test_filesystem_fallback_excludes_every_partition_on_live_disk(tmp_path):

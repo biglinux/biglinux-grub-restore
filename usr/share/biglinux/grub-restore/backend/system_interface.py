@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import os
 import platform
+import pwd
 import re
 import shlex
 import signal
@@ -32,6 +33,14 @@ LINUX_ROOT_FILESYSTEMS = {
     "reiserfs",
     "xfs",
 }
+PAMAC = Path("/usr/bin/pamac-manager")
+# Where Pamac keeps the installed system it manages mounted.
+PAMAC_INSTALLATION = "/run/pamac/installation"
+
+
+def session_uid():
+    """The user who opened this program from the desktop, or 0 when root did."""
+    return int(os.environ.get("GRUB_RESTORE_USER_UID", "0"))
 
 
 class SystemInterface:
@@ -301,15 +310,23 @@ class SystemInterface:
         device = system["partition"]
         filesystem = system["filesystem"]
         candidates = [""]
-        mount_options = "ro"
-        if filesystem == "btrfs":
-            mount_options = "ro,subvolid=5"
+        listed = self._device(device) or {}
+        probe = str(self.probe_point)
+        options = "ro,subvolid=5" if filesystem == "btrfs" else "ro"
 
         try:
-            result = self._run_command(
-                ["mount", "-o", mount_options, device, str(self.probe_point)],
-                timeout=15,
-            )
+            result = self._run_command(["mount", "-o", options, device, probe], timeout=15)
+            if (
+                result.returncode != 0
+                and filesystem != "btrfs"
+                and PAMAC_INSTALLATION in self._mountpoints(listed)
+            ):
+                # The kernel refuses a read-only mount of what Pamac holds read-write.
+                result = self._run_command(["mount", "--bind", PAMAC_INSTALLATION, probe])
+                bound = self._run_command(["findmnt", "-no", "UUID", "--mountpoint", probe])
+                # Pamac may have opened another system since the devices were listed.
+                if bound.stdout.strip() != listed.get("uuid"):
+                    return False
             if result.returncode != 0:
                 return False
             if filesystem == "btrfs":
@@ -1037,6 +1054,25 @@ class SystemInterface:
             str(self.backend_path / "cleanup-chroot.sh"),
             "--mount-point",
             str(self.mount_point),
+        ]
+        try:
+            return self._run_command(args, timeout=30)
+        except (OSError, subprocess.SubprocessError) as error:
+            return subprocess.CompletedProcess(args, 127, "", str(error))
+
+    def open_pamac(self):
+        """Open the live system's Pamac as the desktop's user: it needs the
+        session's services, which the installed system's chroot has not."""
+        user = pwd.getpwuid(session_uid()).pw_name
+        args = [
+            "systemd-run",
+            "--user",
+            f"--machine={user}@.host",
+            "--collect",
+            "--quiet",
+            # Waits for the program to start, so one that cannot is an error here.
+            "--service-type=exec",
+            str(PAMAC),
         ]
         try:
             return self._run_command(args, timeout=30)

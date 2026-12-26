@@ -113,11 +113,25 @@ cleanup_mount_tree() {
     return "$failed"
 }
 
+# Pamac keeps the installed system it manages mounted there after its window
+# closes. A filesystem has one UUID whatever the subvolume or the name of its
+# device.
+refuse_system_managed_by_pamac() {
+    local managed_uuid root_uuid
+    managed_uuid=$(findmnt -no UUID --mountpoint /run/pamac/installation) || return 0
+    root_uuid=$(blkid -s UUID -o value "$ROOT_PARTITION" || true)
+    if [[ -z "$managed_uuid" || "$managed_uuid" == "$root_uuid" ]]; then
+        fail "Pamac is managing the selected system. Open Pamac, choose 'Back to this computer' and try again."
+    fi
+}
+
 mount_filesystems() {
     local root_options=defaults
     require_block_device "$ROOT_PARTITION"
     [[ -n "$BOOT_PARTITION" ]] && require_block_device "$BOOT_PARTITION"
     [[ -n "$EFI_PARTITION" ]] && require_block_device "$EFI_PARTITION"
+
+    refuse_system_managed_by_pamac
 
     mkdir -p "$MOUNT_POINT"
     if mountpoint -q "$MOUNT_POINT"; then
@@ -411,6 +425,8 @@ validate_boot_files() {
 repair_arch_packages() {
     local complete=$1
     local keyring
+    # Pamac may have opened the system since it was mounted here.
+    refuse_system_managed_by_pamac
     chroot_run "Removing stale package lock" rm -f /var/lib/pacman/db.lck
     if [[ "$complete" == 1 ]]; then
         for keyring in archlinux manjaro biglinux; do

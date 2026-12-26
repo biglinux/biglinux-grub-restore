@@ -5,6 +5,7 @@ GTK4/Libadwaita recovery utility for reinstalling GRUB from a Linux live system.
 ## Safety model
 
 - Detects Linux installations without unmounting user volumes.
+- Refuses to open or repair a system that Pamac is managing, and checks again before it changes packages.
 - Accepts only validated EFI System Partitions, not arbitrary FAT partitions.
 - Ranks EFI targets using the installed system's `fstab` and physical disk.
 - Excludes the active live medium and de-duplicates device-mapper paths.
@@ -25,7 +26,7 @@ Boot repair uses the GRUB and initramfs tools already installed in the selected 
 - **Diagnose and Repair Boot:** verifies the root UUID and subvolume, repairs confirmed configuration mismatches, regenerates initramfs, reinstalls GRUB, and validates the result.
 - **Intermediate:** reinstalls the GRUB package, then performs the validated boot repair.
 - **Complete:** updates the installed Arch-based system, preserves its installed kernel packages, and restores GRUB.
-- **Interactive tools:** opens a terminal or available BigLinux maintenance applications inside the selected system.
+- **Interactive tools:** opens a terminal or the BigLinux Control Center inside the selected system, or Pamac on the live system. Pamac needs the services of a running desktop, which the selected system does not have here; an installed system to manage is chosen in Pamac's Preferences.
 
 ## Usage
 
